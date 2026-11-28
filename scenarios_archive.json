@@ -50275,7 +50275,7 @@
     "2026-11-27": {
       "date": "2026-11-27",
       "saved_at": "2026-11-27 16:24:27",
-      "status": "PENDING_EVALUATION",
+      "status": "EVALUATED",
       "strategies": {
         "modo_a_simples": {
           "id": "STRATEGY-MODO-A",
@@ -50395,7 +50395,8 @@
               "payout_example": "Con $100 por selección: los 3 aciertos pagan $469.00."
             },
             "copy_text": "👑 BLACK ROYAL — MODO A: SIMPLES (27 NOVIEMBRE)\n1. ⚽ Millonarios vs. América de Cali: Más de 1.5 Goles Totales (Over 1.5) @ 1.53\n2. ⚽ Deportivo Cali vs. Atlético Bucaramanga: Menos de 2.5 Goles Totales (Under 2.5) @ 1.51\n3. ⚽ Real Salt Lake vs. Vancouver Whitecaps: Más de 2.5 Goles Totales (Over 2.5) @ 1.65"
-          }
+          },
+          "status": "PARTIAL"
         },
         "modo_b_sistema": {
           "id": "STRATEGY-MODO-B",
@@ -50531,7 +50532,8 @@
               "payout_example": "Con $100 cobras hasta $278.25 si aciertan los 3."
             },
             "copy_text": "👑 BLACK ROYAL — MODO B: SISTEMA 2/3 (27 NOVIEMBRE)\n• Pick A: ⚽ Millonarios vs. América de Cali (Más de 1.5 Goles Totales (Over 1.5)) @ 1.53\n• Pick B: ⚽ Deportivo Cali vs. Atlético Bucaramanga (Menos de 2.5 Goles Totales (Under 2.5)) @ 1.51\n• Pick C: ⚽ Real Salt Lake vs. Vancouver Whitecaps (Más de 2.5 Goles Totales (Over 2.5)) @ 1.65"
-          }
+          },
+          "status": "LOST"
         },
         "modo_c_banker": {
           "id": "STRATEGY-MODO-C",
@@ -50621,15 +50623,21 @@
               "payout_example": "Si ambas se cumplen, con $100 cobras $133.00 (+$33.00 neto)."
             },
             "copy_text": "👑 BLACK ROYAL — MODO C: DOBLE BANKER (27 NOVIEMBRE)\n1. ⚽ Millonarios vs. América de Cali (Millonarios Doble Oportunidad (1X)) @ 1.18\n2. ⚽ Deportivo Cali vs. Atlético Bucaramanga (Menos de 3.5 Goles Totales (Under 3.5)) @ 1.13"
-          }
+          },
+          "status": "WON"
         }
       },
       "metrics": {
         "totalModes": 3,
         "simulatedTotalStake": 500.0,
-        "evaluated": false,
-        "netPnL": 0.0,
-        "roiPct": "0.0%"
+        "evaluated": true,
+        "netPnL": -215.66,
+        "roiPct": "-43.1%",
+        "wonModes": 1,
+        "simulatedTotalReturn": 284.34,
+        "winRate": "60.0% de selecciones (3/5) | Modo A $151.00 (1/3) + Modo B $0.00 + Modo C $133.34",
+        "evaluatedAt": "2026-11-28 15:27:22",
+        "auditSource": "ESPN API (marcadores oficiales) — liquidación automática pronostico_diario.py"
       },
       "has_hybrid_edition": true,
       "hybrid_edition": {
@@ -50847,7 +50855,8 @@
                 "payout_example": "Con 2 aciertos de 3 aseguras ganancia neta. Con pleno cobras $406.00."
               },
               "copy_text": "👑 BLACK ROYAL — SIMPLES HÍBRIDAS (27 NOVIEMBRE)\n1. Millonarios vs. América de Cali: Más de 1.5 Goles Totales (Over 1.5) @ 1.53\n2. Boston Celtics vs. Atlanta Hawks: Boston Celtics Ganador Directo (Moneyline) @ 1.26\n3. Toronto Raptors vs. Brooklyn Nets: Toronto Raptors Ganador Directo (Moneyline) @ 1.27"
-            }
+            },
+            "status": "PARTIAL"
           },
           "modo_b_sistema": {
             "id": "STRATEGY-HYBRID-B",
@@ -50976,7 +50985,8 @@
                 "payout_example": "Con $100 cobras hasta $198.00 si aciertan los 3, o amortizas si 1 falla."
               },
               "copy_text": "👑 BLACK ROYAL — SISTEMA 2/3 HÍBRIDO (27 NOVIEMBRE)\n• Pick A: Millonarios vs. América de Cali (Más de 1.5 Goles Totales (Over 1.5)) @ 1.53\n• Pick B: Boston Celtics vs. Atlanta Hawks (Boston Celtics Ganador Directo (Moneyline)) @ 1.26\n• Pick C: Toronto Raptors vs. Brooklyn Nets (Toronto Raptors Ganador Directo (Moneyline)) @ 1.27"
-            }
+            },
+            "status": "LOST"
           },
           "modo_c_banker": {
             "id": "STRATEGY-HYBRID-C",
@@ -51065,6 +51075,827 @@
                 "payout_example": "Si ambos cumplen, con $100 cobras $149.00."
               },
               "copy_text": "👑 BLACK ROYAL — DOBLE BANKER HÍBRIDA (27 NOVIEMBRE)\n1. Millonarios vs. América de Cali (Millonarios Doble Oportunidad (1X)) @ 1.18\n2. Boston Celtics vs. Atlanta Hawks (Boston Celtics Ganador Directo (Moneyline)) @ 1.26"
+            },
+            "status": "LOST"
+          }
+        },
+        "metrics": {
+          "totalModes": 3,
+          "wonModes": 0,
+          "simulatedTotalStake": 500.0,
+          "simulatedTotalReturn": 127.0,
+          "netPnL": -373.0,
+          "roiPct": "-74.6%",
+          "winRate": "50.0% de selecciones (2/4) | Modo A $127.00 (1/3) + Modo B $0.00 + Modo C $0.00",
+          "evaluated": true,
+          "evaluatedAt": "2026-11-28 15:27:22",
+          "auditSource": "ESPN API (marcadores oficiales) — liquidación automática pronostico_diario.py"
+        }
+      },
+      "match_results": {
+        "Millonarios vs. América de Cali": "0-0 — Más de 1.5 Goles Totales (Over 1.5) ❌ | Millonarios Doble Oportunidad (1X) ✅",
+        "Deportivo Cali vs. Atlético Bucaramanga": "1-1 — Menos de 2.5 Goles Totales (Under 2.5) ✅ | Menos de 3.5 Goles Totales (Under 3.5) ✅",
+        "Real Salt Lake vs. Vancouver Whitecaps": "0-1 — Más de 2.5 Goles Totales (Over 2.5) ❌",
+        "Boston Celtics vs. Atlanta Hawks": "86-87 — Boston Celtics Ganador Directo (Moneyline) ❌",
+        "Toronto Raptors vs. Brooklyn Nets": "124-100 — Toronto Raptors Ganador Directo (Moneyline) ✅"
+      },
+      "evaluatedAt": "2026-11-28 15:27:22"
+    },
+    "2026-11-28": {
+      "date": "2026-11-28",
+      "saved_at": "2026-11-28 15:27:23",
+      "status": "PENDING_EVALUATION",
+      "strategies": {
+        "modo_a_simples": {
+          "id": "STRATEGY-MODO-A",
+          "modeName": "Modo A: Apuestas Simples de Valor (100% Fútbol)",
+          "modeShort": "Modo A: Simples Fútbol (60.4% prob. media)",
+          "badge": "MAYOR PROBABILIDAD",
+          "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+          "tagColor": "emerald",
+          "description": "3 selecciones con cuotas reales DraftKings para el Sábado 28 de Noviembre (Brasileirão Série A, MLS). Cada acierto cobra por separado.",
+          "avgOdds": 1.56,
+          "expectedWinRate": "60.4%",
+          "combinedEv": "-5.7%",
+          "recommendedStake": "1.0% por selección (Flat Staking)",
+          "riskLevel": "BAJO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "FC Cincinnati vs. Nashville SC",
+              "tournament": "MLS (17:30 CST)",
+              "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+              "odds": 1.56,
+              "confidencePct": 61,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -180 → @ 1.56; prob. de mercado sin margen 61%; forma últimos 5 FC Cincinnati WWLWD vs Nashville SC LWWDW; goles esperados (Poisson) 3.14; Últimos 5: FC Cincinnati (7 anotados / 5 recibidos goles) vs Nashville SC (7 anotados / 3 recibidos); prob. modelo 61%; EV -5.6%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 2.5
+                }
+              ],
+              "espnEventId": "401933722",
+              "espnLeague": "usa.1",
+              "kickoffLocal": "2026-11-28 17:30",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "TQL Stadium",
+              "singleReturn": 156.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "LAFC vs. St. Louis CITY SC",
+              "tournament": "MLS (19:30 CST)",
+              "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+              "odds": 1.56,
+              "confidencePct": 61,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -180 → @ 1.56; prob. de mercado sin margen 61%; forma últimos 5 LAFC DLLDD vs St. Louis CITY SC DWLLL; goles esperados (Poisson) 3.14; Últimos 5: LAFC (7 anotados / 11 recibidos goles) vs St. Louis CITY SC (6 anotados / 9 recibidos); prob. modelo 61%; EV -5.6%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 2.5
+                }
+              ],
+              "espnEventId": "401933726",
+              "espnLeague": "usa.1",
+              "kickoffLocal": "2026-11-28 19:30",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "BMO Stadium",
+              "singleReturn": 156.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+              "match": "Botafogo vs. Bahia",
+              "tournament": "Brasileirão Série A (18:00 CST)",
+              "selection": "Menos de 3.5 Goles Totales (Under 3.5)",
+              "odds": 1.57,
+              "confidencePct": 60,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -175 → @ 1.57; prob. de mercado sin margen 60%; forma últimos 5 Botafogo DLWLL vs Bahia LDLWD; goles esperados (Poisson) 3.21; Últimos 5: Botafogo (3 anotados / 10 recibidos goles) vs Bahia (6 anotados / 7 recibidos); prob. modelo 60%; EV -5.8%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "under",
+                  "line": 3.5
+                }
+              ],
+              "espnEventId": "401841336",
+              "espnLeague": "bra.1",
+              "kickoffLocal": "2026-11-28 18:00",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "Joao Havelange Stadium",
+              "singleReturn": 157.0
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Abre tu casa de apuestas (Caliente, Bet365, Betano, DraftKings, etc.).",
+              "Busca cada partido y coloca una apuesta SIMPLE independiente en cada selección.",
+              "Apuesta el mismo monto en cada una (ej. $100)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se cobra con las Simples?",
+              "match_examples": [
+                {
+                  "match": "FC Cincinnati vs. Nashville SC",
+                  "min_result": "Más de 2.5 Goles Totales (Over 2.5)",
+                  "explanation": "Si se cumple cobras $156.00 (+$56.00 neto)."
+                },
+                {
+                  "match": "LAFC vs. St. Louis CITY SC",
+                  "min_result": "Más de 2.5 Goles Totales (Over 2.5)",
+                  "explanation": "Si se cumple cobras $156.00 (+$56.00 neto)."
+                },
+                {
+                  "match": "Botafogo vs. Bahia",
+                  "min_result": "Menos de 3.5 Goles Totales (Under 3.5)",
+                  "explanation": "Si se cumple cobras $157.00 (+$57.00 neto)."
+                }
+              ],
+              "payout_example": "Con $100 por selección: los 3 aciertos pagan $469.00."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO A: SIMPLES (28 NOVIEMBRE)\n1. ⚽ FC Cincinnati vs. Nashville SC: Más de 2.5 Goles Totales (Over 2.5) @ 1.56\n2. ⚽ LAFC vs. St. Louis CITY SC: Más de 2.5 Goles Totales (Over 2.5) @ 1.56\n3. ⚽ Botafogo vs. Bahia: Menos de 3.5 Goles Totales (Under 3.5) @ 1.57"
+          }
+        },
+        "modo_b_sistema": {
+          "id": "STRATEGY-MODO-B",
+          "modeName": "Modo B: Sistema 2 de 3 (Trixie / Round Robin 100% Fútbol)",
+          "modeShort": "Modo B: Sistema 2/3 (Seguro contra 1 Fallo)",
+          "badge": "SEGURO CONTRA 1 FALLO",
+          "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+          "tagColor": "cyan",
+          "description": "4 combinadas automáticas (3 Dobles + 1 Triple) con las mismas 3 selecciones del Modo A.",
+          "totalCombinations": "4 Apuestas (3 Dobles + 1 Triple)",
+          "expectedWinRate": "65.4%",
+          "combinedEv": "-12.0%",
+          "recommendedStake": "$25 por combinación ($100 total)",
+          "riskLevel": "MEDIO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "FC Cincinnati vs. Nashville SC",
+              "tournament": "MLS (17:30 CST)",
+              "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+              "odds": 1.56,
+              "confidencePct": 61,
+              "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -180 → @ 1.56; prob. de mercado sin margen 61%; forma últimos 5 FC Cincinnati WWLWD vs Nashville SC LWWDW; goles esperados (Poisson) 3.14; Últimos 5: FC Cincinnati (7 anotados / 5 recibidos goles) vs Nashville SC (7 anotados / 3 recibidos); prob. modelo 61%; EV -5.6%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 2.5
+                }
+              ],
+              "espnEventId": "401933722",
+              "espnLeague": "usa.1",
+              "kickoffLocal": "2026-11-28 17:30",
+              "oddsEstimated": false,
+              "verified": true
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "LAFC vs. St. Louis CITY SC",
+              "tournament": "MLS (19:30 CST)",
+              "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+              "odds": 1.56,
+              "confidencePct": 61,
+              "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -180 → @ 1.56; prob. de mercado sin margen 61%; forma últimos 5 LAFC DLLDD vs St. Louis CITY SC DWLLL; goles esperados (Poisson) 3.14; Últimos 5: LAFC (7 anotados / 11 recibidos goles) vs St. Louis CITY SC (6 anotados / 9 recibidos); prob. modelo 61%; EV -5.6%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 2.5
+                }
+              ],
+              "espnEventId": "401933726",
+              "espnLeague": "usa.1",
+              "kickoffLocal": "2026-11-28 19:30",
+              "oddsEstimated": false,
+              "verified": true
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+              "match": "Botafogo vs. Bahia",
+              "tournament": "Brasileirão Série A (18:00 CST)",
+              "selection": "Menos de 3.5 Goles Totales (Under 3.5)",
+              "odds": 1.57,
+              "confidencePct": 60,
+              "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -175 → @ 1.57; prob. de mercado sin margen 60%; forma últimos 5 Botafogo DLWLL vs Bahia LDLWD; goles esperados (Poisson) 3.21; Últimos 5: Botafogo (3 anotados / 10 recibidos goles) vs Bahia (6 anotados / 7 recibidos); prob. modelo 60%; EV -5.8%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "under",
+                  "line": 3.5
+                }
+              ],
+              "espnEventId": "401841336",
+              "espnLeague": "bra.1",
+              "kickoffLocal": "2026-11-28 18:00",
+              "oddsEstimated": false,
+              "verified": true
+            }
+          ],
+          "combinations": [
+            {
+              "name": "Doble 1 (⚽ FC Cincinnati + ⚽ LAFC)",
+              "odds": 2.43,
+              "formula": "1.56 × 1.56"
+            },
+            {
+              "name": "Doble 2 (⚽ FC Cincinnati + ⚽ Botafogo)",
+              "odds": 2.45,
+              "formula": "1.56 × 1.57"
+            },
+            {
+              "name": "Doble 3 (⚽ LAFC + ⚽ Botafogo)",
+              "odds": 2.45,
+              "formula": "1.56 × 1.57"
+            },
+            {
+              "name": "Triple (Pleno 3/3)",
+              "odds": 3.82,
+              "formula": "1.56 × 1.56 × 1.57"
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Agrega las 3 selecciones al cupón.",
+              "Elige 'Sistema' → 'Trixie' (3 dobles + 1 triple).",
+              "Apuesta $25 por línea ($100 total)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se cobra con el Sistema 2/3?",
+              "match_examples": [
+                {
+                  "match": "Escenario 2 de 3 (FC Cincinnati + LAFC)",
+                  "min_result": "Fallan solo el tercero",
+                  "explanation": "Cobras la Doble 1: $60.75."
+                },
+                {
+                  "match": "Escenario 2 de 3 (FC Cincinnati + Botafogo)",
+                  "min_result": "Falla solo el segundo",
+                  "explanation": "Cobras la Doble 2: $61.25."
+                },
+                {
+                  "match": "Escenario Pleno 3 de 3",
+                  "min_result": "Aciertan los 3",
+                  "explanation": "Cobras $278.75."
+                }
+              ],
+              "payout_example": "Con $100 cobras hasta $278.75 si aciertan los 3."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO B: SISTEMA 2/3 (28 NOVIEMBRE)\n• Pick A: ⚽ FC Cincinnati vs. Nashville SC (Más de 2.5 Goles Totales (Over 2.5)) @ 1.56\n• Pick B: ⚽ LAFC vs. St. Louis CITY SC (Más de 2.5 Goles Totales (Over 2.5)) @ 1.56\n• Pick C: ⚽ Botafogo vs. Bahia (Menos de 3.5 Goles Totales (Under 3.5)) @ 1.57"
+          }
+        },
+        "modo_c_banker": {
+          "id": "STRATEGY-MODO-C",
+          "modeName": "Modo C: Doble Banker 100% Fútbol (2 Legs)",
+          "modeShort": "Modo C: Doble Banker (@ 1.28x)",
+          "badge": "BAJA VOLATILIDAD",
+          "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+          "tagColor": "amber",
+          "description": "Combinada de 2 piernas de alta probabilidad (FC Cincinnati vs. Nashville SC y LAFC vs. St. Louis CITY SC).",
+          "totalOdds": 1.28,
+          "fairOdds": 1.49,
+          "expectedWinRate": "67.3%",
+          "combinedEv": "-13.9%",
+          "recommendedStake": "2.0% – 3.0% Bankroll",
+          "riskLevel": "BAJO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "FC Cincinnati vs. Nashville SC",
+              "tournament": "MLS (17:30 CST)",
+              "selection": "Más de 1.5 Goles Totales (Over 1.5)",
+              "odds": 1.13,
+              "confidencePct": 82,
+              "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.13; prob. de mercado sin margen 82%; forma últimos 5 FC Cincinnati WWLWD vs Nashville SC LWWDW; goles esperados (Poisson) 3.14; Últimos 5: FC Cincinnati (7 anotados / 5 recibidos goles) vs Nashville SC (7 anotados / 3 recibidos); prob. modelo 82%; EV -7.5%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 1.5
+                }
+              ],
+              "espnEventId": "401933722",
+              "espnLeague": "usa.1",
+              "kickoffLocal": "2026-11-28 17:30",
+              "oddsEstimated": true,
+              "verified": true,
+              "stadium": "TQL Stadium",
+              "singleReturn": 113.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "LAFC vs. St. Louis CITY SC",
+              "tournament": "MLS (19:30 CST)",
+              "selection": "Más de 1.5 Goles Totales (Over 1.5)",
+              "odds": 1.13,
+              "confidencePct": 82,
+              "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.13; prob. de mercado sin margen 82%; forma últimos 5 LAFC DLLDD vs St. Louis CITY SC DWLLL; goles esperados (Poisson) 3.14; Últimos 5: LAFC (7 anotados / 11 recibidos goles) vs St. Louis CITY SC (6 anotados / 9 recibidos); prob. modelo 82%; EV -7.3%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 1.5
+                }
+              ],
+              "espnEventId": "401933726",
+              "espnLeague": "usa.1",
+              "kickoffLocal": "2026-11-28 19:30",
+              "oddsEstimated": true,
+              "verified": true,
+              "stadium": "BMO Stadium",
+              "singleReturn": 113.0
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Abre tu casa de apuestas.",
+              "Selecciona: FC Cincinnati vs. Nashville SC (Más de 1.5 Goles Totales (Over 1.5)) y LAFC vs. St. Louis CITY SC (Más de 1.5 Goles Totales (Over 1.5)).",
+              "Coloca una Combinada / Parlay. Cuota aprox.: 1.28x (verifica la cuota real en tu casa)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se gana con la Doble Banker?",
+              "match_examples": [
+                {
+                  "match": "FC Cincinnati vs. Nashville SC",
+                  "min_result": "Más de 1.5 Goles Totales (Over 1.5)",
+                  "explanation": "Probabilidad modelo 82%."
+                },
+                {
+                  "match": "LAFC vs. St. Louis CITY SC",
+                  "min_result": "Más de 1.5 Goles Totales (Over 1.5)",
+                  "explanation": "Probabilidad modelo 82%."
+                }
+              ],
+              "payout_example": "Si ambas se cumplen, con $100 cobras $128.00 (+$28.00 neto)."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO C: DOBLE BANKER (28 NOVIEMBRE)\n1. ⚽ FC Cincinnati vs. Nashville SC (Más de 1.5 Goles Totales (Over 1.5)) @ 1.13\n2. ⚽ LAFC vs. St. Louis CITY SC (Más de 1.5 Goles Totales (Over 1.5)) @ 1.13"
+          }
+        }
+      },
+      "metrics": {
+        "totalModes": 3,
+        "simulatedTotalStake": 500.0,
+        "evaluated": false,
+        "netPnL": 0.0,
+        "roiPct": "0.0%"
+      },
+      "has_hybrid_edition": true,
+      "hybrid_edition": {
+        "title": "Módulo de Arbitraje Híbrido Multideporte (Fútbol + Basketball)",
+        "subtitle": "Fusión cuantitativa del fútbol con las mejores asimetrías de Basketball.",
+        "trigger_reason": "ACTIVADO: Arbitraje multideporte combinando FC Cincinnati vs. Nashville SC con Charlotte Hornets vs. Brooklyn Nets y Washington Wizards vs. Orlando Magic.",
+        "active_sports": [
+          "Football",
+          "Basketball"
+        ],
+        "expectedWinRate": "65.5%",
+        "avgOdds": 1.46,
+        "combinedEv": "-4.5%",
+        "picks": [
+          {
+            "sourceName": "ESPN / DraftKings",
+            "sport": "Football",
+            "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+            "match": "FC Cincinnati vs. Nashville SC",
+            "tournament": "MLS (17:30 CST)",
+            "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+            "odds": 1.56,
+            "confidencePct": 61,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -180 → @ 1.56; prob. de mercado sin margen 61%; forma últimos 5 FC Cincinnati WWLWD vs Nashville SC LWWDW; goles esperados (Poisson) 3.14; Últimos 5: FC Cincinnati (7 anotados / 5 recibidos goles) vs Nashville SC (7 anotados / 3 recibidos); prob. modelo 61%; EV -5.6%.",
+            "markets": [
+              {
+                "type": "TOTAL",
+                "side": "over",
+                "line": 2.5
+              }
+            ],
+            "espnEventId": "401933722",
+            "espnLeague": "usa.1",
+            "kickoffLocal": "2026-11-28 17:30",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "TQL Stadium",
+            "singleReturn": 156.0,
+            "safeSelection": "Más de 1.5 Goles Totales (Over 1.5)",
+            "safeOdds": 1.13
+          },
+          {
+            "sourceName": "NBA Second Spectrum",
+            "sport": "Basketball",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "match": "Charlotte Hornets vs. Brooklyn Nets",
+            "tournament": "NBA 2026-27 (17:00 CST)",
+            "selection": "Charlotte Hornets Ganador Directo (Moneyline)",
+            "odds": 1.38,
+            "confidencePct": 70,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -263 → @ 1.38; prob. de mercado sin margen 70%; forma últimos 5 Charlotte Hornets — vs Brooklyn Nets —; Predictor Oficial ESPN: Charlotte Hornets 64.5% vs Brooklyn Nets 35.5%; Últimos 5: Charlotte Hornets (418 anotados / 448 recibidos pts) vs Brooklyn Nets (538 anotados / 613 recibidos); prob. modelo 70%; EV -3.9%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "home"
+              }
+            ],
+            "espnEventId": "401910047",
+            "espnLeague": "basketball/nba",
+            "kickoffLocal": "2026-11-28 17:00",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Spectrum Center",
+            "singleReturn": 138.0,
+            "safeSelection": "Charlotte Hornets Ganador Directo (Moneyline)",
+            "safeOdds": 1.38
+          },
+          {
+            "sourceName": "NBA Second Spectrum",
+            "sport": "Basketball",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "match": "Washington Wizards vs. Orlando Magic",
+            "tournament": "NBA 2026-27 (16:00 CST)",
+            "selection": "Orlando Magic Ganador Directo (Moneyline)",
+            "odds": 1.45,
+            "confidencePct": 66,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -222 → @ 1.45; prob. de mercado sin margen 66%; forma últimos 5 Washington Wizards — vs Orlando Magic —; Predictor Oficial ESPN: Washington Wizards 46.3% vs Orlando Magic 53.7%; Últimos 5: Washington Wizards (553 anotados / 556 recibidos pts) vs Orlando Magic (526 anotados / 557 recibidos); prob. modelo 66%; EV -4.0%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "away"
+              }
+            ],
+            "espnEventId": "401910046",
+            "espnLeague": "basketball/nba",
+            "kickoffLocal": "2026-11-28 16:00",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Capital One Arena",
+            "singleReturn": 145.0,
+            "safeSelection": "Orlando Magic Ganador Directo (Moneyline)",
+            "safeOdds": 1.45
+          }
+        ],
+        "strategies": {
+          "modo_a_simples": {
+            "id": "STRATEGY-HYBRID-A",
+            "modeName": "Modo A: Simples Híbridas (Fútbol + Basketball)",
+            "modeShort": "Modo A: Simples Híbridas (65.5% Win Rate)",
+            "badge": "MÁXIMO WIN RATE HÍBRIDO",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "tagColor": "purple",
+            "description": "3 Selecciones multideporte de élite para el Sábado 28 de Noviembre. Cada acierto cobra por separado amortizando el riesgo.",
+            "avgOdds": 1.46,
+            "expectedWinRate": "65.5%",
+            "combinedEv": "-4.5%",
+            "recommendedStake": "1.0% por selección (Flat Staking)",
+            "riskLevel": "MÍNIMO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "FC Cincinnati vs. Nashville SC",
+                "tournament": "MLS (17:30 CST)",
+                "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+                "odds": 1.56,
+                "confidencePct": 61,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -180 → @ 1.56; prob. de mercado sin margen 61%; forma últimos 5 FC Cincinnati WWLWD vs Nashville SC LWWDW; goles esperados (Poisson) 3.14; Últimos 5: FC Cincinnati (7 anotados / 5 recibidos goles) vs Nashville SC (7 anotados / 3 recibidos); prob. modelo 61%; EV -5.6%.",
+                "markets": [
+                  {
+                    "type": "TOTAL",
+                    "side": "over",
+                    "line": 2.5
+                  }
+                ],
+                "espnEventId": "401933722",
+                "espnLeague": "usa.1",
+                "kickoffLocal": "2026-11-28 17:30",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "TQL Stadium",
+                "singleReturn": 156.0,
+                "safeSelection": "Más de 1.5 Goles Totales (Over 1.5)",
+                "safeOdds": 1.13
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Charlotte Hornets vs. Brooklyn Nets",
+                "tournament": "NBA 2026-27 (17:00 CST)",
+                "selection": "Charlotte Hornets Ganador Directo (Moneyline)",
+                "odds": 1.38,
+                "confidencePct": 70,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -263 → @ 1.38; prob. de mercado sin margen 70%; forma últimos 5 Charlotte Hornets — vs Brooklyn Nets —; Predictor Oficial ESPN: Charlotte Hornets 64.5% vs Brooklyn Nets 35.5%; Últimos 5: Charlotte Hornets (418 anotados / 448 recibidos pts) vs Brooklyn Nets (538 anotados / 613 recibidos); prob. modelo 70%; EV -3.9%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401910047",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-11-28 17:00",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Spectrum Center",
+                "singleReturn": 138.0,
+                "safeSelection": "Charlotte Hornets Ganador Directo (Moneyline)",
+                "safeOdds": 1.38
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Washington Wizards vs. Orlando Magic",
+                "tournament": "NBA 2026-27 (16:00 CST)",
+                "selection": "Orlando Magic Ganador Directo (Moneyline)",
+                "odds": 1.45,
+                "confidencePct": 66,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -222 → @ 1.45; prob. de mercado sin margen 66%; forma últimos 5 Washington Wizards — vs Orlando Magic —; Predictor Oficial ESPN: Washington Wizards 46.3% vs Orlando Magic 53.7%; Últimos 5: Washington Wizards (553 anotados / 556 recibidos pts) vs Orlando Magic (526 anotados / 557 recibidos); prob. modelo 66%; EV -4.0%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401910046",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-11-28 16:00",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Capital One Arena",
+                "singleReturn": 145.0,
+                "safeSelection": "Orlando Magic Ganador Directo (Moneyline)",
+                "safeOdds": 1.45
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Abre tu casa de apuestas (Caliente, Bet365, Betano, DraftKings, etc.).",
+                "Coloca 3 apuestas SIMPLES independientes: FC Cincinnati vs. Nashville SC, Charlotte Hornets vs. Brooklyn Nets y Washington Wizards vs. Orlando Magic.",
+                "Apuesta el mismo monto en cada una (ej. $100)."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se cobra con las Simples Híbridas?",
+                "match_examples": [
+                  {
+                    "match": "FC Cincinnati vs. Nashville SC",
+                    "min_result": "Más de 2.5 Goles Totales (Over 2.5)",
+                    "explanation": "Cobras $156.00."
+                  },
+                  {
+                    "match": "Charlotte Hornets vs. Brooklyn Nets",
+                    "min_result": "Charlotte Hornets Ganador Directo (Moneyline)",
+                    "explanation": "Cobras $138.00."
+                  },
+                  {
+                    "match": "Washington Wizards vs. Orlando Magic",
+                    "min_result": "Orlando Magic Ganador Directo (Moneyline)",
+                    "explanation": "Cobras $145.00."
+                  }
+                ],
+                "payout_example": "Con 2 aciertos de 3 aseguras ganancia neta. Con pleno cobras $439.00."
+              },
+              "copy_text": "👑 BLACK ROYAL — SIMPLES HÍBRIDAS (28 NOVIEMBRE)\n1. FC Cincinnati vs. Nashville SC: Más de 2.5 Goles Totales (Over 2.5) @ 1.56\n2. Charlotte Hornets vs. Brooklyn Nets: Charlotte Hornets Ganador Directo (Moneyline) @ 1.38\n3. Washington Wizards vs. Orlando Magic: Orlando Magic Ganador Directo (Moneyline) @ 1.45"
+            }
+          },
+          "modo_b_sistema": {
+            "id": "STRATEGY-HYBRID-B",
+            "modeName": "Modo B: Sistema 2 de 3 Híbrido (Trixie / Round Robin)",
+            "modeShort": "Modo B: Sistema 2/3 Híbrido (Seguro contra 1 Fallo)",
+            "badge": "SEGURO MULTIDEPORTE",
+            "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+            "tagColor": "cyan",
+            "description": "4 combinadas automáticas (3 Dobles + 1 Triple) combinando Fútbol y deportes americanos. Si 1 falla, ¡cobras la doble correspondiente!",
+            "totalCombinations": "4 Apuestas (3 Dobles + 1 Triple)",
+            "expectedWinRate": "72.6%",
+            "combinedEv": "-9.8%",
+            "recommendedStake": "$25 por combinación ($100 total)",
+            "riskLevel": "BAJO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "FC Cincinnati vs. Nashville SC",
+                "tournament": "MLS (17:30 CST)",
+                "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+                "odds": 1.56,
+                "confidencePct": 61,
+                "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -180 → @ 1.56; prob. de mercado sin margen 61%; forma últimos 5 FC Cincinnati WWLWD vs Nashville SC LWWDW; goles esperados (Poisson) 3.14; Últimos 5: FC Cincinnati (7 anotados / 5 recibidos goles) vs Nashville SC (7 anotados / 3 recibidos); prob. modelo 61%; EV -5.6%.",
+                "markets": [
+                  {
+                    "type": "TOTAL",
+                    "side": "over",
+                    "line": 2.5
+                  }
+                ],
+                "espnEventId": "401933722",
+                "espnLeague": "usa.1",
+                "kickoffLocal": "2026-11-28 17:30",
+                "oddsEstimated": false,
+                "verified": true
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Charlotte Hornets vs. Brooklyn Nets",
+                "tournament": "NBA 2026-27 (17:00 CST)",
+                "selection": "Charlotte Hornets Ganador Directo (Moneyline)",
+                "odds": 1.38,
+                "confidencePct": 70,
+                "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -263 → @ 1.38; prob. de mercado sin margen 70%; forma últimos 5 Charlotte Hornets — vs Brooklyn Nets —; Predictor Oficial ESPN: Charlotte Hornets 64.5% vs Brooklyn Nets 35.5%; Últimos 5: Charlotte Hornets (418 anotados / 448 recibidos pts) vs Brooklyn Nets (538 anotados / 613 recibidos); prob. modelo 70%; EV -3.9%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401910047",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-11-28 17:00",
+                "oddsEstimated": false,
+                "verified": true
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Washington Wizards vs. Orlando Magic",
+                "tournament": "NBA 2026-27 (16:00 CST)",
+                "selection": "Orlando Magic Ganador Directo (Moneyline)",
+                "odds": 1.45,
+                "confidencePct": 66,
+                "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -222 → @ 1.45; prob. de mercado sin margen 66%; forma últimos 5 Washington Wizards — vs Orlando Magic —; Predictor Oficial ESPN: Washington Wizards 46.3% vs Orlando Magic 53.7%; Últimos 5: Washington Wizards (553 anotados / 556 recibidos pts) vs Orlando Magic (526 anotados / 557 recibidos); prob. modelo 66%; EV -4.0%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401910046",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-11-28 16:00",
+                "oddsEstimated": false,
+                "verified": true
+              }
+            ],
+            "combinations": [
+              {
+                "name": "Doble 1 (FC Cincinnati + Charlotte Hornets)",
+                "odds": 2.15,
+                "formula": "1.56 × 1.38"
+              },
+              {
+                "name": "Doble 2 (FC Cincinnati + Washington Wizards)",
+                "odds": 2.26,
+                "formula": "1.56 × 1.45"
+              },
+              {
+                "name": "Doble 3 (Charlotte Hornets + Washington Wizards)",
+                "odds": 2.0,
+                "formula": "1.38 × 1.45"
+              },
+              {
+                "name": "Triple (Pleno Multideporte)",
+                "odds": 3.12,
+                "formula": "1.56 × 1.38 × 1.45"
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Selecciona los 3 eventos en el cupón.",
+                "Elige pestaña Sistema → Trixie.",
+                "Apuesta $25 por línea ($100 total)."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se cobra con el Sistema Híbrido?",
+                "match_examples": [
+                  {
+                    "match": "Escenario 2 de 3 (FC Cincinnati + Charlotte Hornets)",
+                    "min_result": "Ganan los 2 primeros",
+                    "explanation": "Cobras Doble 1 (@ 2.15x): $53.75 amortizando."
+                  },
+                  {
+                    "match": "Escenario Pleno 3 de 3",
+                    "min_result": "Cumplen los 3",
+                    "explanation": "Cobras las 3 Dobles + Triple: $238.25."
+                  }
+                ],
+                "payout_example": "Con $100 cobras hasta $238.25 si aciertan los 3, o amortizas si 1 falla."
+              },
+              "copy_text": "👑 BLACK ROYAL — SISTEMA 2/3 HÍBRIDO (28 NOVIEMBRE)\n• Pick A: FC Cincinnati vs. Nashville SC (Más de 2.5 Goles Totales (Over 2.5)) @ 1.56\n• Pick B: Charlotte Hornets vs. Brooklyn Nets (Charlotte Hornets Ganador Directo (Moneyline)) @ 1.38\n• Pick C: Washington Wizards vs. Orlando Magic (Orlando Magic Ganador Directo (Moneyline)) @ 1.45"
+            }
+          },
+          "modo_c_banker": {
+            "id": "STRATEGY-HYBRID-C",
+            "modeName": "Modo C: Doble Banker Híbrida (Duplicador @ 1.56x)",
+            "modeShort": "Modo C: Doble Banker Híbrida (@ 1.56x)",
+            "badge": "DUPLICADOR HÍBRIDO",
+            "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+            "tagColor": "amber",
+            "description": "Combinada estricta de solo 2 eventos de altísima certeza: FC Cincinnati vs. Nashville SC y Charlotte Hornets vs. Brooklyn Nets.",
+            "totalOdds": 1.56,
+            "fairOdds": 1.75,
+            "expectedWinRate": "57.1%",
+            "combinedEv": "-10.9%",
+            "recommendedStake": "2.5% – 3.0% Bankroll",
+            "riskLevel": "BAJO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "FC Cincinnati vs. Nashville SC",
+                "tournament": "MLS (17:30 CST)",
+                "selection": "Más de 1.5 Goles Totales (Over 1.5)",
+                "odds": 1.13,
+                "confidencePct": 82,
+                "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.13; prob. de mercado sin margen 82%; forma últimos 5 FC Cincinnati WWLWD vs Nashville SC LWWDW; goles esperados (Poisson) 3.14; Últimos 5: FC Cincinnati (7 anotados / 5 recibidos goles) vs Nashville SC (7 anotados / 3 recibidos); prob. modelo 82%; EV -7.5%.",
+                "markets": [
+                  {
+                    "type": "TOTAL",
+                    "side": "over",
+                    "line": 1.5
+                  }
+                ],
+                "espnEventId": "401933722",
+                "espnLeague": "usa.1",
+                "kickoffLocal": "2026-11-28 17:30",
+                "oddsEstimated": true,
+                "verified": true,
+                "stadium": "TQL Stadium",
+                "singleReturn": 113.0
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Charlotte Hornets vs. Brooklyn Nets",
+                "tournament": "NBA 2026-27 (17:00 CST)",
+                "selection": "Charlotte Hornets Ganador Directo (Moneyline)",
+                "odds": 1.38,
+                "confidencePct": 70,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -263 → @ 1.38; prob. de mercado sin margen 70%; forma últimos 5 Charlotte Hornets — vs Brooklyn Nets —; Predictor Oficial ESPN: Charlotte Hornets 64.5% vs Brooklyn Nets 35.5%; Últimos 5: Charlotte Hornets (418 anotados / 448 recibidos pts) vs Brooklyn Nets (538 anotados / 613 recibidos); prob. modelo 70%; EV -3.9%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401910047",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-11-28 17:00",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Spectrum Center",
+                "singleReturn": 138.0
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Abre tu casa de apuestas.",
+                "Selecciona: FC Cincinnati vs. Nashville SC y Charlotte Hornets vs. Brooklyn Nets.",
+                "Coloca Parlay / Combinada @ 1.56x."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se gana con la Doble Banker Híbrida?",
+                "match_examples": [
+                  {
+                    "match": "FC Cincinnati vs. Nashville SC",
+                    "min_result": "Más de 1.5 Goles Totales (Over 1.5)",
+                    "explanation": "Probabilidad modelo 82%."
+                  },
+                  {
+                    "match": "Charlotte Hornets vs. Brooklyn Nets",
+                    "min_result": "Charlotte Hornets Ganador Directo (Moneyline)",
+                    "explanation": "Probabilidad modelo 70%."
+                  }
+                ],
+                "payout_example": "Si ambos cumplen, con $100 cobras $156.00."
+              },
+              "copy_text": "👑 BLACK ROYAL — DOBLE BANKER HÍBRIDA (28 NOVIEMBRE)\n1. FC Cincinnati vs. Nashville SC (Más de 1.5 Goles Totales (Over 1.5)) @ 1.13\n2. Charlotte Hornets vs. Brooklyn Nets (Charlotte Hornets Ganador Directo (Moneyline)) @ 1.38"
             }
           }
         }
