@@ -51104,7 +51104,7 @@
     "2026-11-28": {
       "date": "2026-11-28",
       "saved_at": "2026-11-28 15:27:23",
-      "status": "PENDING_EVALUATION",
+      "status": "EVALUATED",
       "strategies": {
         "modo_a_simples": {
           "id": "STRATEGY-MODO-A",
@@ -51224,7 +51224,8 @@
               "payout_example": "Con $100 por selección: los 3 aciertos pagan $469.00."
             },
             "copy_text": "👑 BLACK ROYAL — MODO A: SIMPLES (28 NOVIEMBRE)\n1. ⚽ FC Cincinnati vs. Nashville SC: Más de 2.5 Goles Totales (Over 2.5) @ 1.56\n2. ⚽ LAFC vs. St. Louis CITY SC: Más de 2.5 Goles Totales (Over 2.5) @ 1.56\n3. ⚽ Botafogo vs. Bahia: Menos de 3.5 Goles Totales (Under 3.5) @ 1.57"
-          }
+          },
+          "status": "PARTIAL"
         },
         "modo_b_sistema": {
           "id": "STRATEGY-MODO-B",
@@ -51360,7 +51361,8 @@
               "payout_example": "Con $100 cobras hasta $278.75 si aciertan los 3."
             },
             "copy_text": "👑 BLACK ROYAL — MODO B: SISTEMA 2/3 (28 NOVIEMBRE)\n• Pick A: ⚽ FC Cincinnati vs. Nashville SC (Más de 2.5 Goles Totales (Over 2.5)) @ 1.56\n• Pick B: ⚽ LAFC vs. St. Louis CITY SC (Más de 2.5 Goles Totales (Over 2.5)) @ 1.56\n• Pick C: ⚽ Botafogo vs. Bahia (Menos de 3.5 Goles Totales (Under 3.5)) @ 1.57"
-          }
+          },
+          "status": "PARTIAL"
         },
         "modo_c_banker": {
           "id": "STRATEGY-MODO-C",
@@ -51451,15 +51453,21 @@
               "payout_example": "Si ambas se cumplen, con $100 cobras $128.00 (+$28.00 neto)."
             },
             "copy_text": "👑 BLACK ROYAL — MODO C: DOBLE BANKER (28 NOVIEMBRE)\n1. ⚽ FC Cincinnati vs. Nashville SC (Más de 1.5 Goles Totales (Over 1.5)) @ 1.13\n2. ⚽ LAFC vs. St. Louis CITY SC (Más de 1.5 Goles Totales (Over 1.5)) @ 1.13"
-          }
+          },
+          "status": "LOST"
         }
       },
       "metrics": {
         "totalModes": 3,
         "simulatedTotalStake": 500.0,
-        "evaluated": false,
-        "netPnL": 0.0,
-        "roiPct": "0.0%"
+        "evaluated": true,
+        "netPnL": -125.77,
+        "roiPct": "-25.2%",
+        "wonModes": 1,
+        "simulatedTotalReturn": 374.23,
+        "winRate": "60.0% de selecciones (3/5) | Modo A $313.00 (2/3) + Modo B $61.23 + Modo C $0.00",
+        "evaluatedAt": "2026-11-29 15:29:48",
+        "auditSource": "ESPN API (marcadores oficiales) — liquidación automática pronostico_diario.py"
       },
       "has_hybrid_edition": true,
       "hybrid_edition": {
@@ -51677,7 +51685,8 @@
                 "payout_example": "Con 2 aciertos de 3 aseguras ganancia neta. Con pleno cobras $439.00."
               },
               "copy_text": "👑 BLACK ROYAL — SIMPLES HÍBRIDAS (28 NOVIEMBRE)\n1. FC Cincinnati vs. Nashville SC: Más de 2.5 Goles Totales (Over 2.5) @ 1.56\n2. Charlotte Hornets vs. Brooklyn Nets: Charlotte Hornets Ganador Directo (Moneyline) @ 1.38\n3. Washington Wizards vs. Orlando Magic: Orlando Magic Ganador Directo (Moneyline) @ 1.45"
-            }
+            },
+            "status": "PARTIAL"
           },
           "modo_b_sistema": {
             "id": "STRATEGY-HYBRID-B",
@@ -51806,7 +51815,8 @@
                 "payout_example": "Con $100 cobras hasta $238.25 si aciertan los 3, o amortizas si 1 falla."
               },
               "copy_text": "👑 BLACK ROYAL — SISTEMA 2/3 HÍBRIDO (28 NOVIEMBRE)\n• Pick A: FC Cincinnati vs. Nashville SC (Más de 2.5 Goles Totales (Over 2.5)) @ 1.56\n• Pick B: Charlotte Hornets vs. Brooklyn Nets (Charlotte Hornets Ganador Directo (Moneyline)) @ 1.38\n• Pick C: Washington Wizards vs. Orlando Magic (Orlando Magic Ganador Directo (Moneyline)) @ 1.45"
-            }
+            },
+            "status": "LOST"
           },
           "modo_c_banker": {
             "id": "STRATEGY-HYBRID-C",
@@ -51896,6 +51906,824 @@
                 "payout_example": "Si ambos cumplen, con $100 cobras $156.00."
               },
               "copy_text": "👑 BLACK ROYAL — DOBLE BANKER HÍBRIDA (28 NOVIEMBRE)\n1. FC Cincinnati vs. Nashville SC (Más de 1.5 Goles Totales (Over 1.5)) @ 1.13\n2. Charlotte Hornets vs. Brooklyn Nets (Charlotte Hornets Ganador Directo (Moneyline)) @ 1.38"
+            },
+            "status": "LOST"
+          }
+        },
+        "metrics": {
+          "totalModes": 3,
+          "wonModes": 0,
+          "simulatedTotalStake": 500.0,
+          "simulatedTotalReturn": 145.0,
+          "netPnL": -355.0,
+          "roiPct": "-71.0%",
+          "winRate": "25.0% de selecciones (1/4) | Modo A $145.00 (1/3) + Modo B $0.00 + Modo C $0.00",
+          "evaluated": true,
+          "evaluatedAt": "2026-11-29 15:29:48",
+          "auditSource": "ESPN API (marcadores oficiales) — liquidación automática pronostico_diario.py"
+        }
+      },
+      "match_results": {
+        "FC Cincinnati vs. Nashville SC": "1-0 — Más de 2.5 Goles Totales (Over 2.5) ❌ | Más de 1.5 Goles Totales (Over 1.5) ❌",
+        "LAFC vs. St. Louis CITY SC": "4-1 — Más de 2.5 Goles Totales (Over 2.5) ✅ | Más de 1.5 Goles Totales (Over 1.5) ✅",
+        "Botafogo vs. Bahia": "1-2 — Menos de 3.5 Goles Totales (Under 3.5) ✅",
+        "Charlotte Hornets vs. Brooklyn Nets": "116-118 — Charlotte Hornets Ganador Directo (Moneyline) ❌",
+        "Washington Wizards vs. Orlando Magic": "91-116 — Orlando Magic Ganador Directo (Moneyline) ✅"
+      },
+      "evaluatedAt": "2026-11-29 15:29:48"
+    },
+    "2026-11-29": {
+      "date": "2026-11-29",
+      "saved_at": "2026-11-29 15:29:49",
+      "status": "PENDING_EVALUATION",
+      "strategies": {
+        "modo_a_simples": {
+          "id": "STRATEGY-MODO-A",
+          "modeName": "Modo A: Apuestas Simples de Valor (100% Fútbol)",
+          "modeShort": "Modo A: Simples Fútbol (60.3% prob. media)",
+          "badge": "MAYOR PROBABILIDAD",
+          "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+          "tagColor": "emerald",
+          "description": "3 selecciones con cuotas reales DraftKings para el Domingo 29 de Noviembre (Liga BetPlay (Colombia), Liga MX, Liga Profesional Argentina). Cada acierto cobra por separado.",
+          "avgOdds": 1.61,
+          "expectedWinRate": "60.3%",
+          "combinedEv": "-4.0%",
+          "recommendedStake": "1.0% por selección (Flat Staking)",
+          "riskLevel": "BAJO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "Boca Juniors vs. Gimnasia La Plata",
+              "tournament": "Liga Profesional Argentina (17:30 CST)",
+              "selection": "Boca Juniors Ganador Directo (1)",
+              "odds": 1.36,
+              "confidencePct": 70,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -280 → @ 1.36; prob. de mercado sin margen 70%; forma últimos 5 Boca Juniors WWWWW vs Gimnasia La Plata WWWWW; goles esperados (Poisson) 2.90; Últimos 5: Boca Juniors (9 anotados / 0 recibidos goles) vs Gimnasia La Plata (10 anotados / 4 recibidos); prob. modelo 70%; EV -5.2%.",
+              "markets": [
+                {
+                  "type": "ML",
+                  "side": "home"
+                }
+              ],
+              "espnEventId": "401936657",
+              "espnLeague": "arg.1",
+              "kickoffLocal": "2026-11-29 17:30",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "Alberto José Armando (La Bombonera)",
+              "singleReturn": 136.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "Cruz Azul vs. León",
+              "tournament": "Liga MX (21:00 CST)",
+              "selection": "Cruz Azul Ganador Directo (1)",
+              "odds": 1.83,
+              "confidencePct": 55,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -120 → @ 1.83; prob. de mercado sin margen 52%; forma últimos 5 Cruz Azul WLWWW vs León LWDLD; goles esperados (Poisson) 2.91; Últimos 5: Cruz Azul (12 anotados / 5 recibidos goles) vs León (5 anotados / 9 recibidos); prob. modelo 55%; EV -0.1%.",
+              "markets": [
+                {
+                  "type": "ML",
+                  "side": "home"
+                }
+              ],
+              "espnEventId": "401932000",
+              "espnLeague": "mex.1",
+              "kickoffLocal": "2026-11-29 21:00",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "Estadio Banorte",
+              "singleReturn": 183.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+              "match": "Independiente Medellín vs. Once Caldas",
+              "tournament": "Liga BetPlay (Colombia) (17:30 CST)",
+              "selection": "Menos de 2.5 Goles Totales (Under 2.5)",
+              "odds": 1.65,
+              "confidencePct": 57,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -155 → @ 1.65; prob. de mercado sin margen 57%; forma últimos 5 Independiente Medellín LWWWW vs Once Caldas LDDDD; goles esperados (Poisson) 2.41; Últimos 5: Independiente Medellín (8 anotados / 4 recibidos goles) vs Once Caldas (4 anotados / 7 recibidos); prob. modelo 57%; EV -6.8%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "under",
+                  "line": 2.5
+                }
+              ],
+              "espnEventId": "401936044",
+              "espnLeague": "col.1",
+              "kickoffLocal": "2026-11-29 17:30",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "Atanasio Girardot",
+              "singleReturn": 165.0
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Abre tu casa de apuestas (Caliente, Bet365, Betano, DraftKings, etc.).",
+              "Busca cada partido y coloca una apuesta SIMPLE independiente en cada selección.",
+              "Apuesta el mismo monto en cada una (ej. $100)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se cobra con las Simples?",
+              "match_examples": [
+                {
+                  "match": "Boca Juniors vs. Gimnasia La Plata",
+                  "min_result": "Boca Juniors Ganador Directo (1)",
+                  "explanation": "Si se cumple cobras $136.00 (+$36.00 neto)."
+                },
+                {
+                  "match": "Cruz Azul vs. León",
+                  "min_result": "Cruz Azul Ganador Directo (1)",
+                  "explanation": "Si se cumple cobras $183.00 (+$83.00 neto)."
+                },
+                {
+                  "match": "Independiente Medellín vs. Once Caldas",
+                  "min_result": "Menos de 2.5 Goles Totales (Under 2.5)",
+                  "explanation": "Si se cumple cobras $165.00 (+$65.00 neto)."
+                }
+              ],
+              "payout_example": "Con $100 por selección: los 3 aciertos pagan $484.00."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO A: SIMPLES (29 NOVIEMBRE)\n1. ⚽ Boca Juniors vs. Gimnasia La Plata: Boca Juniors Ganador Directo (1) @ 1.36\n2. ⚽ Cruz Azul vs. León: Cruz Azul Ganador Directo (1) @ 1.83\n3. ⚽ Independiente Medellín vs. Once Caldas: Menos de 2.5 Goles Totales (Under 2.5) @ 1.65"
+          }
+        },
+        "modo_b_sistema": {
+          "id": "STRATEGY-MODO-B",
+          "modeName": "Modo B: Sistema 2 de 3 (Trixie / Round Robin 100% Fútbol)",
+          "modeShort": "Modo B: Sistema 2/3 (Seguro contra 1 Fallo)",
+          "badge": "SEGURO CONTRA 1 FALLO",
+          "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+          "tagColor": "cyan",
+          "description": "4 combinadas automáticas (3 Dobles + 1 Triple) con las mismas 3 selecciones del Modo A.",
+          "totalCombinations": "4 Apuestas (3 Dobles + 1 Triple)",
+          "expectedWinRate": "65.4%",
+          "combinedEv": "-8.6%",
+          "recommendedStake": "$25 por combinación ($100 total)",
+          "riskLevel": "MEDIO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "Boca Juniors vs. Gimnasia La Plata",
+              "tournament": "Liga Profesional Argentina (17:30 CST)",
+              "selection": "Boca Juniors Ganador Directo (1)",
+              "odds": 1.36,
+              "confidencePct": 70,
+              "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -280 → @ 1.36; prob. de mercado sin margen 70%; forma últimos 5 Boca Juniors WWWWW vs Gimnasia La Plata WWWWW; goles esperados (Poisson) 2.90; Últimos 5: Boca Juniors (9 anotados / 0 recibidos goles) vs Gimnasia La Plata (10 anotados / 4 recibidos); prob. modelo 70%; EV -5.2%.",
+              "markets": [
+                {
+                  "type": "ML",
+                  "side": "home"
+                }
+              ],
+              "espnEventId": "401936657",
+              "espnLeague": "arg.1",
+              "kickoffLocal": "2026-11-29 17:30",
+              "oddsEstimated": false,
+              "verified": true
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "Cruz Azul vs. León",
+              "tournament": "Liga MX (21:00 CST)",
+              "selection": "Cruz Azul Ganador Directo (1)",
+              "odds": 1.83,
+              "confidencePct": 55,
+              "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -120 → @ 1.83; prob. de mercado sin margen 52%; forma últimos 5 Cruz Azul WLWWW vs León LWDLD; goles esperados (Poisson) 2.91; Últimos 5: Cruz Azul (12 anotados / 5 recibidos goles) vs León (5 anotados / 9 recibidos); prob. modelo 55%; EV -0.1%.",
+              "markets": [
+                {
+                  "type": "ML",
+                  "side": "home"
+                }
+              ],
+              "espnEventId": "401932000",
+              "espnLeague": "mex.1",
+              "kickoffLocal": "2026-11-29 21:00",
+              "oddsEstimated": false,
+              "verified": true
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+              "match": "Independiente Medellín vs. Once Caldas",
+              "tournament": "Liga BetPlay (Colombia) (17:30 CST)",
+              "selection": "Menos de 2.5 Goles Totales (Under 2.5)",
+              "odds": 1.65,
+              "confidencePct": 57,
+              "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -155 → @ 1.65; prob. de mercado sin margen 57%; forma últimos 5 Independiente Medellín LWWWW vs Once Caldas LDDDD; goles esperados (Poisson) 2.41; Últimos 5: Independiente Medellín (8 anotados / 4 recibidos goles) vs Once Caldas (4 anotados / 7 recibidos); prob. modelo 57%; EV -6.8%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "under",
+                  "line": 2.5
+                }
+              ],
+              "espnEventId": "401936044",
+              "espnLeague": "col.1",
+              "kickoffLocal": "2026-11-29 17:30",
+              "oddsEstimated": false,
+              "verified": true
+            }
+          ],
+          "combinations": [
+            {
+              "name": "Doble 1 (⚽ Boca Juniors + ⚽ Cruz Azul)",
+              "odds": 2.49,
+              "formula": "1.36 × 1.83"
+            },
+            {
+              "name": "Doble 2 (⚽ Boca Juniors + ⚽ Independiente Medellín)",
+              "odds": 2.24,
+              "formula": "1.36 × 1.65"
+            },
+            {
+              "name": "Doble 3 (⚽ Cruz Azul + ⚽ Independiente Medellín)",
+              "odds": 3.02,
+              "formula": "1.83 × 1.65"
+            },
+            {
+              "name": "Triple (Pleno 3/3)",
+              "odds": 4.11,
+              "formula": "1.36 × 1.83 × 1.65"
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Agrega las 3 selecciones al cupón.",
+              "Elige 'Sistema' → 'Trixie' (3 dobles + 1 triple).",
+              "Apuesta $25 por línea ($100 total)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se cobra con el Sistema 2/3?",
+              "match_examples": [
+                {
+                  "match": "Escenario 2 de 3 (Boca Juniors + Cruz Azul)",
+                  "min_result": "Fallan solo el tercero",
+                  "explanation": "Cobras la Doble 1: $62.25."
+                },
+                {
+                  "match": "Escenario 2 de 3 (Boca Juniors + Independiente Medellín)",
+                  "min_result": "Falla solo el segundo",
+                  "explanation": "Cobras la Doble 2: $56.00."
+                },
+                {
+                  "match": "Escenario Pleno 3 de 3",
+                  "min_result": "Aciertan los 3",
+                  "explanation": "Cobras $296.50."
+                }
+              ],
+              "payout_example": "Con $100 cobras hasta $296.50 si aciertan los 3."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO B: SISTEMA 2/3 (29 NOVIEMBRE)\n• Pick A: ⚽ Boca Juniors vs. Gimnasia La Plata (Boca Juniors Ganador Directo (1)) @ 1.36\n• Pick B: ⚽ Cruz Azul vs. León (Cruz Azul Ganador Directo (1)) @ 1.83\n• Pick C: ⚽ Independiente Medellín vs. Once Caldas (Menos de 2.5 Goles Totales (Under 2.5)) @ 1.65"
+          }
+        },
+        "modo_c_banker": {
+          "id": "STRATEGY-MODO-C",
+          "modeName": "Modo C: Doble Banker 100% Fútbol (2 Legs)",
+          "modeShort": "Modo C: Doble Banker (@ 1.68x)",
+          "badge": "BAJA VOLATILIDAD",
+          "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+          "tagColor": "amber",
+          "description": "Combinada de 2 piernas de alta probabilidad (Boca Juniors vs. Gimnasia La Plata y Cruz Azul vs. León).",
+          "totalOdds": 1.68,
+          "fairOdds": 1.8,
+          "expectedWinRate": "55.7%",
+          "combinedEv": "-6.4%",
+          "recommendedStake": "2.0% – 3.0% Bankroll",
+          "riskLevel": "BAJO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "Boca Juniors vs. Gimnasia La Plata",
+              "tournament": "Liga Profesional Argentina (17:30 CST)",
+              "selection": "Boca Juniors Doble Oportunidad (1X) + Más 1.5 Goles Totales",
+              "odds": 1.34,
+              "confidencePct": 71,
+              "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.34; prob. de mercado sin margen 71%; forma últimos 5 Boca Juniors WWWWW vs Gimnasia La Plata WWWWW; goles esperados (Poisson) 2.90; Últimos 5: Boca Juniors (9 anotados / 0 recibidos goles) vs Gimnasia La Plata (10 anotados / 4 recibidos); prob. modelo 71%; EV -5.3%.",
+              "markets": [
+                {
+                  "type": "DC",
+                  "side": "1X"
+                },
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 1.5
+                }
+              ],
+              "espnEventId": "401936657",
+              "espnLeague": "arg.1",
+              "kickoffLocal": "2026-11-29 17:30",
+              "oddsEstimated": true,
+              "verified": true,
+              "stadium": "Alberto José Armando (La Bombonera)",
+              "singleReturn": 134.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "Cruz Azul vs. León",
+              "tournament": "Liga MX (21:00 CST)",
+              "selection": "Cruz Azul Doble Oportunidad (1X)",
+              "odds": 1.25,
+              "confidencePct": 79,
+              "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.25; prob. de mercado sin margen 76%; forma últimos 5 Cruz Azul WLWWW vs León LWDLD; goles esperados (Poisson) 2.91; Últimos 5: Cruz Azul (12 anotados / 5 recibidos goles) vs León (5 anotados / 9 recibidos); prob. modelo 79%; EV -1.7%.",
+              "markets": [
+                {
+                  "type": "DC",
+                  "side": "1X"
+                }
+              ],
+              "espnEventId": "401932000",
+              "espnLeague": "mex.1",
+              "kickoffLocal": "2026-11-29 21:00",
+              "oddsEstimated": true,
+              "verified": true,
+              "stadium": "Estadio Banorte",
+              "singleReturn": 125.0
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Abre tu casa de apuestas.",
+              "Selecciona: Boca Juniors vs. Gimnasia La Plata (Boca Juniors Doble Oportunidad (1X) + Más 1.5 Goles Totales) y Cruz Azul vs. León (Cruz Azul Doble Oportunidad (1X)).",
+              "Coloca una Combinada / Parlay. Cuota aprox.: 1.68x (verifica la cuota real en tu casa)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se gana con la Doble Banker?",
+              "match_examples": [
+                {
+                  "match": "Boca Juniors vs. Gimnasia La Plata",
+                  "min_result": "Boca Juniors Doble Oportunidad (1X) + Más 1.5 Goles Totales",
+                  "explanation": "Probabilidad modelo 71%."
+                },
+                {
+                  "match": "Cruz Azul vs. León",
+                  "min_result": "Cruz Azul Doble Oportunidad (1X)",
+                  "explanation": "Probabilidad modelo 79%."
+                }
+              ],
+              "payout_example": "Si ambas se cumplen, con $100 cobras $168.00 (+$68.00 neto)."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO C: DOBLE BANKER (29 NOVIEMBRE)\n1. ⚽ Boca Juniors vs. Gimnasia La Plata (Boca Juniors Doble Oportunidad (1X) + Más 1.5 Goles Totales) @ 1.34\n2. ⚽ Cruz Azul vs. León (Cruz Azul Doble Oportunidad (1X)) @ 1.25"
+          }
+        }
+      },
+      "metrics": {
+        "totalModes": 3,
+        "simulatedTotalStake": 500.0,
+        "evaluated": false,
+        "netPnL": 0.0,
+        "roiPct": "0.0%"
+      },
+      "has_hybrid_edition": true,
+      "hybrid_edition": {
+        "title": "Módulo de Arbitraje Híbrido Multideporte (Fútbol + Basketball + NFL)",
+        "subtitle": "Fusión cuantitativa del fútbol con las mejores asimetrías de Basketball.",
+        "trigger_reason": "ACTIVADO: Arbitraje multideporte combinando Boca Juniors vs. Gimnasia La Plata con Sacramento Kings vs. Minnesota Timberwolves y Cleveland Browns vs. Las Vegas Raiders.",
+        "active_sports": [
+          "Football",
+          "Basketball",
+          "NFL"
+        ],
+        "expectedWinRate": "71.5%",
+        "avgOdds": 1.34,
+        "combinedEv": "-4.4%",
+        "picks": [
+          {
+            "sourceName": "ESPN / DraftKings",
+            "sport": "Football",
+            "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+            "match": "Boca Juniors vs. Gimnasia La Plata",
+            "tournament": "Liga Profesional Argentina (17:30 CST)",
+            "selection": "Boca Juniors Ganador Directo (1)",
+            "odds": 1.36,
+            "confidencePct": 70,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -280 → @ 1.36; prob. de mercado sin margen 70%; forma últimos 5 Boca Juniors WWWWW vs Gimnasia La Plata WWWWW; goles esperados (Poisson) 2.90; Últimos 5: Boca Juniors (9 anotados / 0 recibidos goles) vs Gimnasia La Plata (10 anotados / 4 recibidos); prob. modelo 70%; EV -5.2%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "home"
+              }
+            ],
+            "espnEventId": "401936657",
+            "espnLeague": "arg.1",
+            "kickoffLocal": "2026-11-29 17:30",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Alberto José Armando (La Bombonera)",
+            "singleReturn": 136.0,
+            "safeSelection": "Más de 1.5 Goles Totales (Over 1.5)",
+            "safeOdds": 1.21
+          },
+          {
+            "sourceName": "NBA Second Spectrum",
+            "sport": "Basketball",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "match": "Sacramento Kings vs. Minnesota Timberwolves",
+            "tournament": "NBA 2026-27 (20:00 CST)",
+            "selection": "Minnesota Timberwolves Ganador Directo (Moneyline)",
+            "odds": 1.26,
+            "confidencePct": 76,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -380 → @ 1.26; prob. de mercado sin margen 76%; forma últimos 5 Sacramento Kings — vs Minnesota Timberwolves —; Predictor Oficial ESPN: Sacramento Kings 24.2% vs Minnesota Timberwolves 75.8%; Últimos 5: Sacramento Kings (525 anotados / 582 recibidos pts) vs Minnesota Timberwolves (567 anotados / 533 recibidos); prob. modelo 76%; EV -4.0%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "away"
+              }
+            ],
+            "espnEventId": "401910060",
+            "espnLeague": "basketball/nba",
+            "kickoffLocal": "2026-11-29 20:00",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Golden 1 Center",
+            "singleReturn": 126.0,
+            "safeSelection": "Minnesota Timberwolves Ganador Directo (Moneyline)",
+            "safeOdds": 1.26
+          },
+          {
+            "sourceName": "Next Gen Stats NFL",
+            "sport": "NFL",
+            "badgeClass": "bg-orange-500/15 text-orange-400 border-orange-500/30",
+            "match": "Cleveland Browns vs. Las Vegas Raiders",
+            "tournament": "NFL 2026 (19:20 CST)",
+            "selection": "Cleveland Browns Ganador Directo (Moneyline)",
+            "odds": 1.4,
+            "confidencePct": 69,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -251 → @ 1.40; prob. de mercado sin margen 69%; forma últimos 5 Cleveland Browns — vs Las Vegas Raiders —; Predictor Oficial ESPN: Cleveland Browns 66.9% vs Las Vegas Raiders 32.8%; Últimos 5: Cleveland Browns (73 anotados / 85 recibidos pts) vs Las Vegas Raiders (113 anotados / 165 recibidos); prob. modelo 69%; EV -3.9%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "home"
+              }
+            ],
+            "espnEventId": "401873086",
+            "espnLeague": "football/nfl",
+            "kickoffLocal": "2026-11-29 19:20",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Huntington Bank Field",
+            "singleReturn": 140.0,
+            "safeSelection": "Cleveland Browns Ganador Directo (Moneyline)",
+            "safeOdds": 1.4
+          }
+        ],
+        "strategies": {
+          "modo_a_simples": {
+            "id": "STRATEGY-HYBRID-A",
+            "modeName": "Modo A: Simples Híbridas (Fútbol + Basketball + NFL)",
+            "modeShort": "Modo A: Simples Híbridas (71.5% Win Rate)",
+            "badge": "MÁXIMO WIN RATE HÍBRIDO",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "tagColor": "purple",
+            "description": "3 Selecciones multideporte de élite para el Domingo 29 de Noviembre. Cada acierto cobra por separado amortizando el riesgo.",
+            "avgOdds": 1.34,
+            "expectedWinRate": "71.5%",
+            "combinedEv": "-4.4%",
+            "recommendedStake": "1.0% por selección (Flat Staking)",
+            "riskLevel": "MÍNIMO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "Boca Juniors vs. Gimnasia La Plata",
+                "tournament": "Liga Profesional Argentina (17:30 CST)",
+                "selection": "Boca Juniors Ganador Directo (1)",
+                "odds": 1.36,
+                "confidencePct": 70,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -280 → @ 1.36; prob. de mercado sin margen 70%; forma últimos 5 Boca Juniors WWWWW vs Gimnasia La Plata WWWWW; goles esperados (Poisson) 2.90; Últimos 5: Boca Juniors (9 anotados / 0 recibidos goles) vs Gimnasia La Plata (10 anotados / 4 recibidos); prob. modelo 70%; EV -5.2%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401936657",
+                "espnLeague": "arg.1",
+                "kickoffLocal": "2026-11-29 17:30",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Alberto José Armando (La Bombonera)",
+                "singleReturn": 136.0,
+                "safeSelection": "Más de 1.5 Goles Totales (Over 1.5)",
+                "safeOdds": 1.21
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Sacramento Kings vs. Minnesota Timberwolves",
+                "tournament": "NBA 2026-27 (20:00 CST)",
+                "selection": "Minnesota Timberwolves Ganador Directo (Moneyline)",
+                "odds": 1.26,
+                "confidencePct": 76,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -380 → @ 1.26; prob. de mercado sin margen 76%; forma últimos 5 Sacramento Kings — vs Minnesota Timberwolves —; Predictor Oficial ESPN: Sacramento Kings 24.2% vs Minnesota Timberwolves 75.8%; Últimos 5: Sacramento Kings (525 anotados / 582 recibidos pts) vs Minnesota Timberwolves (567 anotados / 533 recibidos); prob. modelo 76%; EV -4.0%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401910060",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-11-29 20:00",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Golden 1 Center",
+                "singleReturn": 126.0,
+                "safeSelection": "Minnesota Timberwolves Ganador Directo (Moneyline)",
+                "safeOdds": 1.26
+              },
+              {
+                "sourceName": "Next Gen Stats NFL",
+                "sport": "NFL",
+                "badgeClass": "bg-orange-500/15 text-orange-400 border-orange-500/30",
+                "match": "Cleveland Browns vs. Las Vegas Raiders",
+                "tournament": "NFL 2026 (19:20 CST)",
+                "selection": "Cleveland Browns Ganador Directo (Moneyline)",
+                "odds": 1.4,
+                "confidencePct": 69,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -251 → @ 1.40; prob. de mercado sin margen 69%; forma últimos 5 Cleveland Browns — vs Las Vegas Raiders —; Predictor Oficial ESPN: Cleveland Browns 66.9% vs Las Vegas Raiders 32.8%; Últimos 5: Cleveland Browns (73 anotados / 85 recibidos pts) vs Las Vegas Raiders (113 anotados / 165 recibidos); prob. modelo 69%; EV -3.9%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401873086",
+                "espnLeague": "football/nfl",
+                "kickoffLocal": "2026-11-29 19:20",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Huntington Bank Field",
+                "singleReturn": 140.0,
+                "safeSelection": "Cleveland Browns Ganador Directo (Moneyline)",
+                "safeOdds": 1.4
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Abre tu casa de apuestas (Caliente, Bet365, Betano, DraftKings, etc.).",
+                "Coloca 3 apuestas SIMPLES independientes: Boca Juniors vs. Gimnasia La Plata, Sacramento Kings vs. Minnesota Timberwolves y Cleveland Browns vs. Las Vegas Raiders.",
+                "Apuesta el mismo monto en cada una (ej. $100)."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se cobra con las Simples Híbridas?",
+                "match_examples": [
+                  {
+                    "match": "Boca Juniors vs. Gimnasia La Plata",
+                    "min_result": "Boca Juniors Ganador Directo (1)",
+                    "explanation": "Cobras $136.00."
+                  },
+                  {
+                    "match": "Sacramento Kings vs. Minnesota Timberwolves",
+                    "min_result": "Minnesota Timberwolves Ganador Directo (Moneyline)",
+                    "explanation": "Cobras $126.00."
+                  },
+                  {
+                    "match": "Cleveland Browns vs. Las Vegas Raiders",
+                    "min_result": "Cleveland Browns Ganador Directo (Moneyline)",
+                    "explanation": "Cobras $140.00."
+                  }
+                ],
+                "payout_example": "Con 2 aciertos de 3 aseguras ganancia neta. Con pleno cobras $402.00."
+              },
+              "copy_text": "👑 BLACK ROYAL — SIMPLES HÍBRIDAS (29 NOVIEMBRE)\n1. Boca Juniors vs. Gimnasia La Plata: Boca Juniors Ganador Directo (1) @ 1.36\n2. Sacramento Kings vs. Minnesota Timberwolves: Minnesota Timberwolves Ganador Directo (Moneyline) @ 1.26\n3. Cleveland Browns vs. Las Vegas Raiders: Cleveland Browns Ganador Directo (Moneyline) @ 1.40"
+            }
+          },
+          "modo_b_sistema": {
+            "id": "STRATEGY-HYBRID-B",
+            "modeName": "Modo B: Sistema 2 de 3 Híbrido (Trixie / Round Robin)",
+            "modeShort": "Modo B: Sistema 2/3 Híbrido (Seguro contra 1 Fallo)",
+            "badge": "SEGURO MULTIDEPORTE",
+            "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+            "tagColor": "cyan",
+            "description": "4 combinadas automáticas (3 Dobles + 1 Triple) combinando Fútbol y deportes americanos. Si 1 falla, ¡cobras la doble correspondiente!",
+            "totalCombinations": "4 Apuestas (3 Dobles + 1 Triple)",
+            "expectedWinRate": "80.4%",
+            "combinedEv": "-9.6%",
+            "recommendedStake": "$25 por combinación ($100 total)",
+            "riskLevel": "BAJO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "Boca Juniors vs. Gimnasia La Plata",
+                "tournament": "Liga Profesional Argentina (17:30 CST)",
+                "selection": "Boca Juniors Ganador Directo (1)",
+                "odds": 1.36,
+                "confidencePct": 70,
+                "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -280 → @ 1.36; prob. de mercado sin margen 70%; forma últimos 5 Boca Juniors WWWWW vs Gimnasia La Plata WWWWW; goles esperados (Poisson) 2.90; Últimos 5: Boca Juniors (9 anotados / 0 recibidos goles) vs Gimnasia La Plata (10 anotados / 4 recibidos); prob. modelo 70%; EV -5.2%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401936657",
+                "espnLeague": "arg.1",
+                "kickoffLocal": "2026-11-29 17:30",
+                "oddsEstimated": false,
+                "verified": true
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Sacramento Kings vs. Minnesota Timberwolves",
+                "tournament": "NBA 2026-27 (20:00 CST)",
+                "selection": "Minnesota Timberwolves Ganador Directo (Moneyline)",
+                "odds": 1.26,
+                "confidencePct": 76,
+                "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -380 → @ 1.26; prob. de mercado sin margen 76%; forma últimos 5 Sacramento Kings — vs Minnesota Timberwolves —; Predictor Oficial ESPN: Sacramento Kings 24.2% vs Minnesota Timberwolves 75.8%; Últimos 5: Sacramento Kings (525 anotados / 582 recibidos pts) vs Minnesota Timberwolves (567 anotados / 533 recibidos); prob. modelo 76%; EV -4.0%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401910060",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-11-29 20:00",
+                "oddsEstimated": false,
+                "verified": true
+              },
+              {
+                "sourceName": "Next Gen Stats NFL",
+                "sport": "NFL",
+                "badgeClass": "bg-orange-500/15 text-orange-400 border-orange-500/30",
+                "match": "Cleveland Browns vs. Las Vegas Raiders",
+                "tournament": "NFL 2026 (19:20 CST)",
+                "selection": "Cleveland Browns Ganador Directo (Moneyline)",
+                "odds": 1.4,
+                "confidencePct": 69,
+                "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -251 → @ 1.40; prob. de mercado sin margen 69%; forma últimos 5 Cleveland Browns — vs Las Vegas Raiders —; Predictor Oficial ESPN: Cleveland Browns 66.9% vs Las Vegas Raiders 32.8%; Últimos 5: Cleveland Browns (73 anotados / 85 recibidos pts) vs Las Vegas Raiders (113 anotados / 165 recibidos); prob. modelo 69%; EV -3.9%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401873086",
+                "espnLeague": "football/nfl",
+                "kickoffLocal": "2026-11-29 19:20",
+                "oddsEstimated": false,
+                "verified": true
+              }
+            ],
+            "combinations": [
+              {
+                "name": "Doble 1 (Boca Juniors + Sacramento Kings)",
+                "odds": 1.71,
+                "formula": "1.36 × 1.26"
+              },
+              {
+                "name": "Doble 2 (Boca Juniors + Cleveland Browns)",
+                "odds": 1.9,
+                "formula": "1.36 × 1.4"
+              },
+              {
+                "name": "Doble 3 (Sacramento Kings + Cleveland Browns)",
+                "odds": 1.76,
+                "formula": "1.26 × 1.4"
+              },
+              {
+                "name": "Triple (Pleno Multideporte)",
+                "odds": 2.4,
+                "formula": "1.36 × 1.26 × 1.4"
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Selecciona los 3 eventos en el cupón.",
+                "Elige pestaña Sistema → Trixie.",
+                "Apuesta $25 por línea ($100 total)."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se cobra con el Sistema Híbrido?",
+                "match_examples": [
+                  {
+                    "match": "Escenario 2 de 3 (Boca Juniors + Sacramento Kings)",
+                    "min_result": "Ganan los 2 primeros",
+                    "explanation": "Cobras Doble 1 (@ 1.71x): $42.75 amortizando."
+                  },
+                  {
+                    "match": "Escenario Pleno 3 de 3",
+                    "min_result": "Cumplen los 3",
+                    "explanation": "Cobras las 3 Dobles + Triple: $194.25."
+                  }
+                ],
+                "payout_example": "Con $100 cobras hasta $194.25 si aciertan los 3, o amortizas si 1 falla."
+              },
+              "copy_text": "👑 BLACK ROYAL — SISTEMA 2/3 HÍBRIDO (29 NOVIEMBRE)\n• Pick A: Boca Juniors vs. Gimnasia La Plata (Boca Juniors Ganador Directo (1)) @ 1.36\n• Pick B: Sacramento Kings vs. Minnesota Timberwolves (Minnesota Timberwolves Ganador Directo (Moneyline)) @ 1.26\n• Pick C: Cleveland Browns vs. Las Vegas Raiders (Cleveland Browns Ganador Directo (Moneyline)) @ 1.40"
+            }
+          },
+          "modo_c_banker": {
+            "id": "STRATEGY-HYBRID-C",
+            "modeName": "Modo C: Doble Banker Híbrida (Duplicador @ 1.52x)",
+            "modeShort": "Modo C: Doble Banker Híbrida (@ 1.52x)",
+            "badge": "DUPLICADOR HÍBRIDO",
+            "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+            "tagColor": "amber",
+            "description": "Combinada estricta de solo 2 eventos de altísima certeza: Boca Juniors vs. Gimnasia La Plata y Sacramento Kings vs. Minnesota Timberwolves.",
+            "totalOdds": 1.52,
+            "fairOdds": 1.67,
+            "expectedWinRate": "59.7%",
+            "combinedEv": "-9.2%",
+            "recommendedStake": "2.5% – 3.0% Bankroll",
+            "riskLevel": "BAJO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "Boca Juniors vs. Gimnasia La Plata",
+                "tournament": "Liga Profesional Argentina (17:30 CST)",
+                "selection": "Más de 1.5 Goles Totales (Over 1.5)",
+                "odds": 1.21,
+                "confidencePct": 79,
+                "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.21; prob. de mercado sin margen 79%; forma últimos 5 Boca Juniors WWWWW vs Gimnasia La Plata WWWWW; goles esperados (Poisson) 2.90; Últimos 5: Boca Juniors (9 anotados / 0 recibidos goles) vs Gimnasia La Plata (10 anotados / 4 recibidos); prob. modelo 79%; EV -5.2%.",
+                "markets": [
+                  {
+                    "type": "TOTAL",
+                    "side": "over",
+                    "line": 1.5
+                  }
+                ],
+                "espnEventId": "401936657",
+                "espnLeague": "arg.1",
+                "kickoffLocal": "2026-11-29 17:30",
+                "oddsEstimated": true,
+                "verified": true,
+                "stadium": "Alberto José Armando (La Bombonera)",
+                "singleReturn": 121.0
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Sacramento Kings vs. Minnesota Timberwolves",
+                "tournament": "NBA 2026-27 (20:00 CST)",
+                "selection": "Minnesota Timberwolves Ganador Directo (Moneyline)",
+                "odds": 1.26,
+                "confidencePct": 76,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -380 → @ 1.26; prob. de mercado sin margen 76%; forma últimos 5 Sacramento Kings — vs Minnesota Timberwolves —; Predictor Oficial ESPN: Sacramento Kings 24.2% vs Minnesota Timberwolves 75.8%; Últimos 5: Sacramento Kings (525 anotados / 582 recibidos pts) vs Minnesota Timberwolves (567 anotados / 533 recibidos); prob. modelo 76%; EV -4.0%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401910060",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-11-29 20:00",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Golden 1 Center",
+                "singleReturn": 126.0
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Abre tu casa de apuestas.",
+                "Selecciona: Boca Juniors vs. Gimnasia La Plata y Sacramento Kings vs. Minnesota Timberwolves.",
+                "Coloca Parlay / Combinada @ 1.52x."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se gana con la Doble Banker Híbrida?",
+                "match_examples": [
+                  {
+                    "match": "Boca Juniors vs. Gimnasia La Plata",
+                    "min_result": "Más de 1.5 Goles Totales (Over 1.5)",
+                    "explanation": "Probabilidad modelo 79%."
+                  },
+                  {
+                    "match": "Sacramento Kings vs. Minnesota Timberwolves",
+                    "min_result": "Minnesota Timberwolves Ganador Directo (Moneyline)",
+                    "explanation": "Probabilidad modelo 76%."
+                  }
+                ],
+                "payout_example": "Si ambos cumplen, con $100 cobras $152.00."
+              },
+              "copy_text": "👑 BLACK ROYAL — DOBLE BANKER HÍBRIDA (29 NOVIEMBRE)\n1. Boca Juniors vs. Gimnasia La Plata (Más de 1.5 Goles Totales (Over 1.5)) @ 1.21\n2. Sacramento Kings vs. Minnesota Timberwolves (Minnesota Timberwolves Ganador Directo (Moneyline)) @ 1.26"
             }
           }
         }
