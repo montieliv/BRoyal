@@ -53593,7 +53593,7 @@
     "2026-12-03": {
       "date": "2026-12-03",
       "saved_at": "2026-12-03 10:09:42",
-      "status": "PENDING_EVALUATION",
+      "status": "EVALUATED",
       "strategies": {
         "modo_a_simples": {
           "id": "STRATEGY-MODO-A",
@@ -53710,7 +53710,8 @@
               "payout_example": "Con $100 por selección: los 3 aciertos pagan $504.00."
             },
             "copy_text": "👑 BLACK ROYAL — MODO A: SIMPLES (3 DICIEMBRE)\n1. ⚽ Amorebieta vs. Osasuna: Osasuna Ganador Directo (2) @ 1.44\n2. ⚽ Tottenham Hotspur vs. Fulham: Tottenham Hotspur Ganador Directo (1) @ 1.80\n3. ⚽ Real Jaen CF vs. Valencia: Valencia Ganador Directo (2) @ 1.80"
-          }
+          },
+          "status": "PARTIAL"
         },
         "modo_b_sistema": {
           "id": "STRATEGY-MODO-B",
@@ -53843,7 +53844,8 @@
               "payout_example": "Con $100 cobras hasta $327.25 si aciertan los 3."
             },
             "copy_text": "👑 BLACK ROYAL — MODO B: SISTEMA 2/3 (3 DICIEMBRE)\n• Pick A: ⚽ Amorebieta vs. Osasuna (Osasuna Ganador Directo (2)) @ 1.44\n• Pick B: ⚽ Tottenham Hotspur vs. Fulham (Tottenham Hotspur Ganador Directo (1)) @ 1.80\n• Pick C: ⚽ Real Jaen CF vs. Valencia (Valencia Ganador Directo (2)) @ 1.80"
-          }
+          },
+          "status": "PARTIAL"
         },
         "modo_c_banker": {
           "id": "STRATEGY-MODO-C",
@@ -53937,15 +53939,21 @@
               "payout_example": "Si ambas se cumplen, con $100 cobras $167.00 (+$67.00 neto)."
             },
             "copy_text": "👑 BLACK ROYAL — MODO C: DOBLE BANKER (3 DICIEMBRE)\n1. ⚽ Amorebieta vs. Osasuna (Osasuna Doble Oportunidad (X2) + Más 1.5 Goles Totales) @ 1.37\n2. ⚽ Tottenham Hotspur vs. Fulham (Tottenham Hotspur Doble Oportunidad (1X)) @ 1.22"
-          }
+          },
+          "status": "WON"
         }
       },
       "metrics": {
         "totalModes": 3,
         "simulatedTotalStake": 500.0,
-        "evaluated": false,
-        "netPnL": 0.0,
-        "roiPct": "0.0%"
+        "evaluated": true,
+        "netPnL": 55.94,
+        "roiPct": "+11.2%",
+        "wonModes": 2,
+        "simulatedTotalReturn": 555.94,
+        "winRate": "80.0% de selecciones (4/5) | Modo A $324.00 (2/3) + Modo B $64.80 + Modo C $167.14",
+        "evaluatedAt": "2026-12-05 15:37:33",
+        "auditSource": "ESPN API (marcadores oficiales) — liquidación automática pronostico_diario.py"
       },
       "has_hybrid_edition": true,
       "hybrid_edition": {
@@ -54161,7 +54169,8 @@
                 "payout_example": "Con 2 aciertos de 3 aseguras ganancia neta. Con pleno cobras $431.00."
               },
               "copy_text": "👑 BLACK ROYAL — SIMPLES HÍBRIDAS (3 DICIEMBRE)\n1. Amorebieta vs. Osasuna: Osasuna Ganador Directo (2) @ 1.44\n2. Portland Trail Blazers vs. Utah Jazz: Portland Trail Blazers Ganador Directo (Moneyline) @ 1.25\n3. Chicago Bulls vs. Cleveland Cavaliers: Cleveland Cavaliers Ganador Directo (Moneyline) @ 1.62"
-            }
+            },
+            "status": "WON"
           },
           "modo_b_sistema": {
             "id": "STRATEGY-HYBRID-B",
@@ -54289,7 +54298,8 @@
                 "payout_example": "Con $100 cobras hasta $227.00 si aciertan los 3, o amortizas si 1 falla."
               },
               "copy_text": "👑 BLACK ROYAL — SISTEMA 2/3 HÍBRIDO (3 DICIEMBRE)\n• Pick A: Amorebieta vs. Osasuna (Osasuna Ganador Directo (2)) @ 1.44\n• Pick B: Portland Trail Blazers vs. Utah Jazz (Portland Trail Blazers Ganador Directo (Moneyline)) @ 1.25\n• Pick C: Chicago Bulls vs. Cleveland Cavaliers (Cleveland Cavaliers Ganador Directo (Moneyline)) @ 1.62"
-            }
+            },
+            "status": "WON"
           },
           "modo_c_banker": {
             "id": "STRATEGY-HYBRID-C",
@@ -54378,6 +54388,825 @@
                 "payout_example": "Si ambos cumplen, con $100 cobras $139.00."
               },
               "copy_text": "👑 BLACK ROYAL — DOBLE BANKER HÍBRIDA (3 DICIEMBRE)\n1. Amorebieta vs. Osasuna (Osasuna Doble Oportunidad (X2)) @ 1.11\n2. Portland Trail Blazers vs. Utah Jazz (Portland Trail Blazers Ganador Directo (Moneyline)) @ 1.25"
+            },
+            "status": "WON"
+          }
+        },
+        "metrics": {
+          "totalModes": 3,
+          "wonModes": 3,
+          "simulatedTotalStake": 500.0,
+          "simulatedTotalReturn": 796.6,
+          "netPnL": 296.6,
+          "roiPct": "+59.3%",
+          "winRate": "100.0% de selecciones (4/4) | Modo A $431.00 (3/3) + Modo B $226.84 + Modo C $138.75",
+          "evaluated": true,
+          "evaluatedAt": "2026-12-05 15:37:33",
+          "auditSource": "ESPN API (marcadores oficiales) — liquidación automática pronostico_diario.py"
+        }
+      },
+      "match_results": {
+        "Amorebieta vs. Osasuna": "0-3 — Osasuna Ganador Directo (2) ✅ | Osasuna Doble Oportunidad (X2) + Más 1.5 Goles Totales ✅",
+        "Tottenham Hotspur vs. Fulham": "1-1 — Tottenham Hotspur Ganador Directo (1) ❌ | Tottenham Hotspur Doble Oportunidad (1X) ✅",
+        "Real Jaen CF vs. Valencia": "0-2 — Valencia Ganador Directo (2) ✅",
+        "Portland Trail Blazers vs. Utah Jazz": "118-109 — Portland Trail Blazers Ganador Directo (Moneyline) ✅",
+        "Chicago Bulls vs. Cleveland Cavaliers": "104-116 — Cleveland Cavaliers Ganador Directo (Moneyline) ✅"
+      },
+      "evaluatedAt": "2026-12-05 15:37:33"
+    },
+    "2026-12-05": {
+      "date": "2026-12-05",
+      "saved_at": "2026-12-05 15:37:34",
+      "status": "PENDING_EVALUATION",
+      "strategies": {
+        "modo_a_simples": {
+          "id": "STRATEGY-MODO-A",
+          "modeName": "Modo A: Apuestas Simples de Valor (100% Fútbol)",
+          "modeShort": "Modo A: Simples Fútbol (59.5% prob. media)",
+          "badge": "MAYOR PROBABILIDAD",
+          "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+          "tagColor": "emerald",
+          "description": "3 selecciones con cuotas reales DraftKings para el Sábado 5 de Diciembre (Liga BetPlay (Colombia), Liga MX). Cada acierto cobra por separado.",
+          "avgOdds": 1.57,
+          "expectedWinRate": "59.5%",
+          "combinedEv": "-6.6%",
+          "recommendedStake": "1.0% por selección (Flat Staking)",
+          "riskLevel": "MEDIO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "Deportivo Cali vs. América de Cali",
+              "tournament": "Liga BetPlay (Colombia) (18:00 CST)",
+              "selection": "Más de 1.5 Goles Totales (Over 1.5)",
+              "odds": 1.51,
+              "confidencePct": 62,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -195 → @ 1.51; prob. de mercado sin margen 62%; forma últimos 5 Deportivo Cali LDLDD vs América de Cali LDWDD; goles esperados (Poisson) 2.09; Últimos 5: Deportivo Cali (5 anotados / 9 recibidos goles) vs América de Cali (5 anotados / 5 recibidos); prob. modelo 62%; EV -6.5%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 1.5
+                }
+              ],
+              "espnEventId": "401937615",
+              "espnLeague": "col.1",
+              "kickoffLocal": "2026-12-05 18:00",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "Deportivo Cali",
+              "singleReturn": 151.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "Cruz Azul vs. Toluca",
+              "tournament": "Liga MX (21:00 CST)",
+              "selection": "Menos de 3.5 Goles Totales (Under 3.5)",
+              "odds": 1.56,
+              "confidencePct": 60,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -180 → @ 1.56; prob. de mercado sin margen 60%; forma últimos 5 Cruz Azul LDWLW vs Toluca WDWLW; goles esperados (Poisson) 3.20; Últimos 5: Cruz Azul (10 anotados / 7 recibidos goles) vs Toluca (10 anotados / 5 recibidos); prob. modelo 60%; EV -6.4%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "under",
+                  "line": 3.5
+                }
+              ],
+              "espnEventId": "401931985",
+              "espnLeague": "mex.1",
+              "kickoffLocal": "2026-12-05 21:00",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "Estadio Banorte",
+              "singleReturn": 156.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+              "match": "Atlético Bucaramanga vs. Millonarios",
+              "tournament": "Liga BetPlay (Colombia) (18:00 CST)",
+              "selection": "Menos de 2.5 Goles Totales (Under 2.5)",
+              "odds": 1.65,
+              "confidencePct": 57,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -155 → @ 1.65; prob. de mercado sin margen 57%; forma últimos 5 Atlético Bucaramanga WDLDW vs Millonarios WDWDW; goles esperados (Poisson) 2.41; Últimos 5: Atlético Bucaramanga (9 anotados / 8 recibidos goles) vs Millonarios (7 anotados / 1 recibidos); prob. modelo 57%; EV -6.8%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "under",
+                  "line": 2.5
+                }
+              ],
+              "espnEventId": "401937616",
+              "espnLeague": "col.1",
+              "kickoffLocal": "2026-12-05 18:00",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "Estadio Alfonso López",
+              "singleReturn": 165.0
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Abre tu casa de apuestas (Caliente, Bet365, Betano, DraftKings, etc.).",
+              "Busca cada partido y coloca una apuesta SIMPLE independiente en cada selección.",
+              "Apuesta el mismo monto en cada una (ej. $100)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se cobra con las Simples?",
+              "match_examples": [
+                {
+                  "match": "Deportivo Cali vs. América de Cali",
+                  "min_result": "Más de 1.5 Goles Totales (Over 1.5)",
+                  "explanation": "Si se cumple cobras $151.00 (+$51.00 neto)."
+                },
+                {
+                  "match": "Cruz Azul vs. Toluca",
+                  "min_result": "Menos de 3.5 Goles Totales (Under 3.5)",
+                  "explanation": "Si se cumple cobras $156.00 (+$56.00 neto)."
+                },
+                {
+                  "match": "Atlético Bucaramanga vs. Millonarios",
+                  "min_result": "Menos de 2.5 Goles Totales (Under 2.5)",
+                  "explanation": "Si se cumple cobras $165.00 (+$65.00 neto)."
+                }
+              ],
+              "payout_example": "Con $100 por selección: los 3 aciertos pagan $472.00."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO A: SIMPLES (5 DICIEMBRE)\n1. ⚽ Deportivo Cali vs. América de Cali: Más de 1.5 Goles Totales (Over 1.5) @ 1.51\n2. ⚽ Cruz Azul vs. Toluca: Menos de 3.5 Goles Totales (Under 3.5) @ 1.56\n3. ⚽ Atlético Bucaramanga vs. Millonarios: Menos de 2.5 Goles Totales (Under 2.5) @ 1.65"
+          }
+        },
+        "modo_b_sistema": {
+          "id": "STRATEGY-MODO-B",
+          "modeName": "Modo B: Sistema 2 de 3 (Trixie / Round Robin 100% Fútbol)",
+          "modeShort": "Modo B: Sistema 2/3 (Seguro contra 1 Fallo)",
+          "badge": "SEGURO CONTRA 1 FALLO",
+          "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+          "tagColor": "cyan",
+          "description": "4 combinadas automáticas (3 Dobles + 1 Triple) con las mismas 3 selecciones del Modo A.",
+          "totalCombinations": "4 Apuestas (3 Dobles + 1 Triple)",
+          "expectedWinRate": "64.2%",
+          "combinedEv": "-13.9%",
+          "recommendedStake": "$25 por combinación ($100 total)",
+          "riskLevel": "MEDIO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "Deportivo Cali vs. América de Cali",
+              "tournament": "Liga BetPlay (Colombia) (18:00 CST)",
+              "selection": "Más de 1.5 Goles Totales (Over 1.5)",
+              "odds": 1.51,
+              "confidencePct": 62,
+              "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -195 → @ 1.51; prob. de mercado sin margen 62%; forma últimos 5 Deportivo Cali LDLDD vs América de Cali LDWDD; goles esperados (Poisson) 2.09; Últimos 5: Deportivo Cali (5 anotados / 9 recibidos goles) vs América de Cali (5 anotados / 5 recibidos); prob. modelo 62%; EV -6.5%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 1.5
+                }
+              ],
+              "espnEventId": "401937615",
+              "espnLeague": "col.1",
+              "kickoffLocal": "2026-12-05 18:00",
+              "oddsEstimated": false,
+              "verified": true
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "Cruz Azul vs. Toluca",
+              "tournament": "Liga MX (21:00 CST)",
+              "selection": "Menos de 3.5 Goles Totales (Under 3.5)",
+              "odds": 1.56,
+              "confidencePct": 60,
+              "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -180 → @ 1.56; prob. de mercado sin margen 60%; forma últimos 5 Cruz Azul LDWLW vs Toluca WDWLW; goles esperados (Poisson) 3.20; Últimos 5: Cruz Azul (10 anotados / 7 recibidos goles) vs Toluca (10 anotados / 5 recibidos); prob. modelo 60%; EV -6.4%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "under",
+                  "line": 3.5
+                }
+              ],
+              "espnEventId": "401931985",
+              "espnLeague": "mex.1",
+              "kickoffLocal": "2026-12-05 21:00",
+              "oddsEstimated": false,
+              "verified": true
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+              "match": "Atlético Bucaramanga vs. Millonarios",
+              "tournament": "Liga BetPlay (Colombia) (18:00 CST)",
+              "selection": "Menos de 2.5 Goles Totales (Under 2.5)",
+              "odds": 1.65,
+              "confidencePct": 57,
+              "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -155 → @ 1.65; prob. de mercado sin margen 57%; forma últimos 5 Atlético Bucaramanga WDLDW vs Millonarios WDWDW; goles esperados (Poisson) 2.41; Últimos 5: Atlético Bucaramanga (9 anotados / 8 recibidos goles) vs Millonarios (7 anotados / 1 recibidos); prob. modelo 57%; EV -6.8%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "under",
+                  "line": 2.5
+                }
+              ],
+              "espnEventId": "401937616",
+              "espnLeague": "col.1",
+              "kickoffLocal": "2026-12-05 18:00",
+              "oddsEstimated": false,
+              "verified": true
+            }
+          ],
+          "combinations": [
+            {
+              "name": "Doble 1 (⚽ Deportivo Cali + ⚽ Cruz Azul)",
+              "odds": 2.36,
+              "formula": "1.51 × 1.56"
+            },
+            {
+              "name": "Doble 2 (⚽ Deportivo Cali + ⚽ Atlético Bucaramanga)",
+              "odds": 2.49,
+              "formula": "1.51 × 1.65"
+            },
+            {
+              "name": "Doble 3 (⚽ Cruz Azul + ⚽ Atlético Bucaramanga)",
+              "odds": 2.57,
+              "formula": "1.56 × 1.65"
+            },
+            {
+              "name": "Triple (Pleno 3/3)",
+              "odds": 3.89,
+              "formula": "1.51 × 1.56 × 1.65"
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Agrega las 3 selecciones al cupón.",
+              "Elige 'Sistema' → 'Trixie' (3 dobles + 1 triple).",
+              "Apuesta $25 por línea ($100 total)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se cobra con el Sistema 2/3?",
+              "match_examples": [
+                {
+                  "match": "Escenario 2 de 3 (Deportivo Cali + Cruz Azul)",
+                  "min_result": "Fallan solo el tercero",
+                  "explanation": "Cobras la Doble 1: $59.00."
+                },
+                {
+                  "match": "Escenario 2 de 3 (Deportivo Cali + Atlético Bucaramanga)",
+                  "min_result": "Falla solo el segundo",
+                  "explanation": "Cobras la Doble 2: $62.25."
+                },
+                {
+                  "match": "Escenario Pleno 3 de 3",
+                  "min_result": "Aciertan los 3",
+                  "explanation": "Cobras $282.75."
+                }
+              ],
+              "payout_example": "Con $100 cobras hasta $282.75 si aciertan los 3."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO B: SISTEMA 2/3 (5 DICIEMBRE)\n• Pick A: ⚽ Deportivo Cali vs. América de Cali (Más de 1.5 Goles Totales (Over 1.5)) @ 1.51\n• Pick B: ⚽ Cruz Azul vs. Toluca (Menos de 3.5 Goles Totales (Under 3.5)) @ 1.56\n• Pick C: ⚽ Atlético Bucaramanga vs. Millonarios (Menos de 2.5 Goles Totales (Under 2.5)) @ 1.65"
+          }
+        },
+        "modo_c_banker": {
+          "id": "STRATEGY-MODO-C",
+          "modeName": "Modo C: Doble Banker 100% Fútbol (2 Legs)",
+          "modeShort": "Modo C: Doble Banker (@ 1.60x)",
+          "badge": "BAJA VOLATILIDAD",
+          "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+          "tagColor": "amber",
+          "description": "Combinada de 2 piernas de alta probabilidad (Deportivo Cali vs. América de Cali y Cruz Azul vs. Toluca).",
+          "totalOdds": 1.6,
+          "fairOdds": 1.86,
+          "expectedWinRate": "53.7%",
+          "combinedEv": "-14.0%",
+          "recommendedStake": "2.0% – 3.0% Bankroll",
+          "riskLevel": "BAJO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "Deportivo Cali vs. América de Cali",
+              "tournament": "Liga BetPlay (Colombia) (18:00 CST)",
+              "selection": "Deportivo Cali Doble Oportunidad (1X)",
+              "odds": 1.32,
+              "confidencePct": 69,
+              "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.32; prob. de mercado sin margen 70%; forma últimos 5 Deportivo Cali LDLDD vs América de Cali LDWDD; goles esperados (Poisson) 2.09; Últimos 5: Deportivo Cali (5 anotados / 9 recibidos goles) vs América de Cali (5 anotados / 5 recibidos); prob. modelo 69%; EV -8.8%.",
+              "markets": [
+                {
+                  "type": "DC",
+                  "side": "1X"
+                }
+              ],
+              "espnEventId": "401937615",
+              "espnLeague": "col.1",
+              "kickoffLocal": "2026-12-05 18:00",
+              "oddsEstimated": true,
+              "verified": true,
+              "stadium": "Deportivo Cali",
+              "singleReturn": 132.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "Cruz Azul vs. Toluca",
+              "tournament": "Liga MX (21:00 CST)",
+              "selection": "Menos de 4.5 Goles Totales (Under 4.5)",
+              "odds": 1.21,
+              "confidencePct": 78,
+              "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.21; prob. de mercado sin margen 78%; forma últimos 5 Cruz Azul LDWLW vs Toluca WDWLW; goles esperados (Poisson) 3.20; Últimos 5: Cruz Azul (10 anotados / 7 recibidos goles) vs Toluca (10 anotados / 5 recibidos); prob. modelo 78%; EV -6.0%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "under",
+                  "line": 4.5
+                }
+              ],
+              "espnEventId": "401931985",
+              "espnLeague": "mex.1",
+              "kickoffLocal": "2026-12-05 21:00",
+              "oddsEstimated": true,
+              "verified": true,
+              "stadium": "Estadio Banorte",
+              "singleReturn": 121.0
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Abre tu casa de apuestas.",
+              "Selecciona: Deportivo Cali vs. América de Cali (Deportivo Cali Doble Oportunidad (1X)) y Cruz Azul vs. Toluca (Menos de 4.5 Goles Totales (Under 4.5)).",
+              "Coloca una Combinada / Parlay. Cuota aprox.: 1.60x (verifica la cuota real en tu casa)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se gana con la Doble Banker?",
+              "match_examples": [
+                {
+                  "match": "Deportivo Cali vs. América de Cali",
+                  "min_result": "Deportivo Cali Doble Oportunidad (1X)",
+                  "explanation": "Probabilidad modelo 69%."
+                },
+                {
+                  "match": "Cruz Azul vs. Toluca",
+                  "min_result": "Menos de 4.5 Goles Totales (Under 4.5)",
+                  "explanation": "Probabilidad modelo 78%."
+                }
+              ],
+              "payout_example": "Si ambas se cumplen, con $100 cobras $160.00 (+$60.00 neto)."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO C: DOBLE BANKER (5 DICIEMBRE)\n1. ⚽ Deportivo Cali vs. América de Cali (Deportivo Cali Doble Oportunidad (1X)) @ 1.32\n2. ⚽ Cruz Azul vs. Toluca (Menos de 4.5 Goles Totales (Under 4.5)) @ 1.21"
+          }
+        }
+      },
+      "metrics": {
+        "totalModes": 3,
+        "simulatedTotalStake": 500.0,
+        "evaluated": false,
+        "netPnL": 0.0,
+        "roiPct": "0.0%"
+      },
+      "has_hybrid_edition": true,
+      "hybrid_edition": {
+        "title": "Módulo de Arbitraje Híbrido Multideporte (Fútbol + Basketball)",
+        "subtitle": "Fusión cuantitativa del fútbol con las mejores asimetrías de Basketball.",
+        "trigger_reason": "ACTIVADO: Arbitraje multideporte combinando Deportivo Cali vs. América de Cali con Detroit Pistons vs. Boston Celtics y Portland Trail Blazers vs. Memphis Grizzlies.",
+        "active_sports": [
+          "Football",
+          "Basketball"
+        ],
+        "expectedWinRate": "63.2%",
+        "avgOdds": 1.51,
+        "combinedEv": "-4.8%",
+        "picks": [
+          {
+            "sourceName": "ESPN / DraftKings",
+            "sport": "Football",
+            "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+            "match": "Deportivo Cali vs. América de Cali",
+            "tournament": "Liga BetPlay (Colombia) (18:00 CST)",
+            "selection": "Más de 1.5 Goles Totales (Over 1.5)",
+            "odds": 1.51,
+            "confidencePct": 62,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -195 → @ 1.51; prob. de mercado sin margen 62%; forma últimos 5 Deportivo Cali LDLDD vs América de Cali LDWDD; goles esperados (Poisson) 2.09; Últimos 5: Deportivo Cali (5 anotados / 9 recibidos goles) vs América de Cali (5 anotados / 5 recibidos); prob. modelo 62%; EV -6.5%.",
+            "markets": [
+              {
+                "type": "TOTAL",
+                "side": "over",
+                "line": 1.5
+              }
+            ],
+            "espnEventId": "401937615",
+            "espnLeague": "col.1",
+            "kickoffLocal": "2026-12-05 18:00",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Deportivo Cali",
+            "singleReturn": 151.0,
+            "safeSelection": "Deportivo Cali Doble Oportunidad (1X)",
+            "safeOdds": 1.32
+          },
+          {
+            "sourceName": "NBA Second Spectrum",
+            "sport": "Basketball",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "match": "Detroit Pistons vs. Boston Celtics",
+            "tournament": "NBA 2026-27 (18:30 CST)",
+            "selection": "Boston Celtics Ganador Directo (Moneyline)",
+            "odds": 1.46,
+            "confidencePct": 66,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -218 → @ 1.46; prob. de mercado sin margen 66%; forma últimos 5 Detroit Pistons — vs Boston Celtics —; Predictor Oficial ESPN: Detroit Pistons 41.8% vs Boston Celtics 58.2%; Últimos 5: Detroit Pistons (527 anotados / 480 recibidos pts) vs Boston Celtics (552 anotados / 529 recibidos); prob. modelo 66%; EV -4.0%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "away"
+              }
+            ],
+            "espnEventId": "401909452",
+            "espnLeague": "basketball/nba",
+            "kickoffLocal": "2026-12-05 18:30",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Little Caesars Arena",
+            "singleReturn": 146.0,
+            "safeSelection": "Boston Celtics Ganador Directo (Moneyline)",
+            "safeOdds": 1.46
+          },
+          {
+            "sourceName": "NBA Second Spectrum",
+            "sport": "Basketball",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "match": "Portland Trail Blazers vs. Memphis Grizzlies",
+            "tournament": "NBA 2026-27 (21:00 CST)",
+            "selection": "Portland Trail Blazers Ganador Directo (Moneyline)",
+            "odds": 1.55,
+            "confidencePct": 62,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -181 → @ 1.55; prob. de mercado sin margen 62%; forma últimos 5 Portland Trail Blazers — vs Memphis Grizzlies —; Predictor Oficial ESPN: Portland Trail Blazers 60.7% vs Memphis Grizzlies 39.3%; Últimos 5: Portland Trail Blazers (566 anotados / 536 recibidos pts) vs Memphis Grizzlies (510 anotados / 509 recibidos); prob. modelo 62%; EV -4.0%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "home"
+              }
+            ],
+            "espnEventId": "401909453",
+            "espnLeague": "basketball/nba",
+            "kickoffLocal": "2026-12-05 21:00",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Moda Center",
+            "singleReturn": 155.0,
+            "safeSelection": "Portland Trail Blazers Ganador Directo (Moneyline)",
+            "safeOdds": 1.55
+          }
+        ],
+        "strategies": {
+          "modo_a_simples": {
+            "id": "STRATEGY-HYBRID-A",
+            "modeName": "Modo A: Simples Híbridas (Fútbol + Basketball)",
+            "modeShort": "Modo A: Simples Híbridas (63.2% Win Rate)",
+            "badge": "MÁXIMO WIN RATE HÍBRIDO",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "tagColor": "purple",
+            "description": "3 Selecciones multideporte de élite para el Sábado 5 de Diciembre. Cada acierto cobra por separado amortizando el riesgo.",
+            "avgOdds": 1.51,
+            "expectedWinRate": "63.2%",
+            "combinedEv": "-4.8%",
+            "recommendedStake": "1.0% por selección (Flat Staking)",
+            "riskLevel": "MÍNIMO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "Deportivo Cali vs. América de Cali",
+                "tournament": "Liga BetPlay (Colombia) (18:00 CST)",
+                "selection": "Más de 1.5 Goles Totales (Over 1.5)",
+                "odds": 1.51,
+                "confidencePct": 62,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -195 → @ 1.51; prob. de mercado sin margen 62%; forma últimos 5 Deportivo Cali LDLDD vs América de Cali LDWDD; goles esperados (Poisson) 2.09; Últimos 5: Deportivo Cali (5 anotados / 9 recibidos goles) vs América de Cali (5 anotados / 5 recibidos); prob. modelo 62%; EV -6.5%.",
+                "markets": [
+                  {
+                    "type": "TOTAL",
+                    "side": "over",
+                    "line": 1.5
+                  }
+                ],
+                "espnEventId": "401937615",
+                "espnLeague": "col.1",
+                "kickoffLocal": "2026-12-05 18:00",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Deportivo Cali",
+                "singleReturn": 151.0,
+                "safeSelection": "Deportivo Cali Doble Oportunidad (1X)",
+                "safeOdds": 1.32
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Detroit Pistons vs. Boston Celtics",
+                "tournament": "NBA 2026-27 (18:30 CST)",
+                "selection": "Boston Celtics Ganador Directo (Moneyline)",
+                "odds": 1.46,
+                "confidencePct": 66,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -218 → @ 1.46; prob. de mercado sin margen 66%; forma últimos 5 Detroit Pistons — vs Boston Celtics —; Predictor Oficial ESPN: Detroit Pistons 41.8% vs Boston Celtics 58.2%; Últimos 5: Detroit Pistons (527 anotados / 480 recibidos pts) vs Boston Celtics (552 anotados / 529 recibidos); prob. modelo 66%; EV -4.0%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401909452",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-05 18:30",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Little Caesars Arena",
+                "singleReturn": 146.0,
+                "safeSelection": "Boston Celtics Ganador Directo (Moneyline)",
+                "safeOdds": 1.46
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Portland Trail Blazers vs. Memphis Grizzlies",
+                "tournament": "NBA 2026-27 (21:00 CST)",
+                "selection": "Portland Trail Blazers Ganador Directo (Moneyline)",
+                "odds": 1.55,
+                "confidencePct": 62,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -181 → @ 1.55; prob. de mercado sin margen 62%; forma últimos 5 Portland Trail Blazers — vs Memphis Grizzlies —; Predictor Oficial ESPN: Portland Trail Blazers 60.7% vs Memphis Grizzlies 39.3%; Últimos 5: Portland Trail Blazers (566 anotados / 536 recibidos pts) vs Memphis Grizzlies (510 anotados / 509 recibidos); prob. modelo 62%; EV -4.0%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401909453",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-05 21:00",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Moda Center",
+                "singleReturn": 155.0,
+                "safeSelection": "Portland Trail Blazers Ganador Directo (Moneyline)",
+                "safeOdds": 1.55
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Abre tu casa de apuestas (Caliente, Bet365, Betano, DraftKings, etc.).",
+                "Coloca 3 apuestas SIMPLES independientes: Deportivo Cali vs. América de Cali, Detroit Pistons vs. Boston Celtics y Portland Trail Blazers vs. Memphis Grizzlies.",
+                "Apuesta el mismo monto en cada una (ej. $100)."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se cobra con las Simples Híbridas?",
+                "match_examples": [
+                  {
+                    "match": "Deportivo Cali vs. América de Cali",
+                    "min_result": "Más de 1.5 Goles Totales (Over 1.5)",
+                    "explanation": "Cobras $151.00."
+                  },
+                  {
+                    "match": "Detroit Pistons vs. Boston Celtics",
+                    "min_result": "Boston Celtics Ganador Directo (Moneyline)",
+                    "explanation": "Cobras $146.00."
+                  },
+                  {
+                    "match": "Portland Trail Blazers vs. Memphis Grizzlies",
+                    "min_result": "Portland Trail Blazers Ganador Directo (Moneyline)",
+                    "explanation": "Cobras $155.00."
+                  }
+                ],
+                "payout_example": "Con 2 aciertos de 3 aseguras ganancia neta. Con pleno cobras $452.00."
+              },
+              "copy_text": "👑 BLACK ROYAL — SIMPLES HÍBRIDAS (5 DICIEMBRE)\n1. Deportivo Cali vs. América de Cali: Más de 1.5 Goles Totales (Over 1.5) @ 1.51\n2. Detroit Pistons vs. Boston Celtics: Boston Celtics Ganador Directo (Moneyline) @ 1.46\n3. Portland Trail Blazers vs. Memphis Grizzlies: Portland Trail Blazers Ganador Directo (Moneyline) @ 1.55"
+            }
+          },
+          "modo_b_sistema": {
+            "id": "STRATEGY-HYBRID-B",
+            "modeName": "Modo B: Sistema 2 de 3 Híbrido (Trixie / Round Robin)",
+            "modeShort": "Modo B: Sistema 2/3 Híbrido (Seguro contra 1 Fallo)",
+            "badge": "SEGURO MULTIDEPORTE",
+            "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+            "tagColor": "cyan",
+            "description": "4 combinadas automáticas (3 Dobles + 1 Triple) combinando Fútbol y deportes americanos. Si 1 falla, ¡cobras la doble correspondiente!",
+            "totalCombinations": "4 Apuestas (3 Dobles + 1 Triple)",
+            "expectedWinRate": "69.3%",
+            "combinedEv": "-10.7%",
+            "recommendedStake": "$25 por combinación ($100 total)",
+            "riskLevel": "BAJO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "Deportivo Cali vs. América de Cali",
+                "tournament": "Liga BetPlay (Colombia) (18:00 CST)",
+                "selection": "Más de 1.5 Goles Totales (Over 1.5)",
+                "odds": 1.51,
+                "confidencePct": 62,
+                "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -195 → @ 1.51; prob. de mercado sin margen 62%; forma últimos 5 Deportivo Cali LDLDD vs América de Cali LDWDD; goles esperados (Poisson) 2.09; Últimos 5: Deportivo Cali (5 anotados / 9 recibidos goles) vs América de Cali (5 anotados / 5 recibidos); prob. modelo 62%; EV -6.5%.",
+                "markets": [
+                  {
+                    "type": "TOTAL",
+                    "side": "over",
+                    "line": 1.5
+                  }
+                ],
+                "espnEventId": "401937615",
+                "espnLeague": "col.1",
+                "kickoffLocal": "2026-12-05 18:00",
+                "oddsEstimated": false,
+                "verified": true
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Detroit Pistons vs. Boston Celtics",
+                "tournament": "NBA 2026-27 (18:30 CST)",
+                "selection": "Boston Celtics Ganador Directo (Moneyline)",
+                "odds": 1.46,
+                "confidencePct": 66,
+                "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -218 → @ 1.46; prob. de mercado sin margen 66%; forma últimos 5 Detroit Pistons — vs Boston Celtics —; Predictor Oficial ESPN: Detroit Pistons 41.8% vs Boston Celtics 58.2%; Últimos 5: Detroit Pistons (527 anotados / 480 recibidos pts) vs Boston Celtics (552 anotados / 529 recibidos); prob. modelo 66%; EV -4.0%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401909452",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-05 18:30",
+                "oddsEstimated": false,
+                "verified": true
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Portland Trail Blazers vs. Memphis Grizzlies",
+                "tournament": "NBA 2026-27 (21:00 CST)",
+                "selection": "Portland Trail Blazers Ganador Directo (Moneyline)",
+                "odds": 1.55,
+                "confidencePct": 62,
+                "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -181 → @ 1.55; prob. de mercado sin margen 62%; forma últimos 5 Portland Trail Blazers — vs Memphis Grizzlies —; Predictor Oficial ESPN: Portland Trail Blazers 60.7% vs Memphis Grizzlies 39.3%; Últimos 5: Portland Trail Blazers (566 anotados / 536 recibidos pts) vs Memphis Grizzlies (510 anotados / 509 recibidos); prob. modelo 62%; EV -4.0%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401909453",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-05 21:00",
+                "oddsEstimated": false,
+                "verified": true
+              }
+            ],
+            "combinations": [
+              {
+                "name": "Doble 1 (Deportivo Cali + Detroit Pistons)",
+                "odds": 2.2,
+                "formula": "1.51 × 1.46"
+              },
+              {
+                "name": "Doble 2 (Deportivo Cali + Portland Trail Blazers)",
+                "odds": 2.34,
+                "formula": "1.51 × 1.55"
+              },
+              {
+                "name": "Doble 3 (Detroit Pistons + Portland Trail Blazers)",
+                "odds": 2.26,
+                "formula": "1.46 × 1.55"
+              },
+              {
+                "name": "Triple (Pleno Multideporte)",
+                "odds": 3.42,
+                "formula": "1.51 × 1.46 × 1.55"
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Selecciona los 3 eventos en el cupón.",
+                "Elige pestaña Sistema → Trixie.",
+                "Apuesta $25 por línea ($100 total)."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se cobra con el Sistema Híbrido?",
+                "match_examples": [
+                  {
+                    "match": "Escenario 2 de 3 (Deportivo Cali + Detroit Pistons)",
+                    "min_result": "Ganan los 2 primeros",
+                    "explanation": "Cobras Doble 1 (@ 2.2x): $55.00 amortizando."
+                  },
+                  {
+                    "match": "Escenario Pleno 3 de 3",
+                    "min_result": "Cumplen los 3",
+                    "explanation": "Cobras las 3 Dobles + Triple: $255.50."
+                  }
+                ],
+                "payout_example": "Con $100 cobras hasta $255.50 si aciertan los 3, o amortizas si 1 falla."
+              },
+              "copy_text": "👑 BLACK ROYAL — SISTEMA 2/3 HÍBRIDO (5 DICIEMBRE)\n• Pick A: Deportivo Cali vs. América de Cali (Más de 1.5 Goles Totales (Over 1.5)) @ 1.51\n• Pick B: Detroit Pistons vs. Boston Celtics (Boston Celtics Ganador Directo (Moneyline)) @ 1.46\n• Pick C: Portland Trail Blazers vs. Memphis Grizzlies (Portland Trail Blazers Ganador Directo (Moneyline)) @ 1.55"
+            }
+          },
+          "modo_c_banker": {
+            "id": "STRATEGY-HYBRID-C",
+            "modeName": "Modo C: Doble Banker Híbrida (Duplicador @ 1.93x)",
+            "modeShort": "Modo C: Doble Banker Híbrida (@ 1.93x)",
+            "badge": "DUPLICADOR HÍBRIDO",
+            "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+            "tagColor": "amber",
+            "description": "Combinada estricta de solo 2 eventos de altísima certeza: Deportivo Cali vs. América de Cali y Detroit Pistons vs. Boston Celtics.",
+            "totalOdds": 1.93,
+            "fairOdds": 2.21,
+            "expectedWinRate": "45.3%",
+            "combinedEv": "-12.5%",
+            "recommendedStake": "2.5% – 3.0% Bankroll",
+            "riskLevel": "BAJO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "Deportivo Cali vs. América de Cali",
+                "tournament": "Liga BetPlay (Colombia) (18:00 CST)",
+                "selection": "Deportivo Cali Doble Oportunidad (1X)",
+                "odds": 1.32,
+                "confidencePct": 69,
+                "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.32; prob. de mercado sin margen 70%; forma últimos 5 Deportivo Cali LDLDD vs América de Cali LDWDD; goles esperados (Poisson) 2.09; Últimos 5: Deportivo Cali (5 anotados / 9 recibidos goles) vs América de Cali (5 anotados / 5 recibidos); prob. modelo 69%; EV -8.8%.",
+                "markets": [
+                  {
+                    "type": "DC",
+                    "side": "1X"
+                  }
+                ],
+                "espnEventId": "401937615",
+                "espnLeague": "col.1",
+                "kickoffLocal": "2026-12-05 18:00",
+                "oddsEstimated": true,
+                "verified": true,
+                "stadium": "Deportivo Cali",
+                "singleReturn": 132.0
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Detroit Pistons vs. Boston Celtics",
+                "tournament": "NBA 2026-27 (18:30 CST)",
+                "selection": "Boston Celtics Ganador Directo (Moneyline)",
+                "odds": 1.46,
+                "confidencePct": 66,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -218 → @ 1.46; prob. de mercado sin margen 66%; forma últimos 5 Detroit Pistons — vs Boston Celtics —; Predictor Oficial ESPN: Detroit Pistons 41.8% vs Boston Celtics 58.2%; Últimos 5: Detroit Pistons (527 anotados / 480 recibidos pts) vs Boston Celtics (552 anotados / 529 recibidos); prob. modelo 66%; EV -4.0%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401909452",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-05 18:30",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Little Caesars Arena",
+                "singleReturn": 146.0
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Abre tu casa de apuestas.",
+                "Selecciona: Deportivo Cali vs. América de Cali y Detroit Pistons vs. Boston Celtics.",
+                "Coloca Parlay / Combinada @ 1.93x."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se gana con la Doble Banker Híbrida?",
+                "match_examples": [
+                  {
+                    "match": "Deportivo Cali vs. América de Cali",
+                    "min_result": "Deportivo Cali Doble Oportunidad (1X)",
+                    "explanation": "Probabilidad modelo 69%."
+                  },
+                  {
+                    "match": "Detroit Pistons vs. Boston Celtics",
+                    "min_result": "Boston Celtics Ganador Directo (Moneyline)",
+                    "explanation": "Probabilidad modelo 66%."
+                  }
+                ],
+                "payout_example": "Si ambos cumplen, con $100 cobras $193.00."
+              },
+              "copy_text": "👑 BLACK ROYAL — DOBLE BANKER HÍBRIDA (5 DICIEMBRE)\n1. Deportivo Cali vs. América de Cali (Deportivo Cali Doble Oportunidad (1X)) @ 1.32\n2. Detroit Pistons vs. Boston Celtics (Boston Celtics Ganador Directo (Moneyline)) @ 1.46"
             }
           }
         }
