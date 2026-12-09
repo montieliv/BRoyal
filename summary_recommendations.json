@@ -1,105 +1,81 @@
 {
-  "generated_at": "2026-12-06 15:33:27",
+  "generated_at": "2026-12-08 18:25:07",
   "hybrid_mode": true,
-  "hybrid_trigger_reason": "EDICIÓN DUAL: 100% Fútbol (3 partidos) + Modo Híbrido (Football, Basketball)",
+  "hybrid_trigger_reason": "EDICIÓN DUAL: 100% Fútbol (2 partidos) + Modo Híbrido (Football, Basketball)",
   "active_sports": [
     "Football"
   ],
   "verification_meta": {
     "verified": true,
-    "verified_date": "2026-12-06",
-    "verified_at": "2026-12-06 15:33:27",
+    "verified_date": "2026-12-08",
+    "verified_at": "2026-12-08 18:25:07",
     "verification_status": "PARTIDOS Y CUOTAS REALES (ESPN API / DraftKings)",
     "auditor": "Black Royal — pronostico_diario.py",
-    "total_matches_verified": 3
+    "total_matches_verified": 2
   },
   "strategies": {
     "modo_a_simples": {
       "id": "STRATEGY-MODO-A",
       "modeName": "Modo A: Apuestas Simples de Valor (100% Fútbol)",
-      "modeShort": "Modo A: Simples Fútbol (66.1% prob. media)",
+      "modeShort": "Modo A: Simples Fútbol (55.8% prob. media)",
       "badge": "MAYOR PROBABILIDAD",
       "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
       "tagColor": "emerald",
-      "description": "3 selecciones con cuotas reales DraftKings para el Domingo 6 de Diciembre (Liga Profesional Argentina, MLS). Cada acierto cobra por separado.",
-      "avgOdds": 1.44,
-      "expectedWinRate": "66.1%",
-      "combinedEv": "-4.9%",
+      "description": "2 selecciones con cuotas reales DraftKings para el Martes 8 de Diciembre (Liga BetPlay (Colombia)). Cada acierto cobra por separado.",
+      "avgOdds": 1.71,
+      "expectedWinRate": "55.8%",
+      "combinedEv": "-5.1%",
       "recommendedStake": "1.0% por selección (Flat Staking)",
-      "riskLevel": "BAJO",
+      "riskLevel": "MEDIO",
       "picks": [
         {
           "sourceName": "ESPN / DraftKings",
           "sport": "Football",
           "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
-          "match": "Vancouver Whitecaps vs. San Jose Earthquakes",
-          "tournament": "MLS (17:30 CST)",
-          "selection": "Vancouver Whitecaps Ganador Directo (1)",
-          "odds": 1.37,
-          "confidencePct": 70,
-          "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -270 → @ 1.37; prob. de mercado sin margen 67%; forma últimos 5 Vancouver Whitecaps WWWWW vs San Jose Earthquakes WLWLW; goles esperados (Poisson) 3.30; Últimos 5: Vancouver Whitecaps (14 anotados / 2 recibidos goles) vs San Jose Earthquakes (10 anotados / 9 recibidos); prob. modelo 70%; EV -4.4%.",
+          "match": "Millonarios vs. Deportivo Cali",
+          "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+          "selection": "Millonarios Ganador Directo (1)",
+          "odds": 1.59,
+          "confidencePct": 61,
+          "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -170 → @ 1.59; prob. de mercado sin margen 59%; forma últimos 5 Millonarios LWDWD vs Deportivo Cali DLDLD; goles esperados (Poisson) 2.35; Últimos 5: Millonarios (5 anotados / 2 recibidos goles) vs Deportivo Cali (5 anotados / 9 recibidos); prob. modelo 61%; EV -3.7%.",
           "markets": [
             {
               "type": "ML",
               "side": "home"
             }
           ],
-          "espnEventId": "401937447",
-          "espnLeague": "usa.1",
-          "kickoffLocal": "2026-12-06 17:30",
+          "espnEventId": "401937812",
+          "espnLeague": "col.1",
+          "kickoffLocal": "2026-12-08 19:15",
           "oddsEstimated": false,
           "verified": true,
-          "stadium": "BC Place",
-          "singleReturn": 137.0
+          "stadium": "Estadio Nemesio Camacho El Campín",
+          "singleReturn": 159.0
         },
         {
           "sourceName": "ESPN / DraftKings",
           "sport": "Football",
           "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
-          "match": "River Plate vs. Independiente",
-          "tournament": "Liga Profesional Argentina (16:00 CST)",
-          "selection": "River Plate Ganador Directo (1)",
-          "odds": 1.46,
-          "confidencePct": 66,
-          "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -220 → @ 1.46; prob. de mercado sin margen 65%; forma últimos 5 River Plate WWWLW vs Independiente WWWDL; goles esperados (Poisson) 2.51; Últimos 5: River Plate (6 anotados / 2 recibidos goles) vs Independiente (6 anotados / 5 recibidos); prob. modelo 66%; EV -3.9%.",
-          "markets": [
-            {
-              "type": "ML",
-              "side": "home"
-            }
-          ],
-          "espnEventId": "401937453",
-          "espnLeague": "arg.1",
-          "kickoffLocal": "2026-12-06 16:00",
-          "oddsEstimated": false,
-          "verified": true,
-          "stadium": "Estadio Más Monumental",
-          "singleReturn": 146.0
-        },
-        {
-          "sourceName": "ESPN / DraftKings",
-          "sport": "Football",
-          "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
-          "match": "Rosario Central vs. Boca Juniors",
-          "tournament": "Liga Profesional Argentina (19:00 CST)",
-          "selection": "Más de 1.5 Goles Totales (Over 1.5)",
-          "odds": 1.5,
-          "confidencePct": 62,
-          "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -200 → @ 1.50; prob. de mercado sin margen 62%; forma últimos 5 Rosario Central WWWWW vs Boca Juniors DWWWW; goles esperados (Poisson) 2.12; Últimos 5: Rosario Central (11 anotados / 4 recibidos goles) vs Boca Juniors (11 anotados / 0 recibidos); prob. modelo 62%; EV -6.2%.",
+          "match": "América de Cali vs. Atlético Bucaramanga",
+          "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+          "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+          "odds": 1.83,
+          "confidencePct": 51,
+          "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -120 → @ 1.83; prob. de mercado sin margen 51%; forma últimos 5 América de Cali DLDWD vs Atlético Bucaramanga WWDLD; goles esperados (Poisson) 2.72; Últimos 5: América de Cali (6 anotados / 6 recibidos goles) vs Atlético Bucaramanga (9 anotados / 8 recibidos); prob. modelo 51%; EV -6.5%.",
           "markets": [
             {
               "type": "TOTAL",
               "side": "over",
-              "line": 1.5
+              "line": 2.5
             }
           ],
-          "espnEventId": "401937487",
-          "espnLeague": "arg.1",
-          "kickoffLocal": "2026-12-06 19:00",
+          "espnEventId": "401937811",
+          "espnLeague": "col.1",
+          "kickoffLocal": "2026-12-08 19:15",
           "oddsEstimated": false,
           "verified": true,
-          "stadium": "Gigante de Arroyito",
-          "singleReturn": 150.0
+          "stadium": "Pascual Guerrero",
+          "singleReturn": 183.0
         }
       ],
       "real_life_example": {
@@ -112,172 +88,33 @@
           "title": "¿Cómo se cobra con las Simples?",
           "match_examples": [
             {
-              "match": "Vancouver Whitecaps vs. San Jose Earthquakes",
-              "min_result": "Vancouver Whitecaps Ganador Directo (1)",
-              "explanation": "Si se cumple cobras $137.00 (+$37.00 neto)."
+              "match": "Millonarios vs. Deportivo Cali",
+              "min_result": "Millonarios Ganador Directo (1)",
+              "explanation": "Si se cumple cobras $159.00 (+$59.00 neto)."
             },
             {
-              "match": "River Plate vs. Independiente",
-              "min_result": "River Plate Ganador Directo (1)",
-              "explanation": "Si se cumple cobras $146.00 (+$46.00 neto)."
-            },
-            {
-              "match": "Rosario Central vs. Boca Juniors",
-              "min_result": "Más de 1.5 Goles Totales (Over 1.5)",
-              "explanation": "Si se cumple cobras $150.00 (+$50.00 neto)."
+              "match": "América de Cali vs. Atlético Bucaramanga",
+              "min_result": "Más de 2.5 Goles Totales (Over 2.5)",
+              "explanation": "Si se cumple cobras $183.00 (+$83.00 neto)."
             }
           ],
-          "payout_example": "Con $100 por selección: los 3 aciertos pagan $433.00."
+          "payout_example": "Con $100 por selección: los 2 aciertos pagan $342.00."
         },
-        "copy_text": "👑 BLACK ROYAL — MODO A: SIMPLES (6 DICIEMBRE)\n1. ⚽ Vancouver Whitecaps vs. San Jose Earthquakes: Vancouver Whitecaps Ganador Directo (1) @ 1.37\n2. ⚽ River Plate vs. Independiente: River Plate Ganador Directo (1) @ 1.46\n3. ⚽ Rosario Central vs. Boca Juniors: Más de 1.5 Goles Totales (Over 1.5) @ 1.50"
-      }
-    },
-    "modo_b_sistema": {
-      "id": "STRATEGY-MODO-B",
-      "modeName": "Modo B: Sistema 2 de 3 (Trixie / Round Robin 100% Fútbol)",
-      "modeShort": "Modo B: Sistema 2/3 (Seguro contra 1 Fallo)",
-      "badge": "SEGURO CONTRA 1 FALLO",
-      "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
-      "tagColor": "cyan",
-      "description": "4 combinadas automáticas (3 Dobles + 1 Triple) con las mismas 3 selecciones del Modo A.",
-      "totalCombinations": "4 Apuestas (3 Dobles + 1 Triple)",
-      "expectedWinRate": "73.4%",
-      "combinedEv": "-10.3%",
-      "recommendedStake": "$25 por combinación ($100 total)",
-      "riskLevel": "MEDIO",
-      "picks": [
-        {
-          "sourceName": "ESPN / DraftKings",
-          "sport": "Football",
-          "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
-          "match": "Vancouver Whitecaps vs. San Jose Earthquakes",
-          "tournament": "MLS (17:30 CST)",
-          "selection": "Vancouver Whitecaps Ganador Directo (1)",
-          "odds": 1.37,
-          "confidencePct": 70,
-          "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -270 → @ 1.37; prob. de mercado sin margen 67%; forma últimos 5 Vancouver Whitecaps WWWWW vs San Jose Earthquakes WLWLW; goles esperados (Poisson) 3.30; Últimos 5: Vancouver Whitecaps (14 anotados / 2 recibidos goles) vs San Jose Earthquakes (10 anotados / 9 recibidos); prob. modelo 70%; EV -4.4%.",
-          "markets": [
-            {
-              "type": "ML",
-              "side": "home"
-            }
-          ],
-          "espnEventId": "401937447",
-          "espnLeague": "usa.1",
-          "kickoffLocal": "2026-12-06 17:30",
-          "oddsEstimated": false,
-          "verified": true
-        },
-        {
-          "sourceName": "ESPN / DraftKings",
-          "sport": "Football",
-          "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
-          "match": "River Plate vs. Independiente",
-          "tournament": "Liga Profesional Argentina (16:00 CST)",
-          "selection": "River Plate Ganador Directo (1)",
-          "odds": 1.46,
-          "confidencePct": 66,
-          "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -220 → @ 1.46; prob. de mercado sin margen 65%; forma últimos 5 River Plate WWWLW vs Independiente WWWDL; goles esperados (Poisson) 2.51; Últimos 5: River Plate (6 anotados / 2 recibidos goles) vs Independiente (6 anotados / 5 recibidos); prob. modelo 66%; EV -3.9%.",
-          "markets": [
-            {
-              "type": "ML",
-              "side": "home"
-            }
-          ],
-          "espnEventId": "401937453",
-          "espnLeague": "arg.1",
-          "kickoffLocal": "2026-12-06 16:00",
-          "oddsEstimated": false,
-          "verified": true
-        },
-        {
-          "sourceName": "ESPN / DraftKings",
-          "sport": "Football",
-          "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
-          "match": "Rosario Central vs. Boca Juniors",
-          "tournament": "Liga Profesional Argentina (19:00 CST)",
-          "selection": "Más de 1.5 Goles Totales (Over 1.5)",
-          "odds": 1.5,
-          "confidencePct": 62,
-          "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -200 → @ 1.50; prob. de mercado sin margen 62%; forma últimos 5 Rosario Central WWWWW vs Boca Juniors DWWWW; goles esperados (Poisson) 2.12; Últimos 5: Rosario Central (11 anotados / 4 recibidos goles) vs Boca Juniors (11 anotados / 0 recibidos); prob. modelo 62%; EV -6.2%.",
-          "markets": [
-            {
-              "type": "TOTAL",
-              "side": "over",
-              "line": 1.5
-            }
-          ],
-          "espnEventId": "401937487",
-          "espnLeague": "arg.1",
-          "kickoffLocal": "2026-12-06 19:00",
-          "oddsEstimated": false,
-          "verified": true
-        }
-      ],
-      "combinations": [
-        {
-          "name": "Doble 1 (⚽ Vancouver Whitecaps + ⚽ River Plate)",
-          "odds": 2.0,
-          "formula": "1.37 × 1.46"
-        },
-        {
-          "name": "Doble 2 (⚽ Vancouver Whitecaps + ⚽ Rosario Central)",
-          "odds": 2.06,
-          "formula": "1.37 × 1.5"
-        },
-        {
-          "name": "Doble 3 (⚽ River Plate + ⚽ Rosario Central)",
-          "odds": 2.19,
-          "formula": "1.46 × 1.5"
-        },
-        {
-          "name": "Triple (Pleno 3/3)",
-          "odds": 3.0,
-          "formula": "1.37 × 1.46 × 1.5"
-        }
-      ],
-      "real_life_example": {
-        "bookie_steps": [
-          "Agrega las 3 selecciones al cupón.",
-          "Elige 'Sistema' → 'Trixie' (3 dobles + 1 triple).",
-          "Apuesta $25 por línea ($100 total)."
-        ],
-        "winning_scenario": {
-          "title": "¿Cómo se cobra con el Sistema 2/3?",
-          "match_examples": [
-            {
-              "match": "Escenario 2 de 3 (Vancouver Whitecaps + River Plate)",
-              "min_result": "Fallan solo el tercero",
-              "explanation": "Cobras la Doble 1: $50.00."
-            },
-            {
-              "match": "Escenario 2 de 3 (Vancouver Whitecaps + Rosario Central)",
-              "min_result": "Falla solo el segundo",
-              "explanation": "Cobras la Doble 2: $51.50."
-            },
-            {
-              "match": "Escenario Pleno 3 de 3",
-              "min_result": "Aciertan los 3",
-              "explanation": "Cobras $231.25."
-            }
-          ],
-          "payout_example": "Con $100 cobras hasta $231.25 si aciertan los 3."
-        },
-        "copy_text": "👑 BLACK ROYAL — MODO B: SISTEMA 2/3 (6 DICIEMBRE)\n• Pick A: ⚽ Vancouver Whitecaps vs. San Jose Earthquakes (Vancouver Whitecaps Ganador Directo (1)) @ 1.37\n• Pick B: ⚽ River Plate vs. Independiente (River Plate Ganador Directo (1)) @ 1.46\n• Pick C: ⚽ Rosario Central vs. Boca Juniors (Más de 1.5 Goles Totales (Over 1.5)) @ 1.50"
+        "copy_text": "👑 BLACK ROYAL — MODO A: SIMPLES (8 DICIEMBRE)\n1. ⚽ Millonarios vs. Deportivo Cali: Millonarios Ganador Directo (1) @ 1.59\n2. ⚽ América de Cali vs. Atlético Bucaramanga: Más de 2.5 Goles Totales (Over 2.5) @ 1.83"
       }
     },
     "modo_c_banker": {
       "id": "STRATEGY-MODO-C",
       "modeName": "Modo C: Doble Banker 100% Fútbol (2 Legs)",
-      "modeShort": "Modo C: Doble Banker (@ 1.89x)",
+      "modeShort": "Modo C: Doble Banker (@ 1.37x)",
       "badge": "BAJA VOLATILIDAD",
       "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
       "tagColor": "amber",
-      "description": "Combinada de 2 piernas de alta probabilidad (Vancouver Whitecaps vs. San Jose Earthquakes y River Plate vs. Independiente).",
-      "totalOdds": 1.89,
-      "fairOdds": 2.16,
-      "expectedWinRate": "46.3%",
-      "combinedEv": "-12.4%",
+      "description": "Combinada de 2 piernas de alta probabilidad (Millonarios vs. Deportivo Cali y América de Cali vs. Atlético Bucaramanga).",
+      "totalOdds": 1.37,
+      "fairOdds": 1.55,
+      "expectedWinRate": "64.7%",
+      "combinedEv": "-11.3%",
       "recommendedStake": "2.0% – 3.0% Bankroll",
       "riskLevel": "BAJO",
       "picks": [
@@ -285,84 +122,75 @@
           "sourceName": "ESPN / DraftKings",
           "sport": "Football",
           "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
-          "match": "Vancouver Whitecaps vs. San Jose Earthquakes",
-          "tournament": "MLS (17:30 CST)",
-          "selection": "Vancouver Whitecaps Doble Oportunidad (1X) + Más 1.5 Goles Totales",
-          "odds": 1.27,
-          "confidencePct": 73,
-          "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.27; prob. de mercado sin margen 73%; forma últimos 5 Vancouver Whitecaps WWWWW vs San Jose Earthquakes WLWLW; goles esperados (Poisson) 3.30; Últimos 5: Vancouver Whitecaps (14 anotados / 2 recibidos goles) vs San Jose Earthquakes (10 anotados / 9 recibidos); prob. modelo 73%; EV -7.6%.",
+          "match": "Millonarios vs. Deportivo Cali",
+          "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+          "selection": "Millonarios Doble Oportunidad (1X)",
+          "odds": 1.11,
+          "confidencePct": 86,
+          "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.11; prob. de mercado sin margen 84%; forma últimos 5 Millonarios LWDWD vs Deportivo Cali DLDLD; goles esperados (Poisson) 2.35; Últimos 5: Millonarios (5 anotados / 2 recibidos goles) vs Deportivo Cali (5 anotados / 9 recibidos); prob. modelo 86%; EV -4.7%.",
           "markets": [
             {
               "type": "DC",
               "side": "1X"
-            },
-            {
-              "type": "TOTAL",
-              "side": "over",
-              "line": 1.5
             }
           ],
-          "espnEventId": "401937447",
-          "espnLeague": "usa.1",
-          "kickoffLocal": "2026-12-06 17:30",
+          "espnEventId": "401937812",
+          "espnLeague": "col.1",
+          "kickoffLocal": "2026-12-08 19:15",
           "oddsEstimated": true,
           "verified": true,
-          "stadium": "BC Place",
-          "singleReturn": 127.0
+          "stadium": "Estadio Nemesio Camacho El Campín",
+          "singleReturn": 111.0
         },
         {
           "sourceName": "ESPN / DraftKings",
           "sport": "Football",
           "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
-          "match": "River Plate vs. Independiente",
-          "tournament": "Liga Profesional Argentina (16:00 CST)",
-          "selection": "River Plate Doble Oportunidad (1X) + Más 1.5 Goles Totales",
-          "odds": 1.49,
-          "confidencePct": 64,
-          "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.49; prob. de mercado sin margen 64%; forma últimos 5 River Plate WWWLW vs Independiente WWWDL; goles esperados (Poisson) 2.51; Últimos 5: River Plate (6 anotados / 2 recibidos goles) vs Independiente (6 anotados / 5 recibidos); prob. modelo 64%; EV -5.1%.",
+          "match": "América de Cali vs. Atlético Bucaramanga",
+          "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+          "selection": "Más de 1.5 Goles Totales (Over 1.5)",
+          "odds": 1.23,
+          "confidencePct": 75,
+          "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.23; prob. de mercado sin margen 75%; forma últimos 5 América de Cali DLDWD vs Atlético Bucaramanga WWDLD; goles esperados (Poisson) 2.72; Últimos 5: América de Cali (6 anotados / 6 recibidos goles) vs Atlético Bucaramanga (9 anotados / 8 recibidos); prob. modelo 75%; EV -7.0%.",
           "markets": [
-            {
-              "type": "DC",
-              "side": "1X"
-            },
             {
               "type": "TOTAL",
               "side": "over",
               "line": 1.5
             }
           ],
-          "espnEventId": "401937453",
-          "espnLeague": "arg.1",
-          "kickoffLocal": "2026-12-06 16:00",
+          "espnEventId": "401937811",
+          "espnLeague": "col.1",
+          "kickoffLocal": "2026-12-08 19:15",
           "oddsEstimated": true,
           "verified": true,
-          "stadium": "Estadio Más Monumental",
-          "singleReturn": 149.0
+          "stadium": "Pascual Guerrero",
+          "singleReturn": 123.0
         }
       ],
       "real_life_example": {
         "bookie_steps": [
           "Abre tu casa de apuestas.",
-          "Selecciona: Vancouver Whitecaps vs. San Jose Earthquakes (Vancouver Whitecaps Doble Oportunidad (1X) + Más 1.5 Goles Totales) y River Plate vs. Independiente (River Plate Doble Oportunidad (1X) + Más 1.5 Goles Totales).",
-          "Coloca una Combinada / Parlay. Cuota aprox.: 1.89x (verifica la cuota real en tu casa)."
+          "Selecciona: Millonarios vs. Deportivo Cali (Millonarios Doble Oportunidad (1X)) y América de Cali vs. Atlético Bucaramanga (Más de 1.5 Goles Totales (Over 1.5)).",
+          "Coloca una Combinada / Parlay. Cuota aprox.: 1.37x (verifica la cuota real en tu casa)."
         ],
         "winning_scenario": {
           "title": "¿Cómo se gana con la Doble Banker?",
           "match_examples": [
             {
-              "match": "Vancouver Whitecaps vs. San Jose Earthquakes",
-              "min_result": "Vancouver Whitecaps Doble Oportunidad (1X) + Más 1.5 Goles Totales",
-              "explanation": "Probabilidad modelo 73%."
+              "match": "Millonarios vs. Deportivo Cali",
+              "min_result": "Millonarios Doble Oportunidad (1X)",
+              "explanation": "Probabilidad modelo 86%."
             },
             {
-              "match": "River Plate vs. Independiente",
-              "min_result": "River Plate Doble Oportunidad (1X) + Más 1.5 Goles Totales",
-              "explanation": "Probabilidad modelo 64%."
+              "match": "América de Cali vs. Atlético Bucaramanga",
+              "min_result": "Más de 1.5 Goles Totales (Over 1.5)",
+              "explanation": "Probabilidad modelo 75%."
             }
           ],
-          "payout_example": "Si ambas se cumplen, con $100 cobras $189.00 (+$89.00 neto)."
+          "payout_example": "Si ambas se cumplen, con $100 cobras $137.00 (+$37.00 neto)."
         },
-        "copy_text": "👑 BLACK ROYAL — MODO C: DOBLE BANKER (6 DICIEMBRE)\n1. ⚽ Vancouver Whitecaps vs. San Jose Earthquakes (Vancouver Whitecaps Doble Oportunidad (1X) + Más 1.5 Goles Totales) @ 1.27\n2. ⚽ River Plate vs. Independiente (River Plate Doble Oportunidad (1X) + Más 1.5 Goles Totales) @ 1.49"
+        "copy_text": "👑 BLACK ROYAL — MODO C: DOBLE BANKER (8 DICIEMBRE)\n1. ⚽ Millonarios vs. Deportivo Cali (Millonarios Doble Oportunidad (1X)) @ 1.11\n2. ⚽ América de Cali vs. Atlético Bucaramanga (Más de 1.5 Goles Totales (Over 1.5)) @ 1.23"
       }
     }
   },
@@ -370,106 +198,107 @@
   "hybrid_edition": {
     "title": "Módulo de Arbitraje Híbrido Multideporte (Fútbol + Basketball)",
     "subtitle": "Fusión cuantitativa del fútbol con las mejores asimetrías de Basketball.",
-    "trigger_reason": "ACTIVADO: Arbitraje multideporte combinando Vancouver Whitecaps vs. San Jose Earthquakes con Minnesota Timberwolves vs. LA Clippers y Utah Jazz vs. Milwaukee Bucks.",
+    "trigger_reason": "ACTIVADO: Arbitraje multideporte combinando Millonarios vs. Deportivo Cali con América de Cali vs. Atlético Bucaramanga y Memphis Grizzlies vs. San Antonio Spurs.",
     "active_sports": [
       "Football",
       "Basketball"
     ],
-    "expectedWinRate": "66.5%",
-    "avgOdds": 1.46,
-    "combinedEv": "-4.1%",
+    "expectedWinRate": "62.8%",
+    "avgOdds": 1.56,
+    "combinedEv": "-4.7%",
     "picks": [
       {
         "sourceName": "ESPN / DraftKings",
         "sport": "Football",
         "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
-        "match": "Vancouver Whitecaps vs. San Jose Earthquakes",
-        "tournament": "MLS (17:30 CST)",
-        "selection": "Vancouver Whitecaps Ganador Directo (1)",
-        "odds": 1.37,
-        "confidencePct": 70,
-        "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -270 → @ 1.37; prob. de mercado sin margen 67%; forma últimos 5 Vancouver Whitecaps WWWWW vs San Jose Earthquakes WLWLW; goles esperados (Poisson) 3.30; Últimos 5: Vancouver Whitecaps (14 anotados / 2 recibidos goles) vs San Jose Earthquakes (10 anotados / 9 recibidos); prob. modelo 70%; EV -4.4%.",
+        "match": "Millonarios vs. Deportivo Cali",
+        "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+        "selection": "Millonarios Ganador Directo (1)",
+        "odds": 1.59,
+        "confidencePct": 61,
+        "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -170 → @ 1.59; prob. de mercado sin margen 59%; forma últimos 5 Millonarios LWDWD vs Deportivo Cali DLDLD; goles esperados (Poisson) 2.35; Últimos 5: Millonarios (5 anotados / 2 recibidos goles) vs Deportivo Cali (5 anotados / 9 recibidos); prob. modelo 61%; EV -3.7%.",
         "markets": [
           {
             "type": "ML",
             "side": "home"
           }
         ],
-        "espnEventId": "401937447",
-        "espnLeague": "usa.1",
-        "kickoffLocal": "2026-12-06 17:30",
+        "espnEventId": "401937812",
+        "espnLeague": "col.1",
+        "kickoffLocal": "2026-12-08 19:15",
         "oddsEstimated": false,
         "verified": true,
-        "stadium": "BC Place",
-        "singleReturn": 137.0,
-        "safeSelection": "Menos de 4.5 Goles Totales (Under 4.5)",
-        "safeOdds": 1.21
+        "stadium": "Estadio Nemesio Camacho El Campín",
+        "singleReturn": 159.0,
+        "safeSelection": "Millonarios Doble Oportunidad (1X)",
+        "safeOdds": 1.11
+      },
+      {
+        "sourceName": "ESPN / DraftKings",
+        "sport": "Football",
+        "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+        "match": "América de Cali vs. Atlético Bucaramanga",
+        "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+        "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+        "odds": 1.83,
+        "confidencePct": 51,
+        "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -120 → @ 1.83; prob. de mercado sin margen 51%; forma últimos 5 América de Cali DLDWD vs Atlético Bucaramanga WWDLD; goles esperados (Poisson) 2.72; Últimos 5: América de Cali (6 anotados / 6 recibidos goles) vs Atlético Bucaramanga (9 anotados / 8 recibidos); prob. modelo 51%; EV -6.5%.",
+        "markets": [
+          {
+            "type": "TOTAL",
+            "side": "over",
+            "line": 2.5
+          }
+        ],
+        "espnEventId": "401937811",
+        "espnLeague": "col.1",
+        "kickoffLocal": "2026-12-08 19:15",
+        "oddsEstimated": false,
+        "verified": true,
+        "stadium": "Pascual Guerrero",
+        "singleReturn": 183.0,
+        "safeSelection": "Más de 1.5 Goles Totales (Over 1.5)",
+        "safeOdds": 1.23
       },
       {
         "sourceName": "NBA Second Spectrum",
         "sport": "Basketball",
         "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
-        "match": "Minnesota Timberwolves vs. LA Clippers",
-        "tournament": "NBA 2026-27 (18:00 CST)",
-        "selection": "Minnesota Timberwolves Ganador Directo (Moneyline)",
-        "odds": 1.32,
-        "confidencePct": 72,
-        "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -308 → @ 1.32; prob. de mercado sin margen 72%; forma últimos 5 Minnesota Timberwolves — vs LA Clippers —; Predictor Oficial ESPN: Minnesota Timberwolves 79.1% vs LA Clippers 20.9%; Últimos 5: Minnesota Timberwolves (575 anotados / 544 recibidos pts) vs LA Clippers (530 anotados / 543 recibidos); prob. modelo 72%; EV -4.0%.",
+        "match": "Memphis Grizzlies vs. San Antonio Spurs",
+        "tournament": "NBA 2026-27 (20:30 CST)",
+        "selection": "San Antonio Spurs Ganador Directo (Moneyline)",
+        "odds": 1.25,
+        "confidencePct": 77,
+        "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -395 → @ 1.25; prob. de mercado sin margen 77%; forma últimos 5 Memphis Grizzlies — vs San Antonio Spurs —; Predictor Oficial ESPN: Memphis Grizzlies 25.8% vs San Antonio Spurs 74.2%; Últimos 5: Memphis Grizzlies (497 anotados / 500 recibidos pts) vs San Antonio Spurs (599 anotados / 564 recibidos); prob. modelo 77%; EV -3.9%.",
         "markets": [
           {
             "type": "ML",
-            "side": "home"
+            "side": "away"
           }
         ],
-        "espnEventId": "401937100",
+        "espnEventId": "401937080",
         "espnLeague": "basketball/nba",
-        "kickoffLocal": "2026-12-06 18:00",
+        "kickoffLocal": "2026-12-08 20:30",
         "oddsEstimated": false,
         "verified": true,
-        "stadium": "Target Center",
-        "singleReturn": 132.0,
-        "safeSelection": "Minnesota Timberwolves Ganador Directo (Moneyline)",
-        "safeOdds": 1.32
-      },
-      {
-        "sourceName": "NBA Second Spectrum",
-        "sport": "Basketball",
-        "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
-        "match": "Utah Jazz vs. Milwaukee Bucks",
-        "tournament": "NBA 2026-27 (16:00 CST)",
-        "selection": "Utah Jazz Ganador Directo (Moneyline)",
-        "odds": 1.68,
-        "confidencePct": 57,
-        "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -148 → @ 1.68; prob. de mercado sin margen 57%; forma últimos 5 Utah Jazz — vs Milwaukee Bucks —; Predictor Oficial ESPN: Utah Jazz 61.7% vs Milwaukee Bucks 38.3%; Últimos 5: Utah Jazz (536 anotados / 562 recibidos pts) vs Milwaukee Bucks (560 anotados / 556 recibidos); prob. modelo 57%; EV -3.9%.",
-        "markets": [
-          {
-            "type": "ML",
-            "side": "home"
-          }
-        ],
-        "espnEventId": "401937097",
-        "espnLeague": "basketball/nba",
-        "kickoffLocal": "2026-12-06 16:00",
-        "oddsEstimated": false,
-        "verified": true,
-        "stadium": "Delta Center",
-        "singleReturn": 168.0,
-        "safeSelection": "Utah Jazz Ganador Directo (Moneyline)",
-        "safeOdds": 1.68
+        "stadium": "FedExForum",
+        "singleReturn": 125.0,
+        "safeSelection": "San Antonio Spurs Ganador Directo (Moneyline)",
+        "safeOdds": 1.25
       }
     ],
     "strategies": {
       "modo_a_simples": {
         "id": "STRATEGY-HYBRID-A",
         "modeName": "Modo A: Simples Híbridas (Fútbol + Basketball)",
-        "modeShort": "Modo A: Simples Híbridas (66.5% Win Rate)",
+        "modeShort": "Modo A: Simples Híbridas (62.8% Win Rate)",
         "badge": "MÁXIMO WIN RATE HÍBRIDO",
         "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
         "tagColor": "purple",
-        "description": "3 Selecciones multideporte de élite para el Domingo 6 de Diciembre. Cada acierto cobra por separado amortizando el riesgo.",
-        "avgOdds": 1.46,
-        "expectedWinRate": "66.5%",
-        "combinedEv": "-4.1%",
+        "description": "3 Selecciones multideporte de élite para el Martes 8 de Diciembre. Cada acierto cobra por separado amortizando el riesgo.",
+        "avgOdds": 1.56,
+        "expectedWinRate": "62.8%",
+        "combinedEv": "-4.7%",
         "recommendedStake": "1.0% por selección (Flat Staking)",
         "riskLevel": "MÍNIMO",
         "picks": [
@@ -477,109 +306,110 @@
             "sourceName": "ESPN / DraftKings",
             "sport": "Football",
             "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
-            "match": "Vancouver Whitecaps vs. San Jose Earthquakes",
-            "tournament": "MLS (17:30 CST)",
-            "selection": "Vancouver Whitecaps Ganador Directo (1)",
-            "odds": 1.37,
-            "confidencePct": 70,
-            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -270 → @ 1.37; prob. de mercado sin margen 67%; forma últimos 5 Vancouver Whitecaps WWWWW vs San Jose Earthquakes WLWLW; goles esperados (Poisson) 3.30; Últimos 5: Vancouver Whitecaps (14 anotados / 2 recibidos goles) vs San Jose Earthquakes (10 anotados / 9 recibidos); prob. modelo 70%; EV -4.4%.",
+            "match": "Millonarios vs. Deportivo Cali",
+            "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+            "selection": "Millonarios Ganador Directo (1)",
+            "odds": 1.59,
+            "confidencePct": 61,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -170 → @ 1.59; prob. de mercado sin margen 59%; forma últimos 5 Millonarios LWDWD vs Deportivo Cali DLDLD; goles esperados (Poisson) 2.35; Últimos 5: Millonarios (5 anotados / 2 recibidos goles) vs Deportivo Cali (5 anotados / 9 recibidos); prob. modelo 61%; EV -3.7%.",
             "markets": [
               {
                 "type": "ML",
                 "side": "home"
               }
             ],
-            "espnEventId": "401937447",
-            "espnLeague": "usa.1",
-            "kickoffLocal": "2026-12-06 17:30",
+            "espnEventId": "401937812",
+            "espnLeague": "col.1",
+            "kickoffLocal": "2026-12-08 19:15",
             "oddsEstimated": false,
             "verified": true,
-            "stadium": "BC Place",
-            "singleReturn": 137.0,
-            "safeSelection": "Menos de 4.5 Goles Totales (Under 4.5)",
-            "safeOdds": 1.21
+            "stadium": "Estadio Nemesio Camacho El Campín",
+            "singleReturn": 159.0,
+            "safeSelection": "Millonarios Doble Oportunidad (1X)",
+            "safeOdds": 1.11
+          },
+          {
+            "sourceName": "ESPN / DraftKings",
+            "sport": "Football",
+            "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+            "match": "América de Cali vs. Atlético Bucaramanga",
+            "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+            "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+            "odds": 1.83,
+            "confidencePct": 51,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -120 → @ 1.83; prob. de mercado sin margen 51%; forma últimos 5 América de Cali DLDWD vs Atlético Bucaramanga WWDLD; goles esperados (Poisson) 2.72; Últimos 5: América de Cali (6 anotados / 6 recibidos goles) vs Atlético Bucaramanga (9 anotados / 8 recibidos); prob. modelo 51%; EV -6.5%.",
+            "markets": [
+              {
+                "type": "TOTAL",
+                "side": "over",
+                "line": 2.5
+              }
+            ],
+            "espnEventId": "401937811",
+            "espnLeague": "col.1",
+            "kickoffLocal": "2026-12-08 19:15",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Pascual Guerrero",
+            "singleReturn": 183.0,
+            "safeSelection": "Más de 1.5 Goles Totales (Over 1.5)",
+            "safeOdds": 1.23
           },
           {
             "sourceName": "NBA Second Spectrum",
             "sport": "Basketball",
             "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
-            "match": "Minnesota Timberwolves vs. LA Clippers",
-            "tournament": "NBA 2026-27 (18:00 CST)",
-            "selection": "Minnesota Timberwolves Ganador Directo (Moneyline)",
-            "odds": 1.32,
-            "confidencePct": 72,
-            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -308 → @ 1.32; prob. de mercado sin margen 72%; forma últimos 5 Minnesota Timberwolves — vs LA Clippers —; Predictor Oficial ESPN: Minnesota Timberwolves 79.1% vs LA Clippers 20.9%; Últimos 5: Minnesota Timberwolves (575 anotados / 544 recibidos pts) vs LA Clippers (530 anotados / 543 recibidos); prob. modelo 72%; EV -4.0%.",
+            "match": "Memphis Grizzlies vs. San Antonio Spurs",
+            "tournament": "NBA 2026-27 (20:30 CST)",
+            "selection": "San Antonio Spurs Ganador Directo (Moneyline)",
+            "odds": 1.25,
+            "confidencePct": 77,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -395 → @ 1.25; prob. de mercado sin margen 77%; forma últimos 5 Memphis Grizzlies — vs San Antonio Spurs —; Predictor Oficial ESPN: Memphis Grizzlies 25.8% vs San Antonio Spurs 74.2%; Últimos 5: Memphis Grizzlies (497 anotados / 500 recibidos pts) vs San Antonio Spurs (599 anotados / 564 recibidos); prob. modelo 77%; EV -3.9%.",
             "markets": [
               {
                 "type": "ML",
-                "side": "home"
+                "side": "away"
               }
             ],
-            "espnEventId": "401937100",
+            "espnEventId": "401937080",
             "espnLeague": "basketball/nba",
-            "kickoffLocal": "2026-12-06 18:00",
+            "kickoffLocal": "2026-12-08 20:30",
             "oddsEstimated": false,
             "verified": true,
-            "stadium": "Target Center",
-            "singleReturn": 132.0,
-            "safeSelection": "Minnesota Timberwolves Ganador Directo (Moneyline)",
-            "safeOdds": 1.32
-          },
-          {
-            "sourceName": "NBA Second Spectrum",
-            "sport": "Basketball",
-            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
-            "match": "Utah Jazz vs. Milwaukee Bucks",
-            "tournament": "NBA 2026-27 (16:00 CST)",
-            "selection": "Utah Jazz Ganador Directo (Moneyline)",
-            "odds": 1.68,
-            "confidencePct": 57,
-            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -148 → @ 1.68; prob. de mercado sin margen 57%; forma últimos 5 Utah Jazz — vs Milwaukee Bucks —; Predictor Oficial ESPN: Utah Jazz 61.7% vs Milwaukee Bucks 38.3%; Últimos 5: Utah Jazz (536 anotados / 562 recibidos pts) vs Milwaukee Bucks (560 anotados / 556 recibidos); prob. modelo 57%; EV -3.9%.",
-            "markets": [
-              {
-                "type": "ML",
-                "side": "home"
-              }
-            ],
-            "espnEventId": "401937097",
-            "espnLeague": "basketball/nba",
-            "kickoffLocal": "2026-12-06 16:00",
-            "oddsEstimated": false,
-            "verified": true,
-            "stadium": "Delta Center",
-            "singleReturn": 168.0,
-            "safeSelection": "Utah Jazz Ganador Directo (Moneyline)",
-            "safeOdds": 1.68
+            "stadium": "FedExForum",
+            "singleReturn": 125.0,
+            "safeSelection": "San Antonio Spurs Ganador Directo (Moneyline)",
+            "safeOdds": 1.25
           }
         ],
         "real_life_example": {
           "bookie_steps": [
             "Abre tu casa de apuestas (Caliente, Bet365, Betano, DraftKings, etc.).",
-            "Coloca 3 apuestas SIMPLES independientes: Vancouver Whitecaps vs. San Jose Earthquakes, Minnesota Timberwolves vs. LA Clippers y Utah Jazz vs. Milwaukee Bucks.",
+            "Coloca 3 apuestas SIMPLES independientes: Millonarios vs. Deportivo Cali, América de Cali vs. Atlético Bucaramanga y Memphis Grizzlies vs. San Antonio Spurs.",
             "Apuesta el mismo monto en cada una (ej. $100)."
           ],
           "winning_scenario": {
             "title": "¿Cómo se cobra con las Simples Híbridas?",
             "match_examples": [
               {
-                "match": "Vancouver Whitecaps vs. San Jose Earthquakes",
-                "min_result": "Vancouver Whitecaps Ganador Directo (1)",
-                "explanation": "Cobras $137.00."
+                "match": "Millonarios vs. Deportivo Cali",
+                "min_result": "Millonarios Ganador Directo (1)",
+                "explanation": "Cobras $159.00."
               },
               {
-                "match": "Minnesota Timberwolves vs. LA Clippers",
-                "min_result": "Minnesota Timberwolves Ganador Directo (Moneyline)",
-                "explanation": "Cobras $132.00."
+                "match": "América de Cali vs. Atlético Bucaramanga",
+                "min_result": "Más de 2.5 Goles Totales (Over 2.5)",
+                "explanation": "Cobras $183.00."
               },
               {
-                "match": "Utah Jazz vs. Milwaukee Bucks",
-                "min_result": "Utah Jazz Ganador Directo (Moneyline)",
-                "explanation": "Cobras $168.00."
+                "match": "Memphis Grizzlies vs. San Antonio Spurs",
+                "min_result": "San Antonio Spurs Ganador Directo (Moneyline)",
+                "explanation": "Cobras $125.00."
               }
             ],
-            "payout_example": "Con 2 aciertos de 3 aseguras ganancia neta. Con pleno cobras $437.00."
+            "payout_example": "Con 2 aciertos de 3 aseguras ganancia neta. Con pleno cobras $467.00."
           },
-          "copy_text": "👑 BLACK ROYAL — SIMPLES HÍBRIDAS (6 DICIEMBRE)\n1. Vancouver Whitecaps vs. San Jose Earthquakes: Vancouver Whitecaps Ganador Directo (1) @ 1.37\n2. Minnesota Timberwolves vs. LA Clippers: Minnesota Timberwolves Ganador Directo (Moneyline) @ 1.32\n3. Utah Jazz vs. Milwaukee Bucks: Utah Jazz Ganador Directo (Moneyline) @ 1.68"
+          "copy_text": "👑 BLACK ROYAL — SIMPLES HÍBRIDAS (8 DICIEMBRE)\n1. Millonarios vs. Deportivo Cali: Millonarios Ganador Directo (1) @ 1.59\n2. América de Cali vs. Atlético Bucaramanga: Más de 2.5 Goles Totales (Over 2.5) @ 1.83\n3. Memphis Grizzlies vs. San Antonio Spurs: San Antonio Spurs Ganador Directo (Moneyline) @ 1.25"
         }
       },
       "modo_b_sistema": {
@@ -591,8 +421,8 @@
         "tagColor": "cyan",
         "description": "4 combinadas automáticas (3 Dobles + 1 Triple) combinando Fútbol y deportes americanos. Si 1 falla, ¡cobras la doble correspondiente!",
         "totalCombinations": "4 Apuestas (3 Dobles + 1 Triple)",
-        "expectedWinRate": "74.1%",
-        "combinedEv": "-9.1%",
+        "expectedWinRate": "69.1%",
+        "combinedEv": "-10.4%",
         "recommendedStake": "$25 por combinación ($100 total)",
         "riskLevel": "BAJO",
         "picks": [
@@ -600,21 +430,44 @@
             "sourceName": "ESPN / DraftKings",
             "sport": "Football",
             "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
-            "match": "Vancouver Whitecaps vs. San Jose Earthquakes",
-            "tournament": "MLS (17:30 CST)",
-            "selection": "Vancouver Whitecaps Ganador Directo (1)",
-            "odds": 1.37,
-            "confidencePct": 70,
-            "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -270 → @ 1.37; prob. de mercado sin margen 67%; forma últimos 5 Vancouver Whitecaps WWWWW vs San Jose Earthquakes WLWLW; goles esperados (Poisson) 3.30; Últimos 5: Vancouver Whitecaps (14 anotados / 2 recibidos goles) vs San Jose Earthquakes (10 anotados / 9 recibidos); prob. modelo 70%; EV -4.4%.",
+            "match": "Millonarios vs. Deportivo Cali",
+            "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+            "selection": "Millonarios Ganador Directo (1)",
+            "odds": 1.59,
+            "confidencePct": 61,
+            "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -170 → @ 1.59; prob. de mercado sin margen 59%; forma últimos 5 Millonarios LWDWD vs Deportivo Cali DLDLD; goles esperados (Poisson) 2.35; Últimos 5: Millonarios (5 anotados / 2 recibidos goles) vs Deportivo Cali (5 anotados / 9 recibidos); prob. modelo 61%; EV -3.7%.",
             "markets": [
               {
                 "type": "ML",
                 "side": "home"
               }
             ],
-            "espnEventId": "401937447",
-            "espnLeague": "usa.1",
-            "kickoffLocal": "2026-12-06 17:30",
+            "espnEventId": "401937812",
+            "espnLeague": "col.1",
+            "kickoffLocal": "2026-12-08 19:15",
+            "oddsEstimated": false,
+            "verified": true
+          },
+          {
+            "sourceName": "ESPN / DraftKings",
+            "sport": "Football",
+            "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+            "match": "América de Cali vs. Atlético Bucaramanga",
+            "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+            "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+            "odds": 1.83,
+            "confidencePct": 51,
+            "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -120 → @ 1.83; prob. de mercado sin margen 51%; forma últimos 5 América de Cali DLDWD vs Atlético Bucaramanga WWDLD; goles esperados (Poisson) 2.72; Últimos 5: América de Cali (6 anotados / 6 recibidos goles) vs Atlético Bucaramanga (9 anotados / 8 recibidos); prob. modelo 51%; EV -6.5%.",
+            "markets": [
+              {
+                "type": "TOTAL",
+                "side": "over",
+                "line": 2.5
+              }
+            ],
+            "espnEventId": "401937811",
+            "espnLeague": "col.1",
+            "kickoffLocal": "2026-12-08 19:15",
             "oddsEstimated": false,
             "verified": true
           },
@@ -622,67 +475,45 @@
             "sourceName": "NBA Second Spectrum",
             "sport": "Basketball",
             "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
-            "match": "Minnesota Timberwolves vs. LA Clippers",
-            "tournament": "NBA 2026-27 (18:00 CST)",
-            "selection": "Minnesota Timberwolves Ganador Directo (Moneyline)",
-            "odds": 1.32,
-            "confidencePct": 72,
-            "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -308 → @ 1.32; prob. de mercado sin margen 72%; forma últimos 5 Minnesota Timberwolves — vs LA Clippers —; Predictor Oficial ESPN: Minnesota Timberwolves 79.1% vs LA Clippers 20.9%; Últimos 5: Minnesota Timberwolves (575 anotados / 544 recibidos pts) vs LA Clippers (530 anotados / 543 recibidos); prob. modelo 72%; EV -4.0%.",
+            "match": "Memphis Grizzlies vs. San Antonio Spurs",
+            "tournament": "NBA 2026-27 (20:30 CST)",
+            "selection": "San Antonio Spurs Ganador Directo (Moneyline)",
+            "odds": 1.25,
+            "confidencePct": 77,
+            "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -395 → @ 1.25; prob. de mercado sin margen 77%; forma últimos 5 Memphis Grizzlies — vs San Antonio Spurs —; Predictor Oficial ESPN: Memphis Grizzlies 25.8% vs San Antonio Spurs 74.2%; Últimos 5: Memphis Grizzlies (497 anotados / 500 recibidos pts) vs San Antonio Spurs (599 anotados / 564 recibidos); prob. modelo 77%; EV -3.9%.",
             "markets": [
               {
                 "type": "ML",
-                "side": "home"
+                "side": "away"
               }
             ],
-            "espnEventId": "401937100",
+            "espnEventId": "401937080",
             "espnLeague": "basketball/nba",
-            "kickoffLocal": "2026-12-06 18:00",
-            "oddsEstimated": false,
-            "verified": true
-          },
-          {
-            "sourceName": "NBA Second Spectrum",
-            "sport": "Basketball",
-            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
-            "match": "Utah Jazz vs. Milwaukee Bucks",
-            "tournament": "NBA 2026-27 (16:00 CST)",
-            "selection": "Utah Jazz Ganador Directo (Moneyline)",
-            "odds": 1.68,
-            "confidencePct": 57,
-            "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -148 → @ 1.68; prob. de mercado sin margen 57%; forma últimos 5 Utah Jazz — vs Milwaukee Bucks —; Predictor Oficial ESPN: Utah Jazz 61.7% vs Milwaukee Bucks 38.3%; Últimos 5: Utah Jazz (536 anotados / 562 recibidos pts) vs Milwaukee Bucks (560 anotados / 556 recibidos); prob. modelo 57%; EV -3.9%.",
-            "markets": [
-              {
-                "type": "ML",
-                "side": "home"
-              }
-            ],
-            "espnEventId": "401937097",
-            "espnLeague": "basketball/nba",
-            "kickoffLocal": "2026-12-06 16:00",
+            "kickoffLocal": "2026-12-08 20:30",
             "oddsEstimated": false,
             "verified": true
           }
         ],
         "combinations": [
           {
-            "name": "Doble 1 (Vancouver Whitecaps + Minnesota Timberwolves)",
-            "odds": 1.81,
-            "formula": "1.37 × 1.32"
+            "name": "Doble 1 (Millonarios + América de Cali)",
+            "odds": 2.91,
+            "formula": "1.59 × 1.83"
           },
           {
-            "name": "Doble 2 (Vancouver Whitecaps + Utah Jazz)",
-            "odds": 2.3,
-            "formula": "1.37 × 1.68"
+            "name": "Doble 2 (Millonarios + Memphis Grizzlies)",
+            "odds": 1.99,
+            "formula": "1.59 × 1.25"
           },
           {
-            "name": "Doble 3 (Minnesota Timberwolves + Utah Jazz)",
-            "odds": 2.22,
-            "formula": "1.32 × 1.68"
+            "name": "Doble 3 (América de Cali + Memphis Grizzlies)",
+            "odds": 2.29,
+            "formula": "1.83 × 1.25"
           },
           {
             "name": "Triple (Pleno Multideporte)",
-            "odds": 3.04,
-            "formula": "1.37 × 1.32 × 1.68"
+            "odds": 3.64,
+            "formula": "1.59 × 1.83 × 1.25"
           }
         ],
         "real_life_example": {
@@ -695,33 +526,33 @@
             "title": "¿Cómo se cobra con el Sistema Híbrido?",
             "match_examples": [
               {
-                "match": "Escenario 2 de 3 (Vancouver Whitecaps + Minnesota Timberwolves)",
+                "match": "Escenario 2 de 3 (Millonarios + América de Cali)",
                 "min_result": "Ganan los 2 primeros",
-                "explanation": "Cobras Doble 1 (@ 1.81x): $45.25 amortizando."
+                "explanation": "Cobras Doble 1 (@ 2.91x): $72.75 amortizando."
               },
               {
                 "match": "Escenario Pleno 3 de 3",
                 "min_result": "Cumplen los 3",
-                "explanation": "Cobras las 3 Dobles + Triple: $234.25."
+                "explanation": "Cobras las 3 Dobles + Triple: $270.75."
               }
             ],
-            "payout_example": "Con $100 cobras hasta $234.25 si aciertan los 3, o amortizas si 1 falla."
+            "payout_example": "Con $100 cobras hasta $270.75 si aciertan los 3, o amortizas si 1 falla."
           },
-          "copy_text": "👑 BLACK ROYAL — SISTEMA 2/3 HÍBRIDO (6 DICIEMBRE)\n• Pick A: Vancouver Whitecaps vs. San Jose Earthquakes (Vancouver Whitecaps Ganador Directo (1)) @ 1.37\n• Pick B: Minnesota Timberwolves vs. LA Clippers (Minnesota Timberwolves Ganador Directo (Moneyline)) @ 1.32\n• Pick C: Utah Jazz vs. Milwaukee Bucks (Utah Jazz Ganador Directo (Moneyline)) @ 1.68"
+          "copy_text": "👑 BLACK ROYAL — SISTEMA 2/3 HÍBRIDO (8 DICIEMBRE)\n• Pick A: Millonarios vs. Deportivo Cali (Millonarios Ganador Directo (1)) @ 1.59\n• Pick B: América de Cali vs. Atlético Bucaramanga (Más de 2.5 Goles Totales (Over 2.5)) @ 1.83\n• Pick C: Memphis Grizzlies vs. San Antonio Spurs (San Antonio Spurs Ganador Directo (Moneyline)) @ 1.25"
         }
       },
       "modo_c_banker": {
         "id": "STRATEGY-HYBRID-C",
-        "modeName": "Modo C: Doble Banker Híbrida (Duplicador @ 1.60x)",
-        "modeShort": "Modo C: Doble Banker Híbrida (@ 1.60x)",
+        "modeName": "Modo C: Doble Banker Híbrida (Duplicador @ 1.37x)",
+        "modeShort": "Modo C: Doble Banker Híbrida (@ 1.37x)",
         "badge": "DUPLICADOR HÍBRIDO",
         "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
         "tagColor": "amber",
-        "description": "Combinada estricta de solo 2 eventos de altísima certeza: Vancouver Whitecaps vs. San Jose Earthquakes y Minnesota Timberwolves vs. LA Clippers.",
-        "totalOdds": 1.6,
-        "fairOdds": 1.81,
-        "expectedWinRate": "55.3%",
-        "combinedEv": "-11.5%",
+        "description": "Combinada estricta de solo 2 eventos de altísima certeza: Millonarios vs. Deportivo Cali y América de Cali vs. Atlético Bucaramanga.",
+        "totalOdds": 1.37,
+        "fairOdds": 1.55,
+        "expectedWinRate": "64.7%",
+        "combinedEv": "-11.3%",
         "recommendedStake": "2.5% – 3.0% Bankroll",
         "riskLevel": "BAJO",
         "picks": [
@@ -729,75 +560,75 @@
             "sourceName": "ESPN / DraftKings",
             "sport": "Football",
             "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
-            "match": "Vancouver Whitecaps vs. San Jose Earthquakes",
-            "tournament": "MLS (17:30 CST)",
-            "selection": "Menos de 4.5 Goles Totales (Under 4.5)",
-            "odds": 1.21,
-            "confidencePct": 76,
-            "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.21; prob. de mercado sin margen 76%; forma últimos 5 Vancouver Whitecaps WWWWW vs San Jose Earthquakes WLWLW; goles esperados (Poisson) 3.30; Últimos 5: Vancouver Whitecaps (14 anotados / 2 recibidos goles) vs San Jose Earthquakes (10 anotados / 9 recibidos); prob. modelo 76%; EV -7.7%.",
+            "match": "Millonarios vs. Deportivo Cali",
+            "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+            "selection": "Millonarios Doble Oportunidad (1X)",
+            "odds": 1.11,
+            "confidencePct": 86,
+            "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.11; prob. de mercado sin margen 84%; forma últimos 5 Millonarios LWDWD vs Deportivo Cali DLDLD; goles esperados (Poisson) 2.35; Últimos 5: Millonarios (5 anotados / 2 recibidos goles) vs Deportivo Cali (5 anotados / 9 recibidos); prob. modelo 86%; EV -4.7%.",
+            "markets": [
+              {
+                "type": "DC",
+                "side": "1X"
+              }
+            ],
+            "espnEventId": "401937812",
+            "espnLeague": "col.1",
+            "kickoffLocal": "2026-12-08 19:15",
+            "oddsEstimated": true,
+            "verified": true,
+            "stadium": "Estadio Nemesio Camacho El Campín",
+            "singleReturn": 111.0
+          },
+          {
+            "sourceName": "ESPN / DraftKings",
+            "sport": "Football",
+            "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+            "match": "América de Cali vs. Atlético Bucaramanga",
+            "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+            "selection": "Más de 1.5 Goles Totales (Over 1.5)",
+            "odds": 1.23,
+            "confidencePct": 75,
+            "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.23; prob. de mercado sin margen 75%; forma últimos 5 América de Cali DLDWD vs Atlético Bucaramanga WWDLD; goles esperados (Poisson) 2.72; Últimos 5: América de Cali (6 anotados / 6 recibidos goles) vs Atlético Bucaramanga (9 anotados / 8 recibidos); prob. modelo 75%; EV -7.0%.",
             "markets": [
               {
                 "type": "TOTAL",
-                "side": "under",
-                "line": 4.5
+                "side": "over",
+                "line": 1.5
               }
             ],
-            "espnEventId": "401937447",
-            "espnLeague": "usa.1",
-            "kickoffLocal": "2026-12-06 17:30",
+            "espnEventId": "401937811",
+            "espnLeague": "col.1",
+            "kickoffLocal": "2026-12-08 19:15",
             "oddsEstimated": true,
             "verified": true,
-            "stadium": "BC Place",
-            "singleReturn": 121.0
-          },
-          {
-            "sourceName": "NBA Second Spectrum",
-            "sport": "Basketball",
-            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
-            "match": "Minnesota Timberwolves vs. LA Clippers",
-            "tournament": "NBA 2026-27 (18:00 CST)",
-            "selection": "Minnesota Timberwolves Ganador Directo (Moneyline)",
-            "odds": 1.32,
-            "confidencePct": 72,
-            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -308 → @ 1.32; prob. de mercado sin margen 72%; forma últimos 5 Minnesota Timberwolves — vs LA Clippers —; Predictor Oficial ESPN: Minnesota Timberwolves 79.1% vs LA Clippers 20.9%; Últimos 5: Minnesota Timberwolves (575 anotados / 544 recibidos pts) vs LA Clippers (530 anotados / 543 recibidos); prob. modelo 72%; EV -4.0%.",
-            "markets": [
-              {
-                "type": "ML",
-                "side": "home"
-              }
-            ],
-            "espnEventId": "401937100",
-            "espnLeague": "basketball/nba",
-            "kickoffLocal": "2026-12-06 18:00",
-            "oddsEstimated": false,
-            "verified": true,
-            "stadium": "Target Center",
-            "singleReturn": 132.0
+            "stadium": "Pascual Guerrero",
+            "singleReturn": 123.0
           }
         ],
         "real_life_example": {
           "bookie_steps": [
             "Abre tu casa de apuestas.",
-            "Selecciona: Vancouver Whitecaps vs. San Jose Earthquakes y Minnesota Timberwolves vs. LA Clippers.",
-            "Coloca Parlay / Combinada @ 1.60x."
+            "Selecciona: Millonarios vs. Deportivo Cali y América de Cali vs. Atlético Bucaramanga.",
+            "Coloca Parlay / Combinada @ 1.37x."
           ],
           "winning_scenario": {
             "title": "¿Cómo se gana con la Doble Banker Híbrida?",
             "match_examples": [
               {
-                "match": "Vancouver Whitecaps vs. San Jose Earthquakes",
-                "min_result": "Menos de 4.5 Goles Totales (Under 4.5)",
-                "explanation": "Probabilidad modelo 76%."
+                "match": "Millonarios vs. Deportivo Cali",
+                "min_result": "Millonarios Doble Oportunidad (1X)",
+                "explanation": "Probabilidad modelo 86%."
               },
               {
-                "match": "Minnesota Timberwolves vs. LA Clippers",
-                "min_result": "Minnesota Timberwolves Ganador Directo (Moneyline)",
-                "explanation": "Probabilidad modelo 72%."
+                "match": "América de Cali vs. Atlético Bucaramanga",
+                "min_result": "Más de 1.5 Goles Totales (Over 1.5)",
+                "explanation": "Probabilidad modelo 75%."
               }
             ],
-            "payout_example": "Si ambos cumplen, con $100 cobras $160.00."
+            "payout_example": "Si ambos cumplen, con $100 cobras $137.00."
           },
-          "copy_text": "👑 BLACK ROYAL — DOBLE BANKER HÍBRIDA (6 DICIEMBRE)\n1. Vancouver Whitecaps vs. San Jose Earthquakes (Menos de 4.5 Goles Totales (Under 4.5)) @ 1.21\n2. Minnesota Timberwolves vs. LA Clippers (Minnesota Timberwolves Ganador Directo (Moneyline)) @ 1.32"
+          "copy_text": "👑 BLACK ROYAL — DOBLE BANKER HÍBRIDA (8 DICIEMBRE)\n1. Millonarios vs. Deportivo Cali (Millonarios Doble Oportunidad (1X)) @ 1.11\n2. América de Cali vs. Atlético Bucaramanga (Más de 1.5 Goles Totales (Over 1.5)) @ 1.23"
         }
       }
     }

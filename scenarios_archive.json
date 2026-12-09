@@ -55246,7 +55246,7 @@
     "2026-12-06": {
       "date": "2026-12-06",
       "saved_at": "2026-12-06 15:33:27",
-      "status": "PENDING_EVALUATION",
+      "status": "EVALUATED",
       "strategies": {
         "modo_a_simples": {
           "id": "STRATEGY-MODO-A",
@@ -55364,7 +55364,8 @@
               "payout_example": "Con $100 por selección: los 3 aciertos pagan $433.00."
             },
             "copy_text": "👑 BLACK ROYAL — MODO A: SIMPLES (6 DICIEMBRE)\n1. ⚽ Vancouver Whitecaps vs. San Jose Earthquakes: Vancouver Whitecaps Ganador Directo (1) @ 1.37\n2. ⚽ River Plate vs. Independiente: River Plate Ganador Directo (1) @ 1.46\n3. ⚽ Rosario Central vs. Boca Juniors: Más de 1.5 Goles Totales (Over 1.5) @ 1.50"
-          }
+          },
+          "status": "WON"
         },
         "modo_b_sistema": {
           "id": "STRATEGY-MODO-B",
@@ -55498,7 +55499,8 @@
               "payout_example": "Con $100 cobras hasta $231.25 si aciertan los 3."
             },
             "copy_text": "👑 BLACK ROYAL — MODO B: SISTEMA 2/3 (6 DICIEMBRE)\n• Pick A: ⚽ Vancouver Whitecaps vs. San Jose Earthquakes (Vancouver Whitecaps Ganador Directo (1)) @ 1.37\n• Pick B: ⚽ River Plate vs. Independiente (River Plate Ganador Directo (1)) @ 1.46\n• Pick C: ⚽ Rosario Central vs. Boca Juniors (Más de 1.5 Goles Totales (Over 1.5)) @ 1.50"
-          }
+          },
+          "status": "WON"
         },
         "modo_c_banker": {
           "id": "STRATEGY-MODO-C",
@@ -55597,15 +55599,21 @@
               "payout_example": "Si ambas se cumplen, con $100 cobras $189.00 (+$89.00 neto)."
             },
             "copy_text": "👑 BLACK ROYAL — MODO C: DOBLE BANKER (6 DICIEMBRE)\n1. ⚽ Vancouver Whitecaps vs. San Jose Earthquakes (Vancouver Whitecaps Doble Oportunidad (1X) + Más 1.5 Goles Totales) @ 1.27\n2. ⚽ River Plate vs. Independiente (River Plate Doble Oportunidad (1X) + Más 1.5 Goles Totales) @ 1.49"
-          }
+          },
+          "status": "WON"
         }
       },
       "metrics": {
         "totalModes": 3,
         "simulatedTotalStake": 500.0,
-        "evaluated": false,
-        "netPnL": 0.0,
-        "roiPct": "0.0%"
+        "evaluated": true,
+        "netPnL": 353.37,
+        "roiPct": "+70.7%",
+        "wonModes": 3,
+        "simulatedTotalReturn": 853.37,
+        "winRate": "100.0% de selecciones (5/5) | Modo A $433.00 (3/3) + Modo B $231.14 + Modo C $189.23",
+        "evaluatedAt": "2026-12-08 18:25:06",
+        "auditSource": "ESPN API (marcadores oficiales) — liquidación automática pronostico_diario.py"
       },
       "has_hybrid_edition": true,
       "hybrid_edition": {
@@ -55821,7 +55829,8 @@
                 "payout_example": "Con 2 aciertos de 3 aseguras ganancia neta. Con pleno cobras $437.00."
               },
               "copy_text": "👑 BLACK ROYAL — SIMPLES HÍBRIDAS (6 DICIEMBRE)\n1. Vancouver Whitecaps vs. San Jose Earthquakes: Vancouver Whitecaps Ganador Directo (1) @ 1.37\n2. Minnesota Timberwolves vs. LA Clippers: Minnesota Timberwolves Ganador Directo (Moneyline) @ 1.32\n3. Utah Jazz vs. Milwaukee Bucks: Utah Jazz Ganador Directo (Moneyline) @ 1.68"
-            }
+            },
+            "status": "WON"
           },
           "modo_b_sistema": {
             "id": "STRATEGY-HYBRID-B",
@@ -55949,7 +55958,8 @@
                 "payout_example": "Con $100 cobras hasta $234.25 si aciertan los 3, o amortizas si 1 falla."
               },
               "copy_text": "👑 BLACK ROYAL — SISTEMA 2/3 HÍBRIDO (6 DICIEMBRE)\n• Pick A: Vancouver Whitecaps vs. San Jose Earthquakes (Vancouver Whitecaps Ganador Directo (1)) @ 1.37\n• Pick B: Minnesota Timberwolves vs. LA Clippers (Minnesota Timberwolves Ganador Directo (Moneyline)) @ 1.32\n• Pick C: Utah Jazz vs. Milwaukee Bucks (Utah Jazz Ganador Directo (Moneyline)) @ 1.68"
-            }
+            },
+            "status": "WON"
           },
           "modo_c_banker": {
             "id": "STRATEGY-HYBRID-C",
@@ -56039,6 +56049,659 @@
                 "payout_example": "Si ambos cumplen, con $100 cobras $160.00."
               },
               "copy_text": "👑 BLACK ROYAL — DOBLE BANKER HÍBRIDA (6 DICIEMBRE)\n1. Vancouver Whitecaps vs. San Jose Earthquakes (Menos de 4.5 Goles Totales (Under 4.5)) @ 1.21\n2. Minnesota Timberwolves vs. LA Clippers (Minnesota Timberwolves Ganador Directo (Moneyline)) @ 1.32"
+            },
+            "status": "LOST"
+          }
+        },
+        "metrics": {
+          "totalModes": 3,
+          "wonModes": 2,
+          "simulatedTotalStake": 500.0,
+          "simulatedTotalReturn": 671.14,
+          "netPnL": 171.14,
+          "roiPct": "+34.2%",
+          "winRate": "75.0% de selecciones (3/4) | Modo A $437.00 (3/3) + Modo B $234.14 + Modo C $0.00",
+          "evaluated": true,
+          "evaluatedAt": "2026-12-08 18:25:06",
+          "auditSource": "ESPN API (marcadores oficiales) — liquidación automática pronostico_diario.py"
+        }
+      },
+      "match_results": {
+        "Vancouver Whitecaps vs. San Jose Earthquakes": "4-2 — Vancouver Whitecaps Ganador Directo (1) ✅ | Vancouver Whitecaps Doble Oportunidad (1X) + Más 1.5 Goles Totales ✅",
+        "River Plate vs. Independiente": "6-1 — River Plate Ganador Directo (1) ✅ | River Plate Doble Oportunidad (1X) + Más 1.5 Goles Totales ✅",
+        "Rosario Central vs. Boca Juniors": "2-0 — Más de 1.5 Goles Totales (Over 1.5) ✅",
+        "Minnesota Timberwolves vs. LA Clippers": "105-104 — Minnesota Timberwolves Ganador Directo (Moneyline) ✅",
+        "Utah Jazz vs. Milwaukee Bucks": "136-109 — Utah Jazz Ganador Directo (Moneyline) ✅"
+      },
+      "evaluatedAt": "2026-12-08 18:25:06"
+    },
+    "2026-12-08": {
+      "date": "2026-12-08",
+      "saved_at": "2026-12-08 18:25:07",
+      "status": "PENDING_EVALUATION",
+      "strategies": {
+        "modo_a_simples": {
+          "id": "STRATEGY-MODO-A",
+          "modeName": "Modo A: Apuestas Simples de Valor (100% Fútbol)",
+          "modeShort": "Modo A: Simples Fútbol (55.8% prob. media)",
+          "badge": "MAYOR PROBABILIDAD",
+          "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+          "tagColor": "emerald",
+          "description": "2 selecciones con cuotas reales DraftKings para el Martes 8 de Diciembre (Liga BetPlay (Colombia)). Cada acierto cobra por separado.",
+          "avgOdds": 1.71,
+          "expectedWinRate": "55.8%",
+          "combinedEv": "-5.1%",
+          "recommendedStake": "1.0% por selección (Flat Staking)",
+          "riskLevel": "MEDIO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "Millonarios vs. Deportivo Cali",
+              "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+              "selection": "Millonarios Ganador Directo (1)",
+              "odds": 1.59,
+              "confidencePct": 61,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -170 → @ 1.59; prob. de mercado sin margen 59%; forma últimos 5 Millonarios LWDWD vs Deportivo Cali DLDLD; goles esperados (Poisson) 2.35; Últimos 5: Millonarios (5 anotados / 2 recibidos goles) vs Deportivo Cali (5 anotados / 9 recibidos); prob. modelo 61%; EV -3.7%.",
+              "markets": [
+                {
+                  "type": "ML",
+                  "side": "home"
+                }
+              ],
+              "espnEventId": "401937812",
+              "espnLeague": "col.1",
+              "kickoffLocal": "2026-12-08 19:15",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "Estadio Nemesio Camacho El Campín",
+              "singleReturn": 159.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "América de Cali vs. Atlético Bucaramanga",
+              "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+              "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+              "odds": 1.83,
+              "confidencePct": 51,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -120 → @ 1.83; prob. de mercado sin margen 51%; forma últimos 5 América de Cali DLDWD vs Atlético Bucaramanga WWDLD; goles esperados (Poisson) 2.72; Últimos 5: América de Cali (6 anotados / 6 recibidos goles) vs Atlético Bucaramanga (9 anotados / 8 recibidos); prob. modelo 51%; EV -6.5%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 2.5
+                }
+              ],
+              "espnEventId": "401937811",
+              "espnLeague": "col.1",
+              "kickoffLocal": "2026-12-08 19:15",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "Pascual Guerrero",
+              "singleReturn": 183.0
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Abre tu casa de apuestas (Caliente, Bet365, Betano, DraftKings, etc.).",
+              "Busca cada partido y coloca una apuesta SIMPLE independiente en cada selección.",
+              "Apuesta el mismo monto en cada una (ej. $100)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se cobra con las Simples?",
+              "match_examples": [
+                {
+                  "match": "Millonarios vs. Deportivo Cali",
+                  "min_result": "Millonarios Ganador Directo (1)",
+                  "explanation": "Si se cumple cobras $159.00 (+$59.00 neto)."
+                },
+                {
+                  "match": "América de Cali vs. Atlético Bucaramanga",
+                  "min_result": "Más de 2.5 Goles Totales (Over 2.5)",
+                  "explanation": "Si se cumple cobras $183.00 (+$83.00 neto)."
+                }
+              ],
+              "payout_example": "Con $100 por selección: los 2 aciertos pagan $342.00."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO A: SIMPLES (8 DICIEMBRE)\n1. ⚽ Millonarios vs. Deportivo Cali: Millonarios Ganador Directo (1) @ 1.59\n2. ⚽ América de Cali vs. Atlético Bucaramanga: Más de 2.5 Goles Totales (Over 2.5) @ 1.83"
+          }
+        },
+        "modo_c_banker": {
+          "id": "STRATEGY-MODO-C",
+          "modeName": "Modo C: Doble Banker 100% Fútbol (2 Legs)",
+          "modeShort": "Modo C: Doble Banker (@ 1.37x)",
+          "badge": "BAJA VOLATILIDAD",
+          "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+          "tagColor": "amber",
+          "description": "Combinada de 2 piernas de alta probabilidad (Millonarios vs. Deportivo Cali y América de Cali vs. Atlético Bucaramanga).",
+          "totalOdds": 1.37,
+          "fairOdds": 1.55,
+          "expectedWinRate": "64.7%",
+          "combinedEv": "-11.3%",
+          "recommendedStake": "2.0% – 3.0% Bankroll",
+          "riskLevel": "BAJO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "Millonarios vs. Deportivo Cali",
+              "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+              "selection": "Millonarios Doble Oportunidad (1X)",
+              "odds": 1.11,
+              "confidencePct": 86,
+              "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.11; prob. de mercado sin margen 84%; forma últimos 5 Millonarios LWDWD vs Deportivo Cali DLDLD; goles esperados (Poisson) 2.35; Últimos 5: Millonarios (5 anotados / 2 recibidos goles) vs Deportivo Cali (5 anotados / 9 recibidos); prob. modelo 86%; EV -4.7%.",
+              "markets": [
+                {
+                  "type": "DC",
+                  "side": "1X"
+                }
+              ],
+              "espnEventId": "401937812",
+              "espnLeague": "col.1",
+              "kickoffLocal": "2026-12-08 19:15",
+              "oddsEstimated": true,
+              "verified": true,
+              "stadium": "Estadio Nemesio Camacho El Campín",
+              "singleReturn": 111.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "América de Cali vs. Atlético Bucaramanga",
+              "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+              "selection": "Más de 1.5 Goles Totales (Over 1.5)",
+              "odds": 1.23,
+              "confidencePct": 75,
+              "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.23; prob. de mercado sin margen 75%; forma últimos 5 América de Cali DLDWD vs Atlético Bucaramanga WWDLD; goles esperados (Poisson) 2.72; Últimos 5: América de Cali (6 anotados / 6 recibidos goles) vs Atlético Bucaramanga (9 anotados / 8 recibidos); prob. modelo 75%; EV -7.0%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 1.5
+                }
+              ],
+              "espnEventId": "401937811",
+              "espnLeague": "col.1",
+              "kickoffLocal": "2026-12-08 19:15",
+              "oddsEstimated": true,
+              "verified": true,
+              "stadium": "Pascual Guerrero",
+              "singleReturn": 123.0
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Abre tu casa de apuestas.",
+              "Selecciona: Millonarios vs. Deportivo Cali (Millonarios Doble Oportunidad (1X)) y América de Cali vs. Atlético Bucaramanga (Más de 1.5 Goles Totales (Over 1.5)).",
+              "Coloca una Combinada / Parlay. Cuota aprox.: 1.37x (verifica la cuota real en tu casa)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se gana con la Doble Banker?",
+              "match_examples": [
+                {
+                  "match": "Millonarios vs. Deportivo Cali",
+                  "min_result": "Millonarios Doble Oportunidad (1X)",
+                  "explanation": "Probabilidad modelo 86%."
+                },
+                {
+                  "match": "América de Cali vs. Atlético Bucaramanga",
+                  "min_result": "Más de 1.5 Goles Totales (Over 1.5)",
+                  "explanation": "Probabilidad modelo 75%."
+                }
+              ],
+              "payout_example": "Si ambas se cumplen, con $100 cobras $137.00 (+$37.00 neto)."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO C: DOBLE BANKER (8 DICIEMBRE)\n1. ⚽ Millonarios vs. Deportivo Cali (Millonarios Doble Oportunidad (1X)) @ 1.11\n2. ⚽ América de Cali vs. Atlético Bucaramanga (Más de 1.5 Goles Totales (Over 1.5)) @ 1.23"
+          }
+        }
+      },
+      "metrics": {
+        "totalModes": 2,
+        "simulatedTotalStake": 500.0,
+        "evaluated": false,
+        "netPnL": 0.0,
+        "roiPct": "0.0%"
+      },
+      "has_hybrid_edition": true,
+      "hybrid_edition": {
+        "title": "Módulo de Arbitraje Híbrido Multideporte (Fútbol + Basketball)",
+        "subtitle": "Fusión cuantitativa del fútbol con las mejores asimetrías de Basketball.",
+        "trigger_reason": "ACTIVADO: Arbitraje multideporte combinando Millonarios vs. Deportivo Cali con América de Cali vs. Atlético Bucaramanga y Memphis Grizzlies vs. San Antonio Spurs.",
+        "active_sports": [
+          "Football",
+          "Basketball"
+        ],
+        "expectedWinRate": "62.8%",
+        "avgOdds": 1.56,
+        "combinedEv": "-4.7%",
+        "picks": [
+          {
+            "sourceName": "ESPN / DraftKings",
+            "sport": "Football",
+            "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+            "match": "Millonarios vs. Deportivo Cali",
+            "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+            "selection": "Millonarios Ganador Directo (1)",
+            "odds": 1.59,
+            "confidencePct": 61,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -170 → @ 1.59; prob. de mercado sin margen 59%; forma últimos 5 Millonarios LWDWD vs Deportivo Cali DLDLD; goles esperados (Poisson) 2.35; Últimos 5: Millonarios (5 anotados / 2 recibidos goles) vs Deportivo Cali (5 anotados / 9 recibidos); prob. modelo 61%; EV -3.7%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "home"
+              }
+            ],
+            "espnEventId": "401937812",
+            "espnLeague": "col.1",
+            "kickoffLocal": "2026-12-08 19:15",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Estadio Nemesio Camacho El Campín",
+            "singleReturn": 159.0,
+            "safeSelection": "Millonarios Doble Oportunidad (1X)",
+            "safeOdds": 1.11
+          },
+          {
+            "sourceName": "ESPN / DraftKings",
+            "sport": "Football",
+            "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+            "match": "América de Cali vs. Atlético Bucaramanga",
+            "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+            "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+            "odds": 1.83,
+            "confidencePct": 51,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -120 → @ 1.83; prob. de mercado sin margen 51%; forma últimos 5 América de Cali DLDWD vs Atlético Bucaramanga WWDLD; goles esperados (Poisson) 2.72; Últimos 5: América de Cali (6 anotados / 6 recibidos goles) vs Atlético Bucaramanga (9 anotados / 8 recibidos); prob. modelo 51%; EV -6.5%.",
+            "markets": [
+              {
+                "type": "TOTAL",
+                "side": "over",
+                "line": 2.5
+              }
+            ],
+            "espnEventId": "401937811",
+            "espnLeague": "col.1",
+            "kickoffLocal": "2026-12-08 19:15",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Pascual Guerrero",
+            "singleReturn": 183.0,
+            "safeSelection": "Más de 1.5 Goles Totales (Over 1.5)",
+            "safeOdds": 1.23
+          },
+          {
+            "sourceName": "NBA Second Spectrum",
+            "sport": "Basketball",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "match": "Memphis Grizzlies vs. San Antonio Spurs",
+            "tournament": "NBA 2026-27 (20:30 CST)",
+            "selection": "San Antonio Spurs Ganador Directo (Moneyline)",
+            "odds": 1.25,
+            "confidencePct": 77,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -395 → @ 1.25; prob. de mercado sin margen 77%; forma últimos 5 Memphis Grizzlies — vs San Antonio Spurs —; Predictor Oficial ESPN: Memphis Grizzlies 25.8% vs San Antonio Spurs 74.2%; Últimos 5: Memphis Grizzlies (497 anotados / 500 recibidos pts) vs San Antonio Spurs (599 anotados / 564 recibidos); prob. modelo 77%; EV -3.9%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "away"
+              }
+            ],
+            "espnEventId": "401937080",
+            "espnLeague": "basketball/nba",
+            "kickoffLocal": "2026-12-08 20:30",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "FedExForum",
+            "singleReturn": 125.0,
+            "safeSelection": "San Antonio Spurs Ganador Directo (Moneyline)",
+            "safeOdds": 1.25
+          }
+        ],
+        "strategies": {
+          "modo_a_simples": {
+            "id": "STRATEGY-HYBRID-A",
+            "modeName": "Modo A: Simples Híbridas (Fútbol + Basketball)",
+            "modeShort": "Modo A: Simples Híbridas (62.8% Win Rate)",
+            "badge": "MÁXIMO WIN RATE HÍBRIDO",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "tagColor": "purple",
+            "description": "3 Selecciones multideporte de élite para el Martes 8 de Diciembre. Cada acierto cobra por separado amortizando el riesgo.",
+            "avgOdds": 1.56,
+            "expectedWinRate": "62.8%",
+            "combinedEv": "-4.7%",
+            "recommendedStake": "1.0% por selección (Flat Staking)",
+            "riskLevel": "MÍNIMO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "Millonarios vs. Deportivo Cali",
+                "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+                "selection": "Millonarios Ganador Directo (1)",
+                "odds": 1.59,
+                "confidencePct": 61,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -170 → @ 1.59; prob. de mercado sin margen 59%; forma últimos 5 Millonarios LWDWD vs Deportivo Cali DLDLD; goles esperados (Poisson) 2.35; Últimos 5: Millonarios (5 anotados / 2 recibidos goles) vs Deportivo Cali (5 anotados / 9 recibidos); prob. modelo 61%; EV -3.7%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401937812",
+                "espnLeague": "col.1",
+                "kickoffLocal": "2026-12-08 19:15",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Estadio Nemesio Camacho El Campín",
+                "singleReturn": 159.0,
+                "safeSelection": "Millonarios Doble Oportunidad (1X)",
+                "safeOdds": 1.11
+              },
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+                "match": "América de Cali vs. Atlético Bucaramanga",
+                "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+                "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+                "odds": 1.83,
+                "confidencePct": 51,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -120 → @ 1.83; prob. de mercado sin margen 51%; forma últimos 5 América de Cali DLDWD vs Atlético Bucaramanga WWDLD; goles esperados (Poisson) 2.72; Últimos 5: América de Cali (6 anotados / 6 recibidos goles) vs Atlético Bucaramanga (9 anotados / 8 recibidos); prob. modelo 51%; EV -6.5%.",
+                "markets": [
+                  {
+                    "type": "TOTAL",
+                    "side": "over",
+                    "line": 2.5
+                  }
+                ],
+                "espnEventId": "401937811",
+                "espnLeague": "col.1",
+                "kickoffLocal": "2026-12-08 19:15",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Pascual Guerrero",
+                "singleReturn": 183.0,
+                "safeSelection": "Más de 1.5 Goles Totales (Over 1.5)",
+                "safeOdds": 1.23
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Memphis Grizzlies vs. San Antonio Spurs",
+                "tournament": "NBA 2026-27 (20:30 CST)",
+                "selection": "San Antonio Spurs Ganador Directo (Moneyline)",
+                "odds": 1.25,
+                "confidencePct": 77,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -395 → @ 1.25; prob. de mercado sin margen 77%; forma últimos 5 Memphis Grizzlies — vs San Antonio Spurs —; Predictor Oficial ESPN: Memphis Grizzlies 25.8% vs San Antonio Spurs 74.2%; Últimos 5: Memphis Grizzlies (497 anotados / 500 recibidos pts) vs San Antonio Spurs (599 anotados / 564 recibidos); prob. modelo 77%; EV -3.9%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401937080",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-08 20:30",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "FedExForum",
+                "singleReturn": 125.0,
+                "safeSelection": "San Antonio Spurs Ganador Directo (Moneyline)",
+                "safeOdds": 1.25
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Abre tu casa de apuestas (Caliente, Bet365, Betano, DraftKings, etc.).",
+                "Coloca 3 apuestas SIMPLES independientes: Millonarios vs. Deportivo Cali, América de Cali vs. Atlético Bucaramanga y Memphis Grizzlies vs. San Antonio Spurs.",
+                "Apuesta el mismo monto en cada una (ej. $100)."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se cobra con las Simples Híbridas?",
+                "match_examples": [
+                  {
+                    "match": "Millonarios vs. Deportivo Cali",
+                    "min_result": "Millonarios Ganador Directo (1)",
+                    "explanation": "Cobras $159.00."
+                  },
+                  {
+                    "match": "América de Cali vs. Atlético Bucaramanga",
+                    "min_result": "Más de 2.5 Goles Totales (Over 2.5)",
+                    "explanation": "Cobras $183.00."
+                  },
+                  {
+                    "match": "Memphis Grizzlies vs. San Antonio Spurs",
+                    "min_result": "San Antonio Spurs Ganador Directo (Moneyline)",
+                    "explanation": "Cobras $125.00."
+                  }
+                ],
+                "payout_example": "Con 2 aciertos de 3 aseguras ganancia neta. Con pleno cobras $467.00."
+              },
+              "copy_text": "👑 BLACK ROYAL — SIMPLES HÍBRIDAS (8 DICIEMBRE)\n1. Millonarios vs. Deportivo Cali: Millonarios Ganador Directo (1) @ 1.59\n2. América de Cali vs. Atlético Bucaramanga: Más de 2.5 Goles Totales (Over 2.5) @ 1.83\n3. Memphis Grizzlies vs. San Antonio Spurs: San Antonio Spurs Ganador Directo (Moneyline) @ 1.25"
+            }
+          },
+          "modo_b_sistema": {
+            "id": "STRATEGY-HYBRID-B",
+            "modeName": "Modo B: Sistema 2 de 3 Híbrido (Trixie / Round Robin)",
+            "modeShort": "Modo B: Sistema 2/3 Híbrido (Seguro contra 1 Fallo)",
+            "badge": "SEGURO MULTIDEPORTE",
+            "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+            "tagColor": "cyan",
+            "description": "4 combinadas automáticas (3 Dobles + 1 Triple) combinando Fútbol y deportes americanos. Si 1 falla, ¡cobras la doble correspondiente!",
+            "totalCombinations": "4 Apuestas (3 Dobles + 1 Triple)",
+            "expectedWinRate": "69.1%",
+            "combinedEv": "-10.4%",
+            "recommendedStake": "$25 por combinación ($100 total)",
+            "riskLevel": "BAJO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "Millonarios vs. Deportivo Cali",
+                "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+                "selection": "Millonarios Ganador Directo (1)",
+                "odds": 1.59,
+                "confidencePct": 61,
+                "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -170 → @ 1.59; prob. de mercado sin margen 59%; forma últimos 5 Millonarios LWDWD vs Deportivo Cali DLDLD; goles esperados (Poisson) 2.35; Últimos 5: Millonarios (5 anotados / 2 recibidos goles) vs Deportivo Cali (5 anotados / 9 recibidos); prob. modelo 61%; EV -3.7%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401937812",
+                "espnLeague": "col.1",
+                "kickoffLocal": "2026-12-08 19:15",
+                "oddsEstimated": false,
+                "verified": true
+              },
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+                "match": "América de Cali vs. Atlético Bucaramanga",
+                "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+                "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+                "odds": 1.83,
+                "confidencePct": 51,
+                "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -120 → @ 1.83; prob. de mercado sin margen 51%; forma últimos 5 América de Cali DLDWD vs Atlético Bucaramanga WWDLD; goles esperados (Poisson) 2.72; Últimos 5: América de Cali (6 anotados / 6 recibidos goles) vs Atlético Bucaramanga (9 anotados / 8 recibidos); prob. modelo 51%; EV -6.5%.",
+                "markets": [
+                  {
+                    "type": "TOTAL",
+                    "side": "over",
+                    "line": 2.5
+                  }
+                ],
+                "espnEventId": "401937811",
+                "espnLeague": "col.1",
+                "kickoffLocal": "2026-12-08 19:15",
+                "oddsEstimated": false,
+                "verified": true
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Memphis Grizzlies vs. San Antonio Spurs",
+                "tournament": "NBA 2026-27 (20:30 CST)",
+                "selection": "San Antonio Spurs Ganador Directo (Moneyline)",
+                "odds": 1.25,
+                "confidencePct": 77,
+                "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -395 → @ 1.25; prob. de mercado sin margen 77%; forma últimos 5 Memphis Grizzlies — vs San Antonio Spurs —; Predictor Oficial ESPN: Memphis Grizzlies 25.8% vs San Antonio Spurs 74.2%; Últimos 5: Memphis Grizzlies (497 anotados / 500 recibidos pts) vs San Antonio Spurs (599 anotados / 564 recibidos); prob. modelo 77%; EV -3.9%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401937080",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-08 20:30",
+                "oddsEstimated": false,
+                "verified": true
+              }
+            ],
+            "combinations": [
+              {
+                "name": "Doble 1 (Millonarios + América de Cali)",
+                "odds": 2.91,
+                "formula": "1.59 × 1.83"
+              },
+              {
+                "name": "Doble 2 (Millonarios + Memphis Grizzlies)",
+                "odds": 1.99,
+                "formula": "1.59 × 1.25"
+              },
+              {
+                "name": "Doble 3 (América de Cali + Memphis Grizzlies)",
+                "odds": 2.29,
+                "formula": "1.83 × 1.25"
+              },
+              {
+                "name": "Triple (Pleno Multideporte)",
+                "odds": 3.64,
+                "formula": "1.59 × 1.83 × 1.25"
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Selecciona los 3 eventos en el cupón.",
+                "Elige pestaña Sistema → Trixie.",
+                "Apuesta $25 por línea ($100 total)."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se cobra con el Sistema Híbrido?",
+                "match_examples": [
+                  {
+                    "match": "Escenario 2 de 3 (Millonarios + América de Cali)",
+                    "min_result": "Ganan los 2 primeros",
+                    "explanation": "Cobras Doble 1 (@ 2.91x): $72.75 amortizando."
+                  },
+                  {
+                    "match": "Escenario Pleno 3 de 3",
+                    "min_result": "Cumplen los 3",
+                    "explanation": "Cobras las 3 Dobles + Triple: $270.75."
+                  }
+                ],
+                "payout_example": "Con $100 cobras hasta $270.75 si aciertan los 3, o amortizas si 1 falla."
+              },
+              "copy_text": "👑 BLACK ROYAL — SISTEMA 2/3 HÍBRIDO (8 DICIEMBRE)\n• Pick A: Millonarios vs. Deportivo Cali (Millonarios Ganador Directo (1)) @ 1.59\n• Pick B: América de Cali vs. Atlético Bucaramanga (Más de 2.5 Goles Totales (Over 2.5)) @ 1.83\n• Pick C: Memphis Grizzlies vs. San Antonio Spurs (San Antonio Spurs Ganador Directo (Moneyline)) @ 1.25"
+            }
+          },
+          "modo_c_banker": {
+            "id": "STRATEGY-HYBRID-C",
+            "modeName": "Modo C: Doble Banker Híbrida (Duplicador @ 1.37x)",
+            "modeShort": "Modo C: Doble Banker Híbrida (@ 1.37x)",
+            "badge": "DUPLICADOR HÍBRIDO",
+            "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+            "tagColor": "amber",
+            "description": "Combinada estricta de solo 2 eventos de altísima certeza: Millonarios vs. Deportivo Cali y América de Cali vs. Atlético Bucaramanga.",
+            "totalOdds": 1.37,
+            "fairOdds": 1.55,
+            "expectedWinRate": "64.7%",
+            "combinedEv": "-11.3%",
+            "recommendedStake": "2.5% – 3.0% Bankroll",
+            "riskLevel": "BAJO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "Millonarios vs. Deportivo Cali",
+                "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+                "selection": "Millonarios Doble Oportunidad (1X)",
+                "odds": 1.11,
+                "confidencePct": 86,
+                "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.11; prob. de mercado sin margen 84%; forma últimos 5 Millonarios LWDWD vs Deportivo Cali DLDLD; goles esperados (Poisson) 2.35; Últimos 5: Millonarios (5 anotados / 2 recibidos goles) vs Deportivo Cali (5 anotados / 9 recibidos); prob. modelo 86%; EV -4.7%.",
+                "markets": [
+                  {
+                    "type": "DC",
+                    "side": "1X"
+                  }
+                ],
+                "espnEventId": "401937812",
+                "espnLeague": "col.1",
+                "kickoffLocal": "2026-12-08 19:15",
+                "oddsEstimated": true,
+                "verified": true,
+                "stadium": "Estadio Nemesio Camacho El Campín",
+                "singleReturn": 111.0
+              },
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+                "match": "América de Cali vs. Atlético Bucaramanga",
+                "tournament": "Liga BetPlay (Colombia) (19:15 CST)",
+                "selection": "Más de 1.5 Goles Totales (Over 1.5)",
+                "odds": 1.23,
+                "confidencePct": 75,
+                "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.23; prob. de mercado sin margen 75%; forma últimos 5 América de Cali DLDWD vs Atlético Bucaramanga WWDLD; goles esperados (Poisson) 2.72; Últimos 5: América de Cali (6 anotados / 6 recibidos goles) vs Atlético Bucaramanga (9 anotados / 8 recibidos); prob. modelo 75%; EV -7.0%.",
+                "markets": [
+                  {
+                    "type": "TOTAL",
+                    "side": "over",
+                    "line": 1.5
+                  }
+                ],
+                "espnEventId": "401937811",
+                "espnLeague": "col.1",
+                "kickoffLocal": "2026-12-08 19:15",
+                "oddsEstimated": true,
+                "verified": true,
+                "stadium": "Pascual Guerrero",
+                "singleReturn": 123.0
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Abre tu casa de apuestas.",
+                "Selecciona: Millonarios vs. Deportivo Cali y América de Cali vs. Atlético Bucaramanga.",
+                "Coloca Parlay / Combinada @ 1.37x."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se gana con la Doble Banker Híbrida?",
+                "match_examples": [
+                  {
+                    "match": "Millonarios vs. Deportivo Cali",
+                    "min_result": "Millonarios Doble Oportunidad (1X)",
+                    "explanation": "Probabilidad modelo 86%."
+                  },
+                  {
+                    "match": "América de Cali vs. Atlético Bucaramanga",
+                    "min_result": "Más de 1.5 Goles Totales (Over 1.5)",
+                    "explanation": "Probabilidad modelo 75%."
+                  }
+                ],
+                "payout_example": "Si ambos cumplen, con $100 cobras $137.00."
+              },
+              "copy_text": "👑 BLACK ROYAL — DOBLE BANKER HÍBRIDA (8 DICIEMBRE)\n1. Millonarios vs. Deportivo Cali (Millonarios Doble Oportunidad (1X)) @ 1.11\n2. América de Cali vs. Atlético Bucaramanga (Más de 1.5 Goles Totales (Over 1.5)) @ 1.23"
             }
           }
         }
