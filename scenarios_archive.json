@@ -56738,7 +56738,7 @@
     "2026-12-11": {
       "date": "2026-12-11",
       "saved_at": "2026-12-11 00:51:49",
-      "status": "PENDING_EVALUATION",
+      "status": "EVALUATED",
       "strategies": {
         "modo_a_simples": {
           "id": "STRATEGY-MODO-A",
@@ -56856,7 +56856,8 @@
               "payout_example": "Con $100 por selección: los 3 aciertos pagan $539.00."
             },
             "copy_text": "👑 BLACK ROYAL — MODO A: SIMPLES (11 DICIEMBRE)\n1. ⚽ Elche vs. Sevilla: Sevilla Ganador Directo (2) @ 1.95\n2. ⚽ AJ Auxerre vs. Toulouse: Toulouse Ganador Directo (2) @ 1.87\n3. ⚽ Udinese vs. Frosinone: Menos de 3.5 Goles Totales (Under 3.5) @ 1.57"
-          }
+          },
+          "status": "LOST"
         },
         "modo_b_sistema": {
           "id": "STRATEGY-MODO-B",
@@ -56990,7 +56991,8 @@
               "payout_example": "Con $100 cobras hasta $384.50 si aciertan los 3."
             },
             "copy_text": "👑 BLACK ROYAL — MODO B: SISTEMA 2/3 (11 DICIEMBRE)\n• Pick A: ⚽ Elche vs. Sevilla (Sevilla Ganador Directo (2)) @ 1.95\n• Pick B: ⚽ AJ Auxerre vs. Toulouse (Toulouse Ganador Directo (2)) @ 1.87\n• Pick C: ⚽ Udinese vs. Frosinone (Menos de 3.5 Goles Totales (Under 3.5)) @ 1.57"
-          }
+          },
+          "status": "LOST"
         },
         "modo_c_banker": {
           "id": "STRATEGY-MODO-C",
@@ -57079,15 +57081,21 @@
               "payout_example": "Si ambas se cumplen, con $100 cobras $159.00 (+$59.00 neto)."
             },
             "copy_text": "👑 BLACK ROYAL — MODO C: DOBLE BANKER (11 DICIEMBRE)\n1. ⚽ Elche vs. Sevilla (Sevilla Doble Oportunidad (X2)) @ 1.27\n2. ⚽ AJ Auxerre vs. Toulouse (Toulouse Doble Oportunidad (X2)) @ 1.25"
-          }
+          },
+          "status": "WON"
         }
       },
       "metrics": {
         "totalModes": 3,
         "simulatedTotalStake": 500.0,
-        "evaluated": false,
-        "netPnL": 0.0,
-        "roiPct": "0.0%"
+        "evaluated": true,
+        "netPnL": -341.25,
+        "roiPct": "-68.2%",
+        "wonModes": 1,
+        "simulatedTotalReturn": 158.75,
+        "winRate": "40.0% de selecciones (2/5) | Modo A $0.00 (0/3) + Modo B $0.00 + Modo C $158.75",
+        "evaluatedAt": "2026-12-12 00:49:29",
+        "auditSource": "ESPN API (marcadores oficiales) — liquidación automática pronostico_diario.py"
       },
       "has_hybrid_edition": true,
       "hybrid_edition": {
@@ -57303,7 +57311,8 @@
                 "payout_example": "Con 2 aciertos de 3 aseguras ganancia neta. Con pleno cobras $559.00."
               },
               "copy_text": "👑 BLACK ROYAL — SIMPLES HÍBRIDAS (11 DICIEMBRE)\n1. Elche vs. Sevilla: Sevilla Ganador Directo (2) @ 1.95\n2. AJ Auxerre vs. Toulouse: Toulouse Ganador Directo (2) @ 1.87\n3. Boston Celtics vs. San Antonio Spurs: San Antonio Spurs Ganador Directo (Moneyline) @ 1.77"
-            }
+            },
+            "status": "LOST"
           },
           "modo_b_sistema": {
             "id": "STRATEGY-HYBRID-B",
@@ -57431,7 +57440,8 @@
                 "payout_example": "Con $100 cobras hasta $421.50 si aciertan los 3, o amortizas si 1 falla."
               },
               "copy_text": "👑 BLACK ROYAL — SISTEMA 2/3 HÍBRIDO (11 DICIEMBRE)\n• Pick A: Elche vs. Sevilla (Sevilla Ganador Directo (2)) @ 1.95\n• Pick B: AJ Auxerre vs. Toulouse (Toulouse Ganador Directo (2)) @ 1.87\n• Pick C: Boston Celtics vs. San Antonio Spurs (San Antonio Spurs Ganador Directo (Moneyline)) @ 1.77"
-            }
+            },
+            "status": "LOST"
           },
           "modo_c_banker": {
             "id": "STRATEGY-HYBRID-C",
@@ -57520,6 +57530,824 @@
                 "payout_example": "Si ambos cumplen, con $100 cobras $159.00."
               },
               "copy_text": "👑 BLACK ROYAL — DOBLE BANKER HÍBRIDA (11 DICIEMBRE)\n1. Elche vs. Sevilla (Sevilla Doble Oportunidad (X2)) @ 1.27\n2. AJ Auxerre vs. Toulouse (Toulouse Doble Oportunidad (X2)) @ 1.25"
+            },
+            "status": "WON"
+          }
+        },
+        "metrics": {
+          "totalModes": 3,
+          "wonModes": 1,
+          "simulatedTotalStake": 500.0,
+          "simulatedTotalReturn": 158.75,
+          "netPnL": -341.25,
+          "roiPct": "-68.2%",
+          "winRate": "40.0% de selecciones (2/5) | Modo A $0.00 (0/3) + Modo B $0.00 + Modo C $158.75",
+          "evaluated": true,
+          "evaluatedAt": "2026-12-12 00:49:29",
+          "auditSource": "ESPN API (marcadores oficiales) — liquidación automática pronostico_diario.py"
+        }
+      },
+      "match_results": {
+        "Elche vs. Sevilla": "0-0 — Sevilla Ganador Directo (2) ❌ | Sevilla Doble Oportunidad (X2) ✅",
+        "AJ Auxerre vs. Toulouse": "1-1 — Toulouse Ganador Directo (2) ❌ | Toulouse Doble Oportunidad (X2) ✅",
+        "Udinese vs. Frosinone": "2-3 — Menos de 3.5 Goles Totales (Under 3.5) ❌",
+        "Boston Celtics vs. San Antonio Spurs": "94-84 — San Antonio Spurs Ganador Directo (Moneyline) ❌"
+      },
+      "evaluatedAt": "2026-12-12 00:49:29"
+    },
+    "2026-12-12": {
+      "date": "2026-12-12",
+      "saved_at": "2026-12-12 00:49:30",
+      "status": "PENDING_EVALUATION",
+      "strategies": {
+        "modo_a_simples": {
+          "id": "STRATEGY-MODO-A",
+          "modeName": "Modo A: Apuestas Simples de Valor (100% Fútbol)",
+          "modeShort": "Modo A: Simples Fútbol (73.5% prob. media)",
+          "badge": "MAYOR PROBABILIDAD",
+          "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+          "tagColor": "emerald",
+          "description": "3 selecciones con cuotas reales DraftKings para el Sábado 12 de Diciembre (EFL Championship, LaLiga). Cada acierto cobra por separado.",
+          "avgOdds": 1.38,
+          "expectedWinRate": "73.5%",
+          "combinedEv": "+0.1%",
+          "recommendedStake": "1.0% por selección (Flat Staking)",
+          "riskLevel": "BAJO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "Málaga vs. Barcelona",
+              "tournament": "LaLiga (11:30 CST)",
+              "selection": "Barcelona Ganador Directo (2)",
+              "odds": 1.18,
+              "confidencePct": 86,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -550 → @ 1.18; prob. de mercado sin margen 81%; forma últimos 5 Málaga LWLLL vs Barcelona WWWWW; goles esperados (Poisson) 4.21; Últimos 5: Málaga (7 anotados / 13 recibidos goles) vs Barcelona (17 anotados / 5 recibidos); prob. modelo 86%; EV +1.2%.",
+              "markets": [
+                {
+                  "type": "ML",
+                  "side": "away"
+                }
+              ],
+              "espnEventId": "401882770",
+              "espnLeague": "esp.1",
+              "kickoffLocal": "2026-12-12 11:30",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "La Rosaleda",
+              "singleReturn": 118.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "Wolverhampton Wanderers vs. Millwall",
+              "tournament": "EFL Championship (09:00 CST)",
+              "selection": "Wolverhampton Wanderers Ganador Directo (1)",
+              "odds": 1.48,
+              "confidencePct": 68,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -210 → @ 1.48; prob. de mercado sin margen 65%; forma últimos 5 Wolverhampton Wanderers WWDWW vs Millwall DWLLL; goles esperados (Poisson) 3.02; Últimos 5: Wolverhampton Wanderers (10 anotados / 2 recibidos goles) vs Millwall (5 anotados / 7 recibidos); prob. modelo 68%; EV +1.1%.",
+              "markets": [
+                {
+                  "type": "ML",
+                  "side": "home"
+                }
+              ],
+              "espnEventId": "401880089",
+              "espnLeague": "eng.2",
+              "kickoffLocal": "2026-12-12 09:00",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "Molineux Stadium",
+              "singleReturn": 148.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+              "match": "Preston North End vs. Middlesbrough",
+              "tournament": "EFL Championship (06:30 CST)",
+              "selection": "Middlesbrough Ganador Directo (2)",
+              "odds": 1.48,
+              "confidencePct": 66,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -210 → @ 1.48; prob. de mercado sin margen 65%; forma últimos 5 Preston North End LDDWD vs Middlesbrough WDLWW; goles esperados (Poisson) 3.00; Últimos 5: Preston North End (7 anotados / 4 recibidos goles) vs Middlesbrough (7 anotados / 4 recibidos); prob. modelo 66%; EV -1.9%.",
+              "markets": [
+                {
+                  "type": "ML",
+                  "side": "away"
+                }
+              ],
+              "espnEventId": "401880094",
+              "espnLeague": "eng.2",
+              "kickoffLocal": "2026-12-12 06:30",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "Deepdale",
+              "singleReturn": 148.0
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Abre tu casa de apuestas (Caliente, Bet365, Betano, DraftKings, etc.).",
+              "Busca cada partido y coloca una apuesta SIMPLE independiente en cada selección.",
+              "Apuesta el mismo monto en cada una (ej. $100)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se cobra con las Simples?",
+              "match_examples": [
+                {
+                  "match": "Málaga vs. Barcelona",
+                  "min_result": "Barcelona Ganador Directo (2)",
+                  "explanation": "Si se cumple cobras $118.00 (+$18.00 neto)."
+                },
+                {
+                  "match": "Wolverhampton Wanderers vs. Millwall",
+                  "min_result": "Wolverhampton Wanderers Ganador Directo (1)",
+                  "explanation": "Si se cumple cobras $148.00 (+$48.00 neto)."
+                },
+                {
+                  "match": "Preston North End vs. Middlesbrough",
+                  "min_result": "Middlesbrough Ganador Directo (2)",
+                  "explanation": "Si se cumple cobras $148.00 (+$48.00 neto)."
+                }
+              ],
+              "payout_example": "Con $100 por selección: los 3 aciertos pagan $414.00."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO A: SIMPLES (12 DICIEMBRE)\n1. ⚽ Málaga vs. Barcelona: Barcelona Ganador Directo (2) @ 1.18\n2. ⚽ Wolverhampton Wanderers vs. Millwall: Wolverhampton Wanderers Ganador Directo (1) @ 1.48\n3. ⚽ Preston North End vs. Middlesbrough: Middlesbrough Ganador Directo (2) @ 1.48"
+          }
+        },
+        "modo_b_sistema": {
+          "id": "STRATEGY-MODO-B",
+          "modeName": "Modo B: Sistema 2 de 3 (Trixie / Round Robin 100% Fútbol)",
+          "modeShort": "Modo B: Sistema 2/3 (Seguro contra 1 Fallo)",
+          "badge": "SEGURO CONTRA 1 FALLO",
+          "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+          "tagColor": "cyan",
+          "description": "4 combinadas automáticas (3 Dobles + 1 Triple) con las mismas 3 selecciones del Modo A.",
+          "totalCombinations": "4 Apuestas (3 Dobles + 1 Triple)",
+          "expectedWinRate": "83.1%",
+          "combinedEv": "+0.6%",
+          "recommendedStake": "$25 por combinación ($100 total)",
+          "riskLevel": "MEDIO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "Málaga vs. Barcelona",
+              "tournament": "LaLiga (11:30 CST)",
+              "selection": "Barcelona Ganador Directo (2)",
+              "odds": 1.18,
+              "confidencePct": 86,
+              "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -550 → @ 1.18; prob. de mercado sin margen 81%; forma últimos 5 Málaga LWLLL vs Barcelona WWWWW; goles esperados (Poisson) 4.21; Últimos 5: Málaga (7 anotados / 13 recibidos goles) vs Barcelona (17 anotados / 5 recibidos); prob. modelo 86%; EV +1.2%.",
+              "markets": [
+                {
+                  "type": "ML",
+                  "side": "away"
+                }
+              ],
+              "espnEventId": "401882770",
+              "espnLeague": "esp.1",
+              "kickoffLocal": "2026-12-12 11:30",
+              "oddsEstimated": false,
+              "verified": true
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "Wolverhampton Wanderers vs. Millwall",
+              "tournament": "EFL Championship (09:00 CST)",
+              "selection": "Wolverhampton Wanderers Ganador Directo (1)",
+              "odds": 1.48,
+              "confidencePct": 68,
+              "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -210 → @ 1.48; prob. de mercado sin margen 65%; forma últimos 5 Wolverhampton Wanderers WWDWW vs Millwall DWLLL; goles esperados (Poisson) 3.02; Últimos 5: Wolverhampton Wanderers (10 anotados / 2 recibidos goles) vs Millwall (5 anotados / 7 recibidos); prob. modelo 68%; EV +1.1%.",
+              "markets": [
+                {
+                  "type": "ML",
+                  "side": "home"
+                }
+              ],
+              "espnEventId": "401880089",
+              "espnLeague": "eng.2",
+              "kickoffLocal": "2026-12-12 09:00",
+              "oddsEstimated": false,
+              "verified": true
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+              "match": "Preston North End vs. Middlesbrough",
+              "tournament": "EFL Championship (06:30 CST)",
+              "selection": "Middlesbrough Ganador Directo (2)",
+              "odds": 1.48,
+              "confidencePct": 66,
+              "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -210 → @ 1.48; prob. de mercado sin margen 65%; forma últimos 5 Preston North End LDDWD vs Middlesbrough WDLWW; goles esperados (Poisson) 3.00; Últimos 5: Preston North End (7 anotados / 4 recibidos goles) vs Middlesbrough (7 anotados / 4 recibidos); prob. modelo 66%; EV -1.9%.",
+              "markets": [
+                {
+                  "type": "ML",
+                  "side": "away"
+                }
+              ],
+              "espnEventId": "401880094",
+              "espnLeague": "eng.2",
+              "kickoffLocal": "2026-12-12 06:30",
+              "oddsEstimated": false,
+              "verified": true
+            }
+          ],
+          "combinations": [
+            {
+              "name": "Doble 1 (⚽ Barcelona + ⚽ Wolverhampton Wanderers)",
+              "odds": 1.75,
+              "formula": "1.18 × 1.48"
+            },
+            {
+              "name": "Doble 2 (⚽ Barcelona + ⚽ Middlesbrough)",
+              "odds": 1.75,
+              "formula": "1.18 × 1.48"
+            },
+            {
+              "name": "Doble 3 (⚽ Wolverhampton Wanderers + ⚽ Middlesbrough)",
+              "odds": 2.19,
+              "formula": "1.48 × 1.48"
+            },
+            {
+              "name": "Triple (Pleno 3/3)",
+              "odds": 2.58,
+              "formula": "1.18 × 1.48 × 1.48"
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Agrega las 3 selecciones al cupón.",
+              "Elige 'Sistema' → 'Trixie' (3 dobles + 1 triple).",
+              "Apuesta $25 por línea ($100 total)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se cobra con el Sistema 2/3?",
+              "match_examples": [
+                {
+                  "match": "Escenario 2 de 3 (Barcelona + Wolverhampton Wanderers)",
+                  "min_result": "Fallan solo el tercero",
+                  "explanation": "Cobras la Doble 1: $43.75."
+                },
+                {
+                  "match": "Escenario 2 de 3 (Barcelona + Middlesbrough)",
+                  "min_result": "Falla solo el segundo",
+                  "explanation": "Cobras la Doble 2: $43.75."
+                },
+                {
+                  "match": "Escenario Pleno 3 de 3",
+                  "min_result": "Aciertan los 3",
+                  "explanation": "Cobras $206.75."
+                }
+              ],
+              "payout_example": "Con $100 cobras hasta $206.75 si aciertan los 3."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO B: SISTEMA 2/3 (12 DICIEMBRE)\n• Pick A: ⚽ Málaga vs. Barcelona (Barcelona Ganador Directo (2)) @ 1.18\n• Pick B: ⚽ Wolverhampton Wanderers vs. Millwall (Wolverhampton Wanderers Ganador Directo (1)) @ 1.48\n• Pick C: ⚽ Preston North End vs. Middlesbrough (Middlesbrough Ganador Directo (2)) @ 1.48"
+          }
+        },
+        "modo_c_banker": {
+          "id": "STRATEGY-MODO-C",
+          "modeName": "Modo C: Doble Banker 100% Fútbol (2 Legs)",
+          "modeShort": "Modo C: Doble Banker (@ 1.55x)",
+          "badge": "BAJA VOLATILIDAD",
+          "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+          "tagColor": "amber",
+          "description": "Combinada de 2 piernas de alta probabilidad (Málaga vs. Barcelona y Wolverhampton Wanderers vs. Millwall).",
+          "totalOdds": 1.55,
+          "fairOdds": 1.7,
+          "expectedWinRate": "59.0%",
+          "combinedEv": "-8.6%",
+          "recommendedStake": "2.0% – 3.0% Bankroll",
+          "riskLevel": "BAJO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "Málaga vs. Barcelona",
+              "tournament": "LaLiga (11:30 CST)",
+              "selection": "Barcelona Doble Oportunidad (X2) + Más 1.5 Goles Totales",
+              "odds": 1.12,
+              "confidencePct": 85,
+              "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.12; prob. de mercado sin margen 85%; forma últimos 5 Málaga LWLLL vs Barcelona WWWWW; goles esperados (Poisson) 4.21; Últimos 5: Málaga (7 anotados / 13 recibidos goles) vs Barcelona (17 anotados / 5 recibidos); prob. modelo 85%; EV -4.7%.",
+              "markets": [
+                {
+                  "type": "DC",
+                  "side": "X2"
+                },
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 1.5
+                }
+              ],
+              "espnEventId": "401882770",
+              "espnLeague": "esp.1",
+              "kickoffLocal": "2026-12-12 11:30",
+              "oddsEstimated": true,
+              "verified": true,
+              "stadium": "La Rosaleda",
+              "singleReturn": 112.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "Wolverhampton Wanderers vs. Millwall",
+              "tournament": "EFL Championship (09:00 CST)",
+              "selection": "Wolverhampton Wanderers Doble Oportunidad (1X) + Más 1.5 Goles Totales",
+              "odds": 1.38,
+              "confidencePct": 69,
+              "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.38; prob. de mercado sin margen 69%; forma últimos 5 Wolverhampton Wanderers WWDWW vs Millwall DWLLL; goles esperados (Poisson) 3.02; Últimos 5: Wolverhampton Wanderers (10 anotados / 2 recibidos goles) vs Millwall (5 anotados / 7 recibidos); prob. modelo 69%; EV -4.4%.",
+              "markets": [
+                {
+                  "type": "DC",
+                  "side": "1X"
+                },
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 1.5
+                }
+              ],
+              "espnEventId": "401880089",
+              "espnLeague": "eng.2",
+              "kickoffLocal": "2026-12-12 09:00",
+              "oddsEstimated": true,
+              "verified": true,
+              "stadium": "Molineux Stadium",
+              "singleReturn": 138.0
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Abre tu casa de apuestas.",
+              "Selecciona: Málaga vs. Barcelona (Barcelona Doble Oportunidad (X2) + Más 1.5 Goles Totales) y Wolverhampton Wanderers vs. Millwall (Wolverhampton Wanderers Doble Oportunidad (1X) + Más 1.5 Goles Totales).",
+              "Coloca una Combinada / Parlay. Cuota aprox.: 1.55x (verifica la cuota real en tu casa)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se gana con la Doble Banker?",
+              "match_examples": [
+                {
+                  "match": "Málaga vs. Barcelona",
+                  "min_result": "Barcelona Doble Oportunidad (X2) + Más 1.5 Goles Totales",
+                  "explanation": "Probabilidad modelo 85%."
+                },
+                {
+                  "match": "Wolverhampton Wanderers vs. Millwall",
+                  "min_result": "Wolverhampton Wanderers Doble Oportunidad (1X) + Más 1.5 Goles Totales",
+                  "explanation": "Probabilidad modelo 69%."
+                }
+              ],
+              "payout_example": "Si ambas se cumplen, con $100 cobras $155.00 (+$55.00 neto)."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO C: DOBLE BANKER (12 DICIEMBRE)\n1. ⚽ Málaga vs. Barcelona (Barcelona Doble Oportunidad (X2) + Más 1.5 Goles Totales) @ 1.12\n2. ⚽ Wolverhampton Wanderers vs. Millwall (Wolverhampton Wanderers Doble Oportunidad (1X) + Más 1.5 Goles Totales) @ 1.38"
+          }
+        }
+      },
+      "metrics": {
+        "totalModes": 3,
+        "simulatedTotalStake": 500.0,
+        "evaluated": false,
+        "netPnL": 0.0,
+        "roiPct": "0.0%"
+      },
+      "has_hybrid_edition": true,
+      "hybrid_edition": {
+        "title": "Módulo de Arbitraje Híbrido Multideporte (Fútbol + Basketball)",
+        "subtitle": "Fusión cuantitativa del fútbol con las mejores asimetrías de Basketball.",
+        "trigger_reason": "ACTIVADO: Arbitraje multideporte combinando Wolverhampton Wanderers vs. Millwall con Memphis Grizzlies vs. Milwaukee Bucks y Utah Jazz vs. Denver Nuggets.",
+        "active_sports": [
+          "Football",
+          "Basketball"
+        ],
+        "expectedWinRate": "70.2%",
+        "avgOdds": 1.4,
+        "combinedEv": "-2.3%",
+        "picks": [
+          {
+            "sourceName": "ESPN / DraftKings",
+            "sport": "Football",
+            "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+            "match": "Wolverhampton Wanderers vs. Millwall",
+            "tournament": "EFL Championship (09:00 CST)",
+            "selection": "Wolverhampton Wanderers Ganador Directo (1)",
+            "odds": 1.48,
+            "confidencePct": 68,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -210 → @ 1.48; prob. de mercado sin margen 65%; forma últimos 5 Wolverhampton Wanderers WWDWW vs Millwall DWLLL; goles esperados (Poisson) 3.02; Últimos 5: Wolverhampton Wanderers (10 anotados / 2 recibidos goles) vs Millwall (5 anotados / 7 recibidos); prob. modelo 68%; EV +1.1%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "home"
+              }
+            ],
+            "espnEventId": "401880089",
+            "espnLeague": "eng.2",
+            "kickoffLocal": "2026-12-12 09:00",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Molineux Stadium",
+            "singleReturn": 148.0,
+            "safeSelection": "Wolverhampton Wanderers Doble Oportunidad (1X)",
+            "safeOdds": 1.12
+          },
+          {
+            "sourceName": "NBA Second Spectrum",
+            "sport": "Basketball",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "match": "Memphis Grizzlies vs. Milwaukee Bucks",
+            "tournament": "NBA 2026-27 (16:00 CST)",
+            "selection": "Memphis Grizzlies Ganador Directo (Moneyline)",
+            "odds": 1.26,
+            "confidencePct": 76,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -386 → @ 1.26; prob. de mercado sin margen 76%; forma últimos 5 Memphis Grizzlies — vs Milwaukee Bucks —; Predictor Oficial ESPN: Memphis Grizzlies 83.1% vs Milwaukee Bucks 16.9%; Últimos 5: Memphis Grizzlies (474 anotados / 500 recibidos pts) vs Milwaukee Bucks (593 anotados / 605 recibidos); prob. modelo 76%; EV -3.9%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "home"
+              }
+            ],
+            "espnEventId": "401910090",
+            "espnLeague": "basketball/nba",
+            "kickoffLocal": "2026-12-12 16:00",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "FedExForum",
+            "singleReturn": 126.0,
+            "safeSelection": "Memphis Grizzlies Ganador Directo (Moneyline)",
+            "safeOdds": 1.26
+          },
+          {
+            "sourceName": "NBA Second Spectrum",
+            "sport": "Basketball",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "match": "Utah Jazz vs. Denver Nuggets",
+            "tournament": "NBA 2026-27 (20:30 CST)",
+            "selection": "Denver Nuggets Ganador Directo (Moneyline)",
+            "odds": 1.46,
+            "confidencePct": 66,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -217 → @ 1.46; prob. de mercado sin margen 66%; forma últimos 5 Utah Jazz — vs Denver Nuggets —; Predictor Oficial ESPN: Utah Jazz 44.1% vs Denver Nuggets 55.9%; Últimos 5: Utah Jazz (591 anotados / 561 recibidos pts) vs Denver Nuggets (539 anotados / 593 recibidos); prob. modelo 66%; EV -4.0%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "away"
+              }
+            ],
+            "espnEventId": "401910096",
+            "espnLeague": "basketball/nba",
+            "kickoffLocal": "2026-12-12 20:30",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Delta Center",
+            "singleReturn": 146.0,
+            "safeSelection": "Denver Nuggets Ganador Directo (Moneyline)",
+            "safeOdds": 1.46
+          }
+        ],
+        "strategies": {
+          "modo_a_simples": {
+            "id": "STRATEGY-HYBRID-A",
+            "modeName": "Modo A: Simples Híbridas (Fútbol + Basketball)",
+            "modeShort": "Modo A: Simples Híbridas (70.2% Win Rate)",
+            "badge": "MÁXIMO WIN RATE HÍBRIDO",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "tagColor": "purple",
+            "description": "3 Selecciones multideporte de élite para el Sábado 12 de Diciembre. Cada acierto cobra por separado amortizando el riesgo.",
+            "avgOdds": 1.4,
+            "expectedWinRate": "70.2%",
+            "combinedEv": "-2.3%",
+            "recommendedStake": "1.0% por selección (Flat Staking)",
+            "riskLevel": "MÍNIMO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "Wolverhampton Wanderers vs. Millwall",
+                "tournament": "EFL Championship (09:00 CST)",
+                "selection": "Wolverhampton Wanderers Ganador Directo (1)",
+                "odds": 1.48,
+                "confidencePct": 68,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -210 → @ 1.48; prob. de mercado sin margen 65%; forma últimos 5 Wolverhampton Wanderers WWDWW vs Millwall DWLLL; goles esperados (Poisson) 3.02; Últimos 5: Wolverhampton Wanderers (10 anotados / 2 recibidos goles) vs Millwall (5 anotados / 7 recibidos); prob. modelo 68%; EV +1.1%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401880089",
+                "espnLeague": "eng.2",
+                "kickoffLocal": "2026-12-12 09:00",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Molineux Stadium",
+                "singleReturn": 148.0,
+                "safeSelection": "Wolverhampton Wanderers Doble Oportunidad (1X)",
+                "safeOdds": 1.12
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Memphis Grizzlies vs. Milwaukee Bucks",
+                "tournament": "NBA 2026-27 (16:00 CST)",
+                "selection": "Memphis Grizzlies Ganador Directo (Moneyline)",
+                "odds": 1.26,
+                "confidencePct": 76,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -386 → @ 1.26; prob. de mercado sin margen 76%; forma últimos 5 Memphis Grizzlies — vs Milwaukee Bucks —; Predictor Oficial ESPN: Memphis Grizzlies 83.1% vs Milwaukee Bucks 16.9%; Últimos 5: Memphis Grizzlies (474 anotados / 500 recibidos pts) vs Milwaukee Bucks (593 anotados / 605 recibidos); prob. modelo 76%; EV -3.9%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401910090",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-12 16:00",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "FedExForum",
+                "singleReturn": 126.0,
+                "safeSelection": "Memphis Grizzlies Ganador Directo (Moneyline)",
+                "safeOdds": 1.26
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Utah Jazz vs. Denver Nuggets",
+                "tournament": "NBA 2026-27 (20:30 CST)",
+                "selection": "Denver Nuggets Ganador Directo (Moneyline)",
+                "odds": 1.46,
+                "confidencePct": 66,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -217 → @ 1.46; prob. de mercado sin margen 66%; forma últimos 5 Utah Jazz — vs Denver Nuggets —; Predictor Oficial ESPN: Utah Jazz 44.1% vs Denver Nuggets 55.9%; Últimos 5: Utah Jazz (591 anotados / 561 recibidos pts) vs Denver Nuggets (539 anotados / 593 recibidos); prob. modelo 66%; EV -4.0%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401910096",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-12 20:30",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Delta Center",
+                "singleReturn": 146.0,
+                "safeSelection": "Denver Nuggets Ganador Directo (Moneyline)",
+                "safeOdds": 1.46
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Abre tu casa de apuestas (Caliente, Bet365, Betano, DraftKings, etc.).",
+                "Coloca 3 apuestas SIMPLES independientes: Wolverhampton Wanderers vs. Millwall, Memphis Grizzlies vs. Milwaukee Bucks y Utah Jazz vs. Denver Nuggets.",
+                "Apuesta el mismo monto en cada una (ej. $100)."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se cobra con las Simples Híbridas?",
+                "match_examples": [
+                  {
+                    "match": "Wolverhampton Wanderers vs. Millwall",
+                    "min_result": "Wolverhampton Wanderers Ganador Directo (1)",
+                    "explanation": "Cobras $148.00."
+                  },
+                  {
+                    "match": "Memphis Grizzlies vs. Milwaukee Bucks",
+                    "min_result": "Memphis Grizzlies Ganador Directo (Moneyline)",
+                    "explanation": "Cobras $126.00."
+                  },
+                  {
+                    "match": "Utah Jazz vs. Denver Nuggets",
+                    "min_result": "Denver Nuggets Ganador Directo (Moneyline)",
+                    "explanation": "Cobras $146.00."
+                  }
+                ],
+                "payout_example": "Con 2 aciertos de 3 aseguras ganancia neta. Con pleno cobras $420.00."
+              },
+              "copy_text": "👑 BLACK ROYAL — SIMPLES HÍBRIDAS (12 DICIEMBRE)\n1. Wolverhampton Wanderers vs. Millwall: Wolverhampton Wanderers Ganador Directo (1) @ 1.48\n2. Memphis Grizzlies vs. Milwaukee Bucks: Memphis Grizzlies Ganador Directo (Moneyline) @ 1.26\n3. Utah Jazz vs. Denver Nuggets: Denver Nuggets Ganador Directo (Moneyline) @ 1.46"
+            }
+          },
+          "modo_b_sistema": {
+            "id": "STRATEGY-HYBRID-B",
+            "modeName": "Modo B: Sistema 2 de 3 Híbrido (Trixie / Round Robin)",
+            "modeShort": "Modo B: Sistema 2/3 Híbrido (Seguro contra 1 Fallo)",
+            "badge": "SEGURO MULTIDEPORTE",
+            "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+            "tagColor": "cyan",
+            "description": "4 combinadas automáticas (3 Dobles + 1 Triple) combinando Fútbol y deportes americanos. Si 1 falla, ¡cobras la doble correspondiente!",
+            "totalCombinations": "4 Apuestas (3 Dobles + 1 Triple)",
+            "expectedWinRate": "78.7%",
+            "combinedEv": "-5.0%",
+            "recommendedStake": "$25 por combinación ($100 total)",
+            "riskLevel": "BAJO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "Wolverhampton Wanderers vs. Millwall",
+                "tournament": "EFL Championship (09:00 CST)",
+                "selection": "Wolverhampton Wanderers Ganador Directo (1)",
+                "odds": 1.48,
+                "confidencePct": 68,
+                "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -210 → @ 1.48; prob. de mercado sin margen 65%; forma últimos 5 Wolverhampton Wanderers WWDWW vs Millwall DWLLL; goles esperados (Poisson) 3.02; Últimos 5: Wolverhampton Wanderers (10 anotados / 2 recibidos goles) vs Millwall (5 anotados / 7 recibidos); prob. modelo 68%; EV +1.1%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401880089",
+                "espnLeague": "eng.2",
+                "kickoffLocal": "2026-12-12 09:00",
+                "oddsEstimated": false,
+                "verified": true
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Memphis Grizzlies vs. Milwaukee Bucks",
+                "tournament": "NBA 2026-27 (16:00 CST)",
+                "selection": "Memphis Grizzlies Ganador Directo (Moneyline)",
+                "odds": 1.26,
+                "confidencePct": 76,
+                "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -386 → @ 1.26; prob. de mercado sin margen 76%; forma últimos 5 Memphis Grizzlies — vs Milwaukee Bucks —; Predictor Oficial ESPN: Memphis Grizzlies 83.1% vs Milwaukee Bucks 16.9%; Últimos 5: Memphis Grizzlies (474 anotados / 500 recibidos pts) vs Milwaukee Bucks (593 anotados / 605 recibidos); prob. modelo 76%; EV -3.9%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401910090",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-12 16:00",
+                "oddsEstimated": false,
+                "verified": true
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Utah Jazz vs. Denver Nuggets",
+                "tournament": "NBA 2026-27 (20:30 CST)",
+                "selection": "Denver Nuggets Ganador Directo (Moneyline)",
+                "odds": 1.46,
+                "confidencePct": 66,
+                "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -217 → @ 1.46; prob. de mercado sin margen 66%; forma últimos 5 Utah Jazz — vs Denver Nuggets —; Predictor Oficial ESPN: Utah Jazz 44.1% vs Denver Nuggets 55.9%; Últimos 5: Utah Jazz (591 anotados / 561 recibidos pts) vs Denver Nuggets (539 anotados / 593 recibidos); prob. modelo 66%; EV -4.0%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401910096",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-12 20:30",
+                "oddsEstimated": false,
+                "verified": true
+              }
+            ],
+            "combinations": [
+              {
+                "name": "Doble 1 (Wolverhampton Wanderers + Memphis Grizzlies)",
+                "odds": 1.86,
+                "formula": "1.48 × 1.26"
+              },
+              {
+                "name": "Doble 2 (Wolverhampton Wanderers + Utah Jazz)",
+                "odds": 2.16,
+                "formula": "1.48 × 1.46"
+              },
+              {
+                "name": "Doble 3 (Memphis Grizzlies + Utah Jazz)",
+                "odds": 1.84,
+                "formula": "1.26 × 1.46"
+              },
+              {
+                "name": "Triple (Pleno Multideporte)",
+                "odds": 2.72,
+                "formula": "1.48 × 1.26 × 1.46"
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Selecciona los 3 eventos en el cupón.",
+                "Elige pestaña Sistema → Trixie.",
+                "Apuesta $25 por línea ($100 total)."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se cobra con el Sistema Híbrido?",
+                "match_examples": [
+                  {
+                    "match": "Escenario 2 de 3 (Wolverhampton Wanderers + Memphis Grizzlies)",
+                    "min_result": "Ganan los 2 primeros",
+                    "explanation": "Cobras Doble 1 (@ 1.86x): $46.50 amortizando."
+                  },
+                  {
+                    "match": "Escenario Pleno 3 de 3",
+                    "min_result": "Cumplen los 3",
+                    "explanation": "Cobras las 3 Dobles + Triple: $214.50."
+                  }
+                ],
+                "payout_example": "Con $100 cobras hasta $214.50 si aciertan los 3, o amortizas si 1 falla."
+              },
+              "copy_text": "👑 BLACK ROYAL — SISTEMA 2/3 HÍBRIDO (12 DICIEMBRE)\n• Pick A: Wolverhampton Wanderers vs. Millwall (Wolverhampton Wanderers Ganador Directo (1)) @ 1.48\n• Pick B: Memphis Grizzlies vs. Milwaukee Bucks (Memphis Grizzlies Ganador Directo (Moneyline)) @ 1.26\n• Pick C: Utah Jazz vs. Denver Nuggets (Denver Nuggets Ganador Directo (Moneyline)) @ 1.46"
+            }
+          },
+          "modo_c_banker": {
+            "id": "STRATEGY-HYBRID-C",
+            "modeName": "Modo C: Doble Banker Híbrida (Duplicador @ 1.41x)",
+            "modeShort": "Modo C: Doble Banker Híbrida (@ 1.41x)",
+            "badge": "DUPLICADOR HÍBRIDO",
+            "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+            "tagColor": "amber",
+            "description": "Combinada estricta de solo 2 eventos de altísima certeza: Wolverhampton Wanderers vs. Millwall y Memphis Grizzlies vs. Milwaukee Bucks.",
+            "totalOdds": 1.41,
+            "fairOdds": 1.47,
+            "expectedWinRate": "67.8%",
+            "combinedEv": "-4.4%",
+            "recommendedStake": "2.5% – 3.0% Bankroll",
+            "riskLevel": "BAJO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "Wolverhampton Wanderers vs. Millwall",
+                "tournament": "EFL Championship (09:00 CST)",
+                "selection": "Wolverhampton Wanderers Doble Oportunidad (1X)",
+                "odds": 1.12,
+                "confidencePct": 89,
+                "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.12; prob. de mercado sin margen 85%; forma últimos 5 Wolverhampton Wanderers WWDWW vs Millwall DWLLL; goles esperados (Poisson) 3.02; Últimos 5: Wolverhampton Wanderers (10 anotados / 2 recibidos goles) vs Millwall (5 anotados / 7 recibidos); prob. modelo 89%; EV -0.2%.",
+                "markets": [
+                  {
+                    "type": "DC",
+                    "side": "1X"
+                  }
+                ],
+                "espnEventId": "401880089",
+                "espnLeague": "eng.2",
+                "kickoffLocal": "2026-12-12 09:00",
+                "oddsEstimated": true,
+                "verified": true,
+                "stadium": "Molineux Stadium",
+                "singleReturn": 112.0
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Memphis Grizzlies vs. Milwaukee Bucks",
+                "tournament": "NBA 2026-27 (16:00 CST)",
+                "selection": "Memphis Grizzlies Ganador Directo (Moneyline)",
+                "odds": 1.26,
+                "confidencePct": 76,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -386 → @ 1.26; prob. de mercado sin margen 76%; forma últimos 5 Memphis Grizzlies — vs Milwaukee Bucks —; Predictor Oficial ESPN: Memphis Grizzlies 83.1% vs Milwaukee Bucks 16.9%; Últimos 5: Memphis Grizzlies (474 anotados / 500 recibidos pts) vs Milwaukee Bucks (593 anotados / 605 recibidos); prob. modelo 76%; EV -3.9%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401910090",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-12 16:00",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "FedExForum",
+                "singleReturn": 126.0
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Abre tu casa de apuestas.",
+                "Selecciona: Wolverhampton Wanderers vs. Millwall y Memphis Grizzlies vs. Milwaukee Bucks.",
+                "Coloca Parlay / Combinada @ 1.41x."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se gana con la Doble Banker Híbrida?",
+                "match_examples": [
+                  {
+                    "match": "Wolverhampton Wanderers vs. Millwall",
+                    "min_result": "Wolverhampton Wanderers Doble Oportunidad (1X)",
+                    "explanation": "Probabilidad modelo 89%."
+                  },
+                  {
+                    "match": "Memphis Grizzlies vs. Milwaukee Bucks",
+                    "min_result": "Memphis Grizzlies Ganador Directo (Moneyline)",
+                    "explanation": "Probabilidad modelo 76%."
+                  }
+                ],
+                "payout_example": "Si ambos cumplen, con $100 cobras $141.00."
+              },
+              "copy_text": "👑 BLACK ROYAL — DOBLE BANKER HÍBRIDA (12 DICIEMBRE)\n1. Wolverhampton Wanderers vs. Millwall (Wolverhampton Wanderers Doble Oportunidad (1X)) @ 1.12\n2. Memphis Grizzlies vs. Milwaukee Bucks (Memphis Grizzlies Ganador Directo (Moneyline)) @ 1.26"
             }
           }
         }
