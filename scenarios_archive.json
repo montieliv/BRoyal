@@ -57558,7 +57558,7 @@
     "2026-12-12": {
       "date": "2026-12-12",
       "saved_at": "2026-12-12 00:49:30",
-      "status": "PENDING_EVALUATION",
+      "status": "EVALUATED",
       "strategies": {
         "modo_a_simples": {
           "id": "STRATEGY-MODO-A",
@@ -57675,7 +57675,8 @@
               "payout_example": "Con $100 por selección: los 3 aciertos pagan $414.00."
             },
             "copy_text": "👑 BLACK ROYAL — MODO A: SIMPLES (12 DICIEMBRE)\n1. ⚽ Málaga vs. Barcelona: Barcelona Ganador Directo (2) @ 1.18\n2. ⚽ Wolverhampton Wanderers vs. Millwall: Wolverhampton Wanderers Ganador Directo (1) @ 1.48\n3. ⚽ Preston North End vs. Middlesbrough: Middlesbrough Ganador Directo (2) @ 1.48"
-          }
+          },
+          "status": "PARTIAL"
         },
         "modo_b_sistema": {
           "id": "STRATEGY-MODO-B",
@@ -57808,7 +57809,8 @@
               "payout_example": "Con $100 cobras hasta $206.75 si aciertan los 3."
             },
             "copy_text": "👑 BLACK ROYAL — MODO B: SISTEMA 2/3 (12 DICIEMBRE)\n• Pick A: ⚽ Málaga vs. Barcelona (Barcelona Ganador Directo (2)) @ 1.18\n• Pick B: ⚽ Wolverhampton Wanderers vs. Millwall (Wolverhampton Wanderers Ganador Directo (1)) @ 1.48\n• Pick C: ⚽ Preston North End vs. Middlesbrough (Middlesbrough Ganador Directo (2)) @ 1.48"
-          }
+          },
+          "status": "PARTIAL"
         },
         "modo_c_banker": {
           "id": "STRATEGY-MODO-C",
@@ -57907,15 +57909,21 @@
               "payout_example": "Si ambas se cumplen, con $100 cobras $155.00 (+$55.00 neto)."
             },
             "copy_text": "👑 BLACK ROYAL — MODO C: DOBLE BANKER (12 DICIEMBRE)\n1. ⚽ Málaga vs. Barcelona (Barcelona Doble Oportunidad (X2) + Más 1.5 Goles Totales) @ 1.12\n2. ⚽ Wolverhampton Wanderers vs. Millwall (Wolverhampton Wanderers Doble Oportunidad (1X) + Más 1.5 Goles Totales) @ 1.38"
-          }
+          },
+          "status": "WON"
         }
       },
       "metrics": {
         "totalModes": 3,
         "simulatedTotalStake": 500.0,
-        "evaluated": false,
-        "netPnL": 0.0,
-        "roiPct": "0.0%"
+        "evaluated": true,
+        "netPnL": -35.78,
+        "roiPct": "-7.2%",
+        "wonModes": 1,
+        "simulatedTotalReturn": 464.22,
+        "winRate": "80.0% de selecciones (4/5) | Modo A $266.00 (2/3) + Modo B $43.66 + Modo C $154.56",
+        "evaluatedAt": "2026-12-15 05:02:17",
+        "auditSource": "ESPN API (marcadores oficiales) — liquidación automática pronostico_diario.py"
       },
       "has_hybrid_edition": true,
       "hybrid_edition": {
@@ -58131,7 +58139,8 @@
                 "payout_example": "Con 2 aciertos de 3 aseguras ganancia neta. Con pleno cobras $420.00."
               },
               "copy_text": "👑 BLACK ROYAL — SIMPLES HÍBRIDAS (12 DICIEMBRE)\n1. Wolverhampton Wanderers vs. Millwall: Wolverhampton Wanderers Ganador Directo (1) @ 1.48\n2. Memphis Grizzlies vs. Milwaukee Bucks: Memphis Grizzlies Ganador Directo (Moneyline) @ 1.26\n3. Utah Jazz vs. Denver Nuggets: Denver Nuggets Ganador Directo (Moneyline) @ 1.46"
-            }
+            },
+            "status": "PARTIAL"
           },
           "modo_b_sistema": {
             "id": "STRATEGY-HYBRID-B",
@@ -58259,7 +58268,8 @@
                 "payout_example": "Con $100 cobras hasta $214.50 si aciertan los 3, o amortizas si 1 falla."
               },
               "copy_text": "👑 BLACK ROYAL — SISTEMA 2/3 HÍBRIDO (12 DICIEMBRE)\n• Pick A: Wolverhampton Wanderers vs. Millwall (Wolverhampton Wanderers Ganador Directo (1)) @ 1.48\n• Pick B: Memphis Grizzlies vs. Milwaukee Bucks (Memphis Grizzlies Ganador Directo (Moneyline)) @ 1.26\n• Pick C: Utah Jazz vs. Denver Nuggets (Denver Nuggets Ganador Directo (Moneyline)) @ 1.46"
-            }
+            },
+            "status": "PARTIAL"
           },
           "modo_c_banker": {
             "id": "STRATEGY-HYBRID-C",
@@ -58348,6 +58358,828 @@
                 "payout_example": "Si ambos cumplen, con $100 cobras $141.00."
               },
               "copy_text": "👑 BLACK ROYAL — DOBLE BANKER HÍBRIDA (12 DICIEMBRE)\n1. Wolverhampton Wanderers vs. Millwall (Wolverhampton Wanderers Doble Oportunidad (1X)) @ 1.12\n2. Memphis Grizzlies vs. Milwaukee Bucks (Memphis Grizzlies Ganador Directo (Moneyline)) @ 1.26"
+            },
+            "status": "WON"
+          }
+        },
+        "metrics": {
+          "totalModes": 3,
+          "wonModes": 1,
+          "simulatedTotalStake": 500.0,
+          "simulatedTotalReturn": 459.11,
+          "netPnL": -40.89,
+          "roiPct": "-8.2%",
+          "winRate": "75.0% de selecciones (3/4) | Modo A $272.00 (2/3) + Modo B $45.99 + Modo C $141.12",
+          "evaluated": true,
+          "evaluatedAt": "2026-12-15 05:02:17",
+          "auditSource": "ESPN API (marcadores oficiales) — liquidación automática pronostico_diario.py"
+        }
+      },
+      "match_results": {
+        "Málaga vs. Barcelona": "0-6 — Barcelona Ganador Directo (2) ✅ | Barcelona Doble Oportunidad (X2) + Más 1.5 Goles Totales ✅",
+        "Wolverhampton Wanderers vs. Millwall": "1-1 — Wolverhampton Wanderers Ganador Directo (1) ❌ | Wolverhampton Wanderers Doble Oportunidad (1X) + Más 1.5 Goles Totales ✅",
+        "Preston North End vs. Middlesbrough": "1-3 — Middlesbrough Ganador Directo (2) ✅",
+        "Memphis Grizzlies vs. Milwaukee Bucks": "136-103 — Memphis Grizzlies Ganador Directo (Moneyline) ✅",
+        "Utah Jazz vs. Denver Nuggets": "123-137 — Denver Nuggets Ganador Directo (Moneyline) ✅"
+      },
+      "evaluatedAt": "2026-12-15 05:02:17"
+    },
+    "2026-12-15": {
+      "date": "2026-12-15",
+      "saved_at": "2026-12-15 05:02:20",
+      "status": "PENDING_EVALUATION",
+      "strategies": {
+        "modo_a_simples": {
+          "id": "STRATEGY-MODO-A",
+          "modeName": "Modo A: Apuestas Simples de Valor (100% Fútbol)",
+          "modeShort": "Modo A: Simples Fútbol (65.6% prob. media)",
+          "badge": "MAYOR PROBABILIDAD",
+          "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+          "tagColor": "emerald",
+          "description": "3 selecciones con cuotas reales DraftKings para el Martes 15 de Diciembre (Carabao Cup, Copa del Rey). Cada acierto cobra por separado.",
+          "avgOdds": 1.49,
+          "expectedWinRate": "65.6%",
+          "combinedEv": "-3.6%",
+          "recommendedStake": "1.0% por selección (Flat Staking)",
+          "riskLevel": "BAJO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "Antequera CF vs. Villarreal",
+              "tournament": "Copa del Rey (14:00 CST)",
+              "selection": "Villarreal Ganador Directo (2)",
+              "odds": 1.35,
+              "confidencePct": 73,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -285 → @ 1.35; prob. de mercado sin margen 71%; forma últimos 5 Antequera CF WWLLW vs Villarreal WWWWW; goles esperados (Poisson) 3.30; Últimos 5: Antequera CF (5 anotados / 6 recibidos goles) vs Villarreal (13 anotados / 5 recibidos); prob. modelo 73%; EV -1.2%.",
+              "markets": [
+                {
+                  "type": "ML",
+                  "side": "away"
+                }
+              ],
+              "espnEventId": "401938087",
+              "espnLeague": "esp.copa_del_rey",
+              "kickoffLocal": "2026-12-15 14:00",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "Estadio El Maulí",
+              "singleReturn": 135.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "Zamora CF vs. Real Betis",
+              "tournament": "Copa del Rey (12:00 CST)",
+              "selection": "Real Betis Ganador Directo (2)",
+              "odds": 1.4,
+              "confidencePct": 69,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -250 → @ 1.40; prob. de mercado sin margen 68%; forma últimos 5 Zamora CF DWLWL vs Real Betis DDWWL; goles esperados (Poisson) 3.09; Últimos 5: Zamora CF (6 anotados / 1 recibidos goles) vs Real Betis (10 anotados / 8 recibidos); prob. modelo 69%; EV -4.0%.",
+              "markets": [
+                {
+                  "type": "ML",
+                  "side": "away"
+                }
+              ],
+              "espnEventId": "401938071",
+              "espnLeague": "esp.copa_del_rey",
+              "kickoffLocal": "2026-12-15 12:00",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "Estadio Ruta de la Plata",
+              "singleReturn": 140.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+              "match": "Manchester City vs. Bradford City",
+              "tournament": "Carabao Cup (14:00 CST)",
+              "selection": "Más de 3.5 Goles Totales (Over 3.5)",
+              "odds": 1.71,
+              "confidencePct": 55,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -140 → @ 1.71; prob. de mercado sin margen 55%; forma últimos 5 Manchester City DLDWD vs Bradford City WWWDD; goles esperados (Poisson) 3.92; Últimos 5: Manchester City (9 anotados / 8 recibidos goles) vs Bradford City (11 anotados / 6 recibidos); prob. modelo 55%; EV -5.6%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 3.5
+                }
+              ],
+              "espnEventId": "401932185",
+              "espnLeague": "eng.league_cup",
+              "kickoffLocal": "2026-12-15 14:00",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "Etihad Stadium",
+              "singleReturn": 171.0
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Abre tu casa de apuestas (Caliente, Bet365, Betano, DraftKings, etc.).",
+              "Busca cada partido y coloca una apuesta SIMPLE independiente en cada selección.",
+              "Apuesta el mismo monto en cada una (ej. $100)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se cobra con las Simples?",
+              "match_examples": [
+                {
+                  "match": "Antequera CF vs. Villarreal",
+                  "min_result": "Villarreal Ganador Directo (2)",
+                  "explanation": "Si se cumple cobras $135.00 (+$35.00 neto)."
+                },
+                {
+                  "match": "Zamora CF vs. Real Betis",
+                  "min_result": "Real Betis Ganador Directo (2)",
+                  "explanation": "Si se cumple cobras $140.00 (+$40.00 neto)."
+                },
+                {
+                  "match": "Manchester City vs. Bradford City",
+                  "min_result": "Más de 3.5 Goles Totales (Over 3.5)",
+                  "explanation": "Si se cumple cobras $171.00 (+$71.00 neto)."
+                }
+              ],
+              "payout_example": "Con $100 por selección: los 3 aciertos pagan $446.00."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO A: SIMPLES (15 DICIEMBRE)\n1. ⚽ Antequera CF vs. Villarreal: Villarreal Ganador Directo (2) @ 1.35\n2. ⚽ Zamora CF vs. Real Betis: Real Betis Ganador Directo (2) @ 1.40\n3. ⚽ Manchester City vs. Bradford City: Más de 3.5 Goles Totales (Over 3.5) @ 1.71"
+          }
+        },
+        "modo_b_sistema": {
+          "id": "STRATEGY-MODO-B",
+          "modeName": "Modo B: Sistema 2 de 3 (Trixie / Round Robin 100% Fútbol)",
+          "modeShort": "Modo B: Sistema 2/3 (Seguro contra 1 Fallo)",
+          "badge": "SEGURO CONTRA 1 FALLO",
+          "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+          "tagColor": "cyan",
+          "description": "4 combinadas automáticas (3 Dobles + 1 Triple) con las mismas 3 selecciones del Modo A.",
+          "totalCombinations": "4 Apuestas (3 Dobles + 1 Triple)",
+          "expectedWinRate": "72.9%",
+          "combinedEv": "-8.2%",
+          "recommendedStake": "$25 por combinación ($100 total)",
+          "riskLevel": "MEDIO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "Antequera CF vs. Villarreal",
+              "tournament": "Copa del Rey (14:00 CST)",
+              "selection": "Villarreal Ganador Directo (2)",
+              "odds": 1.35,
+              "confidencePct": 73,
+              "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -285 → @ 1.35; prob. de mercado sin margen 71%; forma últimos 5 Antequera CF WWLLW vs Villarreal WWWWW; goles esperados (Poisson) 3.30; Últimos 5: Antequera CF (5 anotados / 6 recibidos goles) vs Villarreal (13 anotados / 5 recibidos); prob. modelo 73%; EV -1.2%.",
+              "markets": [
+                {
+                  "type": "ML",
+                  "side": "away"
+                }
+              ],
+              "espnEventId": "401938087",
+              "espnLeague": "esp.copa_del_rey",
+              "kickoffLocal": "2026-12-15 14:00",
+              "oddsEstimated": false,
+              "verified": true
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "Zamora CF vs. Real Betis",
+              "tournament": "Copa del Rey (12:00 CST)",
+              "selection": "Real Betis Ganador Directo (2)",
+              "odds": 1.4,
+              "confidencePct": 69,
+              "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -250 → @ 1.40; prob. de mercado sin margen 68%; forma últimos 5 Zamora CF DWLWL vs Real Betis DDWWL; goles esperados (Poisson) 3.09; Últimos 5: Zamora CF (6 anotados / 1 recibidos goles) vs Real Betis (10 anotados / 8 recibidos); prob. modelo 69%; EV -4.0%.",
+              "markets": [
+                {
+                  "type": "ML",
+                  "side": "away"
+                }
+              ],
+              "espnEventId": "401938071",
+              "espnLeague": "esp.copa_del_rey",
+              "kickoffLocal": "2026-12-15 12:00",
+              "oddsEstimated": false,
+              "verified": true
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+              "match": "Manchester City vs. Bradford City",
+              "tournament": "Carabao Cup (14:00 CST)",
+              "selection": "Más de 3.5 Goles Totales (Over 3.5)",
+              "odds": 1.71,
+              "confidencePct": 55,
+              "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -140 → @ 1.71; prob. de mercado sin margen 55%; forma últimos 5 Manchester City DLDWD vs Bradford City WWWDD; goles esperados (Poisson) 3.92; Últimos 5: Manchester City (9 anotados / 8 recibidos goles) vs Bradford City (11 anotados / 6 recibidos); prob. modelo 55%; EV -5.6%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 3.5
+                }
+              ],
+              "espnEventId": "401932185",
+              "espnLeague": "eng.league_cup",
+              "kickoffLocal": "2026-12-15 14:00",
+              "oddsEstimated": false,
+              "verified": true
+            }
+          ],
+          "combinations": [
+            {
+              "name": "Doble 1 (⚽ Villarreal + ⚽ Real Betis)",
+              "odds": 1.89,
+              "formula": "1.35 × 1.4"
+            },
+            {
+              "name": "Doble 2 (⚽ Villarreal + ⚽ Manchester City)",
+              "odds": 2.31,
+              "formula": "1.35 × 1.71"
+            },
+            {
+              "name": "Doble 3 (⚽ Real Betis + ⚽ Manchester City)",
+              "odds": 2.39,
+              "formula": "1.4 × 1.71"
+            },
+            {
+              "name": "Triple (Pleno 3/3)",
+              "odds": 3.23,
+              "formula": "1.35 × 1.4 × 1.71"
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Agrega las 3 selecciones al cupón.",
+              "Elige 'Sistema' → 'Trixie' (3 dobles + 1 triple).",
+              "Apuesta $25 por línea ($100 total)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se cobra con el Sistema 2/3?",
+              "match_examples": [
+                {
+                  "match": "Escenario 2 de 3 (Villarreal + Real Betis)",
+                  "min_result": "Fallan solo el tercero",
+                  "explanation": "Cobras la Doble 1: $47.25."
+                },
+                {
+                  "match": "Escenario 2 de 3 (Villarreal + Manchester City)",
+                  "min_result": "Falla solo el segundo",
+                  "explanation": "Cobras la Doble 2: $57.75."
+                },
+                {
+                  "match": "Escenario Pleno 3 de 3",
+                  "min_result": "Aciertan los 3",
+                  "explanation": "Cobras $245.50."
+                }
+              ],
+              "payout_example": "Con $100 cobras hasta $245.50 si aciertan los 3."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO B: SISTEMA 2/3 (15 DICIEMBRE)\n• Pick A: ⚽ Antequera CF vs. Villarreal (Villarreal Ganador Directo (2)) @ 1.35\n• Pick B: ⚽ Zamora CF vs. Real Betis (Real Betis Ganador Directo (2)) @ 1.40\n• Pick C: ⚽ Manchester City vs. Bradford City (Más de 3.5 Goles Totales (Over 3.5)) @ 1.71"
+          }
+        },
+        "modo_c_banker": {
+          "id": "STRATEGY-MODO-C",
+          "modeName": "Modo C: Doble Banker 100% Fútbol (2 Legs)",
+          "modeShort": "Modo C: Doble Banker (@ 1.70x)",
+          "badge": "BAJA VOLATILIDAD",
+          "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+          "tagColor": "amber",
+          "description": "Combinada de 2 piernas de alta probabilidad (Antequera CF vs. Villarreal y Zamora CF vs. Real Betis).",
+          "totalOdds": 1.7,
+          "fairOdds": 1.86,
+          "expectedWinRate": "53.6%",
+          "combinedEv": "-8.8%",
+          "recommendedStake": "2.0% – 3.0% Bankroll",
+          "riskLevel": "BAJO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "Antequera CF vs. Villarreal",
+              "tournament": "Copa del Rey (14:00 CST)",
+              "selection": "Villarreal Doble Oportunidad (X2) + Más 1.5 Goles Totales",
+              "odds": 1.28,
+              "confidencePct": 75,
+              "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.28; prob. de mercado sin margen 75%; forma últimos 5 Antequera CF WWLLW vs Villarreal WWWWW; goles esperados (Poisson) 3.30; Últimos 5: Antequera CF (5 anotados / 6 recibidos goles) vs Villarreal (13 anotados / 5 recibidos); prob. modelo 75%; EV -4.4%.",
+              "markets": [
+                {
+                  "type": "DC",
+                  "side": "X2"
+                },
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 1.5
+                }
+              ],
+              "espnEventId": "401938087",
+              "espnLeague": "esp.copa_del_rey",
+              "kickoffLocal": "2026-12-15 14:00",
+              "oddsEstimated": true,
+              "verified": true,
+              "stadium": "Estadio El Maulí",
+              "singleReturn": 128.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "Zamora CF vs. Real Betis",
+              "tournament": "Copa del Rey (12:00 CST)",
+              "selection": "Real Betis Doble Oportunidad (X2) + Más 1.5 Goles Totales",
+              "odds": 1.33,
+              "confidencePct": 72,
+              "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.33; prob. de mercado sin margen 72%; forma últimos 5 Zamora CF DWLWL vs Real Betis DDWWL; goles esperados (Poisson) 3.09; Últimos 5: Zamora CF (6 anotados / 1 recibidos goles) vs Real Betis (10 anotados / 8 recibidos); prob. modelo 72%; EV -4.5%.",
+              "markets": [
+                {
+                  "type": "DC",
+                  "side": "X2"
+                },
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 1.5
+                }
+              ],
+              "espnEventId": "401938071",
+              "espnLeague": "esp.copa_del_rey",
+              "kickoffLocal": "2026-12-15 12:00",
+              "oddsEstimated": true,
+              "verified": true,
+              "stadium": "Estadio Ruta de la Plata",
+              "singleReturn": 133.0
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Abre tu casa de apuestas.",
+              "Selecciona: Antequera CF vs. Villarreal (Villarreal Doble Oportunidad (X2) + Más 1.5 Goles Totales) y Zamora CF vs. Real Betis (Real Betis Doble Oportunidad (X2) + Más 1.5 Goles Totales).",
+              "Coloca una Combinada / Parlay. Cuota aprox.: 1.70x (verifica la cuota real en tu casa)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se gana con la Doble Banker?",
+              "match_examples": [
+                {
+                  "match": "Antequera CF vs. Villarreal",
+                  "min_result": "Villarreal Doble Oportunidad (X2) + Más 1.5 Goles Totales",
+                  "explanation": "Probabilidad modelo 75%."
+                },
+                {
+                  "match": "Zamora CF vs. Real Betis",
+                  "min_result": "Real Betis Doble Oportunidad (X2) + Más 1.5 Goles Totales",
+                  "explanation": "Probabilidad modelo 72%."
+                }
+              ],
+              "payout_example": "Si ambas se cumplen, con $100 cobras $170.00 (+$70.00 neto)."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO C: DOBLE BANKER (15 DICIEMBRE)\n1. ⚽ Antequera CF vs. Villarreal (Villarreal Doble Oportunidad (X2) + Más 1.5 Goles Totales) @ 1.28\n2. ⚽ Zamora CF vs. Real Betis (Real Betis Doble Oportunidad (X2) + Más 1.5 Goles Totales) @ 1.33"
+          }
+        }
+      },
+      "metrics": {
+        "totalModes": 3,
+        "simulatedTotalStake": 500.0,
+        "evaluated": false,
+        "netPnL": 0.0,
+        "roiPct": "0.0%"
+      },
+      "has_hybrid_edition": true,
+      "hybrid_edition": {
+        "title": "Módulo de Arbitraje Híbrido Multideporte (Fútbol + Basketball)",
+        "subtitle": "Fusión cuantitativa del fútbol con las mejores asimetrías de Basketball.",
+        "trigger_reason": "ACTIVADO: Arbitraje multideporte combinando Antequera CF vs. Villarreal con Cleveland Cavaliers vs. San Antonio Spurs y Portland Trail Blazers vs. Denver Nuggets.",
+        "active_sports": [
+          "Football",
+          "Basketball"
+        ],
+        "expectedWinRate": "63.0%",
+        "avgOdds": 1.56,
+        "combinedEv": "-3.1%",
+        "picks": [
+          {
+            "sourceName": "ESPN / DraftKings",
+            "sport": "Football",
+            "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+            "match": "Antequera CF vs. Villarreal",
+            "tournament": "Copa del Rey (14:00 CST)",
+            "selection": "Villarreal Ganador Directo (2)",
+            "odds": 1.35,
+            "confidencePct": 73,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -285 → @ 1.35; prob. de mercado sin margen 71%; forma últimos 5 Antequera CF WWLLW vs Villarreal WWWWW; goles esperados (Poisson) 3.30; Últimos 5: Antequera CF (5 anotados / 6 recibidos goles) vs Villarreal (13 anotados / 5 recibidos); prob. modelo 73%; EV -1.2%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "away"
+              }
+            ],
+            "espnEventId": "401938087",
+            "espnLeague": "esp.copa_del_rey",
+            "kickoffLocal": "2026-12-15 14:00",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Estadio El Maulí",
+            "singleReturn": 135.0,
+            "safeSelection": "Menos de 4.5 Goles Totales (Under 4.5)",
+            "safeOdds": 1.25
+          },
+          {
+            "sourceName": "NBA Second Spectrum",
+            "sport": "Basketball",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "match": "Cleveland Cavaliers vs. San Antonio Spurs",
+            "tournament": "NBA 2026-27 (19:00 CST)",
+            "selection": "San Antonio Spurs Ganador Directo (Moneyline)",
+            "odds": 1.51,
+            "confidencePct": 63,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -194 → @ 1.51; prob. de mercado sin margen 63%; forma últimos 5 Cleveland Cavaliers — vs San Antonio Spurs —; Predictor Oficial ESPN: Cleveland Cavaliers 33.3% vs San Antonio Spurs 66.7%; Últimos 5: Cleveland Cavaliers (523 anotados / 601 recibidos pts) vs San Antonio Spurs (442 anotados / 416 recibidos); prob. modelo 63%; EV -4.0%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "away"
+              }
+            ],
+            "espnEventId": "401910115",
+            "espnLeague": "basketball/nba",
+            "kickoffLocal": "2026-12-15 19:00",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Rocket Arena",
+            "singleReturn": 151.0,
+            "safeSelection": "San Antonio Spurs Ganador Directo (Moneyline)",
+            "safeOdds": 1.51
+          },
+          {
+            "sourceName": "NBA Second Spectrum",
+            "sport": "Basketball",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "match": "Portland Trail Blazers vs. Denver Nuggets",
+            "tournament": "NBA 2026-27 (22:00 CST)",
+            "selection": "Denver Nuggets Ganador Directo (Moneyline)",
+            "odds": 1.83,
+            "confidencePct": 53,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -121 → @ 1.83; prob. de mercado sin margen 53%; forma últimos 5 Portland Trail Blazers — vs Denver Nuggets —; Predictor Oficial ESPN: Portland Trail Blazers 58.5% vs Denver Nuggets 41.5%; Últimos 5: Portland Trail Blazers (519 anotados / 574 recibidos pts) vs Denver Nuggets (571 anotados / 598 recibidos); prob. modelo 53%; EV -4.1%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "away"
+              }
+            ],
+            "espnEventId": "401910116",
+            "espnLeague": "basketball/nba",
+            "kickoffLocal": "2026-12-15 22:00",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Moda Center",
+            "singleReturn": 183.0,
+            "safeSelection": "Denver Nuggets Ganador Directo (Moneyline)",
+            "safeOdds": 1.83
+          }
+        ],
+        "strategies": {
+          "modo_a_simples": {
+            "id": "STRATEGY-HYBRID-A",
+            "modeName": "Modo A: Simples Híbridas (Fútbol + Basketball)",
+            "modeShort": "Modo A: Simples Híbridas (63.0% Win Rate)",
+            "badge": "MÁXIMO WIN RATE HÍBRIDO",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "tagColor": "purple",
+            "description": "3 Selecciones multideporte de élite para el Martes 15 de Diciembre. Cada acierto cobra por separado amortizando el riesgo.",
+            "avgOdds": 1.56,
+            "expectedWinRate": "63.0%",
+            "combinedEv": "-3.1%",
+            "recommendedStake": "1.0% por selección (Flat Staking)",
+            "riskLevel": "MÍNIMO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "Antequera CF vs. Villarreal",
+                "tournament": "Copa del Rey (14:00 CST)",
+                "selection": "Villarreal Ganador Directo (2)",
+                "odds": 1.35,
+                "confidencePct": 73,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -285 → @ 1.35; prob. de mercado sin margen 71%; forma últimos 5 Antequera CF WWLLW vs Villarreal WWWWW; goles esperados (Poisson) 3.30; Últimos 5: Antequera CF (5 anotados / 6 recibidos goles) vs Villarreal (13 anotados / 5 recibidos); prob. modelo 73%; EV -1.2%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401938087",
+                "espnLeague": "esp.copa_del_rey",
+                "kickoffLocal": "2026-12-15 14:00",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Estadio El Maulí",
+                "singleReturn": 135.0,
+                "safeSelection": "Menos de 4.5 Goles Totales (Under 4.5)",
+                "safeOdds": 1.25
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Cleveland Cavaliers vs. San Antonio Spurs",
+                "tournament": "NBA 2026-27 (19:00 CST)",
+                "selection": "San Antonio Spurs Ganador Directo (Moneyline)",
+                "odds": 1.51,
+                "confidencePct": 63,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -194 → @ 1.51; prob. de mercado sin margen 63%; forma últimos 5 Cleveland Cavaliers — vs San Antonio Spurs —; Predictor Oficial ESPN: Cleveland Cavaliers 33.3% vs San Antonio Spurs 66.7%; Últimos 5: Cleveland Cavaliers (523 anotados / 601 recibidos pts) vs San Antonio Spurs (442 anotados / 416 recibidos); prob. modelo 63%; EV -4.0%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401910115",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-15 19:00",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Rocket Arena",
+                "singleReturn": 151.0,
+                "safeSelection": "San Antonio Spurs Ganador Directo (Moneyline)",
+                "safeOdds": 1.51
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Portland Trail Blazers vs. Denver Nuggets",
+                "tournament": "NBA 2026-27 (22:00 CST)",
+                "selection": "Denver Nuggets Ganador Directo (Moneyline)",
+                "odds": 1.83,
+                "confidencePct": 53,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -121 → @ 1.83; prob. de mercado sin margen 53%; forma últimos 5 Portland Trail Blazers — vs Denver Nuggets —; Predictor Oficial ESPN: Portland Trail Blazers 58.5% vs Denver Nuggets 41.5%; Últimos 5: Portland Trail Blazers (519 anotados / 574 recibidos pts) vs Denver Nuggets (571 anotados / 598 recibidos); prob. modelo 53%; EV -4.1%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401910116",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-15 22:00",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Moda Center",
+                "singleReturn": 183.0,
+                "safeSelection": "Denver Nuggets Ganador Directo (Moneyline)",
+                "safeOdds": 1.83
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Abre tu casa de apuestas (Caliente, Bet365, Betano, DraftKings, etc.).",
+                "Coloca 3 apuestas SIMPLES independientes: Antequera CF vs. Villarreal, Cleveland Cavaliers vs. San Antonio Spurs y Portland Trail Blazers vs. Denver Nuggets.",
+                "Apuesta el mismo monto en cada una (ej. $100)."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se cobra con las Simples Híbridas?",
+                "match_examples": [
+                  {
+                    "match": "Antequera CF vs. Villarreal",
+                    "min_result": "Villarreal Ganador Directo (2)",
+                    "explanation": "Cobras $135.00."
+                  },
+                  {
+                    "match": "Cleveland Cavaliers vs. San Antonio Spurs",
+                    "min_result": "San Antonio Spurs Ganador Directo (Moneyline)",
+                    "explanation": "Cobras $151.00."
+                  },
+                  {
+                    "match": "Portland Trail Blazers vs. Denver Nuggets",
+                    "min_result": "Denver Nuggets Ganador Directo (Moneyline)",
+                    "explanation": "Cobras $183.00."
+                  }
+                ],
+                "payout_example": "Con 2 aciertos de 3 aseguras ganancia neta. Con pleno cobras $469.00."
+              },
+              "copy_text": "👑 BLACK ROYAL — SIMPLES HÍBRIDAS (15 DICIEMBRE)\n1. Antequera CF vs. Villarreal: Villarreal Ganador Directo (2) @ 1.35\n2. Cleveland Cavaliers vs. San Antonio Spurs: San Antonio Spurs Ganador Directo (Moneyline) @ 1.51\n3. Portland Trail Blazers vs. Denver Nuggets: Denver Nuggets Ganador Directo (Moneyline) @ 1.83"
+            }
+          },
+          "modo_b_sistema": {
+            "id": "STRATEGY-HYBRID-B",
+            "modeName": "Modo B: Sistema 2 de 3 Híbrido (Trixie / Round Robin)",
+            "modeShort": "Modo B: Sistema 2/3 Híbrido (Seguro contra 1 Fallo)",
+            "badge": "SEGURO MULTIDEPORTE",
+            "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+            "tagColor": "cyan",
+            "description": "4 combinadas automáticas (3 Dobles + 1 Triple) combinando Fútbol y deportes americanos. Si 1 falla, ¡cobras la doble correspondiente!",
+            "totalCombinations": "4 Apuestas (3 Dobles + 1 Triple)",
+            "expectedWinRate": "69.3%",
+            "combinedEv": "-7.0%",
+            "recommendedStake": "$25 por combinación ($100 total)",
+            "riskLevel": "BAJO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "Antequera CF vs. Villarreal",
+                "tournament": "Copa del Rey (14:00 CST)",
+                "selection": "Villarreal Ganador Directo (2)",
+                "odds": 1.35,
+                "confidencePct": 73,
+                "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -285 → @ 1.35; prob. de mercado sin margen 71%; forma últimos 5 Antequera CF WWLLW vs Villarreal WWWWW; goles esperados (Poisson) 3.30; Últimos 5: Antequera CF (5 anotados / 6 recibidos goles) vs Villarreal (13 anotados / 5 recibidos); prob. modelo 73%; EV -1.2%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401938087",
+                "espnLeague": "esp.copa_del_rey",
+                "kickoffLocal": "2026-12-15 14:00",
+                "oddsEstimated": false,
+                "verified": true
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Cleveland Cavaliers vs. San Antonio Spurs",
+                "tournament": "NBA 2026-27 (19:00 CST)",
+                "selection": "San Antonio Spurs Ganador Directo (Moneyline)",
+                "odds": 1.51,
+                "confidencePct": 63,
+                "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -194 → @ 1.51; prob. de mercado sin margen 63%; forma últimos 5 Cleveland Cavaliers — vs San Antonio Spurs —; Predictor Oficial ESPN: Cleveland Cavaliers 33.3% vs San Antonio Spurs 66.7%; Últimos 5: Cleveland Cavaliers (523 anotados / 601 recibidos pts) vs San Antonio Spurs (442 anotados / 416 recibidos); prob. modelo 63%; EV -4.0%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401910115",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-15 19:00",
+                "oddsEstimated": false,
+                "verified": true
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Portland Trail Blazers vs. Denver Nuggets",
+                "tournament": "NBA 2026-27 (22:00 CST)",
+                "selection": "Denver Nuggets Ganador Directo (Moneyline)",
+                "odds": 1.83,
+                "confidencePct": 53,
+                "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -121 → @ 1.83; prob. de mercado sin margen 53%; forma últimos 5 Portland Trail Blazers — vs Denver Nuggets —; Predictor Oficial ESPN: Portland Trail Blazers 58.5% vs Denver Nuggets 41.5%; Últimos 5: Portland Trail Blazers (519 anotados / 574 recibidos pts) vs Denver Nuggets (571 anotados / 598 recibidos); prob. modelo 53%; EV -4.1%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401910116",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-15 22:00",
+                "oddsEstimated": false,
+                "verified": true
+              }
+            ],
+            "combinations": [
+              {
+                "name": "Doble 1 (Antequera CF + Cleveland Cavaliers)",
+                "odds": 2.04,
+                "formula": "1.35 × 1.51"
+              },
+              {
+                "name": "Doble 2 (Antequera CF + Portland Trail Blazers)",
+                "odds": 2.47,
+                "formula": "1.35 × 1.83"
+              },
+              {
+                "name": "Doble 3 (Cleveland Cavaliers + Portland Trail Blazers)",
+                "odds": 2.76,
+                "formula": "1.51 × 1.83"
+              },
+              {
+                "name": "Triple (Pleno Multideporte)",
+                "odds": 3.73,
+                "formula": "1.35 × 1.51 × 1.83"
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Selecciona los 3 eventos en el cupón.",
+                "Elige pestaña Sistema → Trixie.",
+                "Apuesta $25 por línea ($100 total)."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se cobra con el Sistema Híbrido?",
+                "match_examples": [
+                  {
+                    "match": "Escenario 2 de 3 (Antequera CF + Cleveland Cavaliers)",
+                    "min_result": "Ganan los 2 primeros",
+                    "explanation": "Cobras Doble 1 (@ 2.04x): $51.00 amortizando."
+                  },
+                  {
+                    "match": "Escenario Pleno 3 de 3",
+                    "min_result": "Cumplen los 3",
+                    "explanation": "Cobras las 3 Dobles + Triple: $275.00."
+                  }
+                ],
+                "payout_example": "Con $100 cobras hasta $275.00 si aciertan los 3, o amortizas si 1 falla."
+              },
+              "copy_text": "👑 BLACK ROYAL — SISTEMA 2/3 HÍBRIDO (15 DICIEMBRE)\n• Pick A: Antequera CF vs. Villarreal (Villarreal Ganador Directo (2)) @ 1.35\n• Pick B: Cleveland Cavaliers vs. San Antonio Spurs (San Antonio Spurs Ganador Directo (Moneyline)) @ 1.51\n• Pick C: Portland Trail Blazers vs. Denver Nuggets (Denver Nuggets Ganador Directo (Moneyline)) @ 1.83"
+            }
+          },
+          "modo_c_banker": {
+            "id": "STRATEGY-HYBRID-C",
+            "modeName": "Modo C: Doble Banker Híbrida (Duplicador @ 1.89x)",
+            "modeShort": "Modo C: Doble Banker Híbrida (@ 1.89x)",
+            "badge": "DUPLICADOR HÍBRIDO",
+            "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+            "tagColor": "amber",
+            "description": "Combinada estricta de solo 2 eventos de altísima certeza: Antequera CF vs. Villarreal y Cleveland Cavaliers vs. San Antonio Spurs.",
+            "totalOdds": 1.89,
+            "fairOdds": 2.07,
+            "expectedWinRate": "48.3%",
+            "combinedEv": "-8.6%",
+            "recommendedStake": "2.5% – 3.0% Bankroll",
+            "riskLevel": "BAJO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "Antequera CF vs. Villarreal",
+                "tournament": "Copa del Rey (14:00 CST)",
+                "selection": "Menos de 4.5 Goles Totales (Under 4.5)",
+                "odds": 1.25,
+                "confidencePct": 76,
+                "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.25; prob. de mercado sin margen 76%; forma últimos 5 Antequera CF WWLLW vs Villarreal WWWWW; goles esperados (Poisson) 3.30; Últimos 5: Antequera CF (5 anotados / 6 recibidos goles) vs Villarreal (13 anotados / 5 recibidos); prob. modelo 76%; EV -4.5%.",
+                "markets": [
+                  {
+                    "type": "TOTAL",
+                    "side": "under",
+                    "line": 4.5
+                  }
+                ],
+                "espnEventId": "401938087",
+                "espnLeague": "esp.copa_del_rey",
+                "kickoffLocal": "2026-12-15 14:00",
+                "oddsEstimated": true,
+                "verified": true,
+                "stadium": "Estadio El Maulí",
+                "singleReturn": 125.0
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Cleveland Cavaliers vs. San Antonio Spurs",
+                "tournament": "NBA 2026-27 (19:00 CST)",
+                "selection": "San Antonio Spurs Ganador Directo (Moneyline)",
+                "odds": 1.51,
+                "confidencePct": 63,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -194 → @ 1.51; prob. de mercado sin margen 63%; forma últimos 5 Cleveland Cavaliers — vs San Antonio Spurs —; Predictor Oficial ESPN: Cleveland Cavaliers 33.3% vs San Antonio Spurs 66.7%; Últimos 5: Cleveland Cavaliers (523 anotados / 601 recibidos pts) vs San Antonio Spurs (442 anotados / 416 recibidos); prob. modelo 63%; EV -4.0%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401910115",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-15 19:00",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Rocket Arena",
+                "singleReturn": 151.0
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Abre tu casa de apuestas.",
+                "Selecciona: Antequera CF vs. Villarreal y Cleveland Cavaliers vs. San Antonio Spurs.",
+                "Coloca Parlay / Combinada @ 1.89x."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se gana con la Doble Banker Híbrida?",
+                "match_examples": [
+                  {
+                    "match": "Antequera CF vs. Villarreal",
+                    "min_result": "Menos de 4.5 Goles Totales (Under 4.5)",
+                    "explanation": "Probabilidad modelo 76%."
+                  },
+                  {
+                    "match": "Cleveland Cavaliers vs. San Antonio Spurs",
+                    "min_result": "San Antonio Spurs Ganador Directo (Moneyline)",
+                    "explanation": "Probabilidad modelo 63%."
+                  }
+                ],
+                "payout_example": "Si ambos cumplen, con $100 cobras $189.00."
+              },
+              "copy_text": "👑 BLACK ROYAL — DOBLE BANKER HÍBRIDA (15 DICIEMBRE)\n1. Antequera CF vs. Villarreal (Menos de 4.5 Goles Totales (Under 4.5)) @ 1.25\n2. Cleveland Cavaliers vs. San Antonio Spurs (San Antonio Spurs Ganador Directo (Moneyline)) @ 1.51"
             }
           }
         }
