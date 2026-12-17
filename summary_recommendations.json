@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 00:50:17",
+  "generated_at": "2026-12-17 12:44:32",
   "hybrid_mode": true,
   "hybrid_trigger_reason": "EDICIÓN DUAL: 100% Fútbol (3 partidos) + Modo Híbrido (Football, Basketball)",
   "active_sports": [
@@ -7,8 +7,8 @@
   ],
   "verification_meta": {
     "verified": true,
-    "verified_date": "2026-12-16",
-    "verified_at": "2026-12-16 00:50:17",
+    "verified_date": "2026-12-17",
+    "verified_at": "2026-12-17 12:44:32",
     "verification_status": "PARTIDOS Y CUOTAS REALES (ESPN API / DraftKings)",
     "auditor": "Black Royal — pronostico_diario.py",
     "total_matches_verified": 3
@@ -17,14 +17,14 @@
     "modo_a_simples": {
       "id": "STRATEGY-MODO-A",
       "modeName": "Modo A: Apuestas Simples de Valor (100% Fútbol)",
-      "modeShort": "Modo A: Simples Fútbol (65.0% prob. media)",
+      "modeShort": "Modo A: Simples Fútbol (75.2% prob. media)",
       "badge": "MAYOR PROBABILIDAD",
       "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
       "tagColor": "emerald",
-      "description": "3 selecciones con cuotas reales DraftKings para el Miércoles 16 de Diciembre (Carabao Cup, Copa del Rey). Cada acierto cobra por separado.",
-      "avgOdds": 1.48,
-      "expectedWinRate": "65.0%",
-      "combinedEv": "-5.0%",
+      "description": "3 selecciones con cuotas reales DraftKings para el Jueves 17 de Diciembre (Copa del Rey, UEFA Conference League). Cada acierto cobra por separado.",
+      "avgOdds": 1.33,
+      "expectedWinRate": "75.2%",
+      "combinedEv": "-1.3%",
       "recommendedStake": "1.0% por selección (Flat Staking)",
       "riskLevel": "BAJO",
       "picks": [
@@ -32,74 +32,73 @@
           "sourceName": "ESPN / DraftKings",
           "sport": "Football",
           "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
-          "match": "Castellón vs. Albacete",
-          "tournament": "Copa del Rey (12:00 CST)",
-          "selection": "Castellón Ganador Directo (1)",
-          "odds": 1.56,
-          "confidencePct": 63,
-          "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -180 → @ 1.56; prob. de mercado sin margen 61%; forma últimos 5 Castellón WWWWD vs Albacete DDWWL; goles esperados (Poisson) 2.93; Últimos 5: Castellón (12 anotados / 1 recibidos goles) vs Albacete (9 anotados / 5 recibidos); prob. modelo 63%; EV -1.8%.",
-          "markets": [
-            {
-              "type": "ML",
-              "side": "home"
-            }
-          ],
-          "espnEventId": "401938088",
-          "espnLeague": "esp.copa_del_rey",
-          "kickoffLocal": "2026-12-16 12:00",
-          "oddsEstimated": false,
-          "verified": true,
-          "stadium": "Nou Estadi Castalia",
-          "singleReturn": 156.0
-        },
-        {
-          "sourceName": "ESPN / DraftKings",
-          "sport": "Football",
-          "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
-          "match": "Reus FC Reddis vs. Real Sociedad",
-          "tournament": "Copa del Rey (12:00 CST)",
-          "selection": "Real Sociedad Ganador Directo (2)",
-          "odds": 1.28,
-          "confidencePct": 72,
-          "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -360 → @ 1.28; prob. de mercado sin margen 74%; forma últimos 5 Reus FC Reddis WWLW vs Real Sociedad WWLLL; goles esperados (Poisson) 3.44; Últimos 5: Reus FC Reddis (6 anotados / 8 recibidos goles) vs Real Sociedad (8 anotados / 13 recibidos); prob. modelo 72%; EV -7.8%.",
+          "match": "Kauno Zalgiris vs. SC Freiburg",
+          "tournament": "UEFA Conference League (14:00 CST)",
+          "selection": "SC Freiburg Ganador Directo (2)",
+          "odds": 1.17,
+          "confidencePct": 85,
+          "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -600 → @ 1.17; prob. de mercado sin margen 82%; forma últimos 5 Kauno Zalgiris DWLLL vs SC Freiburg WWDWD; goles esperados (Poisson) 2.96; Últimos 5: Kauno Zalgiris (5 anotados / 12 recibidos goles) vs SC Freiburg (11 anotados / 6 recibidos); prob. modelo 85%; EV -1.1%.",
           "markets": [
             {
               "type": "ML",
               "side": "away"
             }
           ],
-          "espnEventId": "401938082",
-          "espnLeague": "esp.copa_del_rey",
-          "kickoffLocal": "2026-12-16 12:00",
+          "espnEventId": "401915620",
+          "espnLeague": "uefa.europa.conf",
+          "kickoffLocal": "2026-12-17 14:00",
           "oddsEstimated": false,
           "verified": true,
-          "stadium": "Camp Nou Municipal",
-          "singleReturn": 128.0
+          "stadium": "S. Darius and S. Gireno Stadium",
+          "singleReturn": 117.0
+        },
+        {
+          "sourceName": "ESPN / DraftKings",
+          "sport": "Football",
+          "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+          "match": "Inter D'Escaldes vs. AGF",
+          "tournament": "UEFA Conference League (14:00 CST)",
+          "selection": "AGF Ganador Directo (2)",
+          "odds": 1.34,
+          "confidencePct": 75,
+          "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -290 → @ 1.34; prob. de mercado sin margen 71%; forma últimos 5 Inter D'Escaldes LWLLL vs AGF WDWWW; goles esperados (Poisson) 3.26; Últimos 5: Inter D'Escaldes (5 anotados / 11 recibidos goles) vs AGF (12 anotados / 4 recibidos); prob. modelo 75%; EV +0.6%.",
+          "markets": [
+            {
+              "type": "ML",
+              "side": "away"
+            }
+          ],
+          "espnEventId": "401915619",
+          "espnLeague": "uefa.europa.conf",
+          "kickoffLocal": "2026-12-17 14:00",
+          "oddsEstimated": false,
+          "verified": true,
+          "stadium": "Estadi de la FAF d'Encamp",
+          "singleReturn": 134.0
         },
         {
           "sourceName": "ESPN / DraftKings",
           "sport": "Football",
           "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
-          "match": "Liverpool vs. AFC Bournemouth",
-          "tournament": "Carabao Cup (14:00 CST)",
-          "selection": "Más de 2.5 Goles Totales (Over 2.5)",
-          "odds": 1.59,
-          "confidencePct": 60,
-          "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -170 → @ 1.59; prob. de mercado sin margen 60%; forma últimos 5 Liverpool DLLWD vs AFC Bournemouth DLLDW; goles esperados (Poisson) 3.09; Últimos 5: Liverpool (4 anotados / 7 recibidos goles) vs AFC Bournemouth (5 anotados / 10 recibidos); prob. modelo 60%; EV -5.2%.",
+          "match": "Granada vs. Athletic Club",
+          "tournament": "Copa del Rey (14:00 CST)",
+          "selection": "Athletic Club Ganador Directo (2)",
+          "odds": 1.47,
+          "confidencePct": 66,
+          "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -215 → @ 1.47; prob. de mercado sin margen 65%; forma últimos 5 Granada DLDWW vs Athletic Club DWDWW; goles esperados (Poisson) 2.84; Últimos 5: Granada (5 anotados / 3 recibidos goles) vs Athletic Club (13 anotados / 5 recibidos); prob. modelo 66%; EV -3.4%.",
           "markets": [
             {
-              "type": "TOTAL",
-              "side": "over",
-              "line": 2.5
+              "type": "ML",
+              "side": "away"
             }
           ],
-          "espnEventId": "401932187",
-          "espnLeague": "eng.league_cup",
-          "kickoffLocal": "2026-12-16 14:00",
+          "espnEventId": "401938070",
+          "espnLeague": "esp.copa_del_rey",
+          "kickoffLocal": "2026-12-17 14:00",
           "oddsEstimated": false,
           "verified": true,
-          "stadium": "Anfield",
-          "singleReturn": 159.0
+          "stadium": "Nuevo Estadio de Los Cármenes",
+          "singleReturn": 147.0
         }
       ],
       "real_life_example": {
@@ -112,24 +111,24 @@
           "title": "¿Cómo se cobra con las Simples?",
           "match_examples": [
             {
-              "match": "Castellón vs. Albacete",
-              "min_result": "Castellón Ganador Directo (1)",
-              "explanation": "Si se cumple cobras $156.00 (+$56.00 neto)."
+              "match": "Kauno Zalgiris vs. SC Freiburg",
+              "min_result": "SC Freiburg Ganador Directo (2)",
+              "explanation": "Si se cumple cobras $117.00 (+$17.00 neto)."
             },
             {
-              "match": "Reus FC Reddis vs. Real Sociedad",
-              "min_result": "Real Sociedad Ganador Directo (2)",
-              "explanation": "Si se cumple cobras $128.00 (+$28.00 neto)."
+              "match": "Inter D'Escaldes vs. AGF",
+              "min_result": "AGF Ganador Directo (2)",
+              "explanation": "Si se cumple cobras $134.00 (+$34.00 neto)."
             },
             {
-              "match": "Liverpool vs. AFC Bournemouth",
-              "min_result": "Más de 2.5 Goles Totales (Over 2.5)",
-              "explanation": "Si se cumple cobras $159.00 (+$59.00 neto)."
+              "match": "Granada vs. Athletic Club",
+              "min_result": "Athletic Club Ganador Directo (2)",
+              "explanation": "Si se cumple cobras $147.00 (+$47.00 neto)."
             }
           ],
-          "payout_example": "Con $100 por selección: los 3 aciertos pagan $443.00."
+          "payout_example": "Con $100 por selección: los 3 aciertos pagan $398.00."
         },
-        "copy_text": "👑 BLACK ROYAL — MODO A: SIMPLES (16 DICIEMBRE)\n1. ⚽ Castellón vs. Albacete: Castellón Ganador Directo (1) @ 1.56\n2. ⚽ Reus FC Reddis vs. Real Sociedad: Real Sociedad Ganador Directo (2) @ 1.28\n3. ⚽ Liverpool vs. AFC Bournemouth: Más de 2.5 Goles Totales (Over 2.5) @ 1.59"
+        "copy_text": "👑 BLACK ROYAL — MODO A: SIMPLES (17 DICIEMBRE)\n1. ⚽ Kauno Zalgiris vs. SC Freiburg: SC Freiburg Ganador Directo (2) @ 1.17\n2. ⚽ Inter D'Escaldes vs. AGF: AGF Ganador Directo (2) @ 1.34\n3. ⚽ Granada vs. Athletic Club: Athletic Club Ganador Directo (2) @ 1.47"
       }
     },
     "modo_b_sistema": {
@@ -141,8 +140,8 @@
       "tagColor": "cyan",
       "description": "4 combinadas automáticas (3 Dobles + 1 Triple) con las mismas 3 selecciones del Modo A.",
       "totalCombinations": "4 Apuestas (3 Dobles + 1 Triple)",
-      "expectedWinRate": "71.9%",
-      "combinedEv": "-10.4%",
+      "expectedWinRate": "85.0%",
+      "combinedEv": "-2.7%",
       "recommendedStake": "$25 por combinación ($100 total)",
       "riskLevel": "MEDIO",
       "picks": [
@@ -150,21 +149,21 @@
           "sourceName": "ESPN / DraftKings",
           "sport": "Football",
           "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
-          "match": "Castellón vs. Albacete",
-          "tournament": "Copa del Rey (12:00 CST)",
-          "selection": "Castellón Ganador Directo (1)",
-          "odds": 1.56,
-          "confidencePct": 63,
-          "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -180 → @ 1.56; prob. de mercado sin margen 61%; forma últimos 5 Castellón WWWWD vs Albacete DDWWL; goles esperados (Poisson) 2.93; Últimos 5: Castellón (12 anotados / 1 recibidos goles) vs Albacete (9 anotados / 5 recibidos); prob. modelo 63%; EV -1.8%.",
+          "match": "Kauno Zalgiris vs. SC Freiburg",
+          "tournament": "UEFA Conference League (14:00 CST)",
+          "selection": "SC Freiburg Ganador Directo (2)",
+          "odds": 1.17,
+          "confidencePct": 85,
+          "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -600 → @ 1.17; prob. de mercado sin margen 82%; forma últimos 5 Kauno Zalgiris DWLLL vs SC Freiburg WWDWD; goles esperados (Poisson) 2.96; Últimos 5: Kauno Zalgiris (5 anotados / 12 recibidos goles) vs SC Freiburg (11 anotados / 6 recibidos); prob. modelo 85%; EV -1.1%.",
           "markets": [
             {
               "type": "ML",
-              "side": "home"
+              "side": "away"
             }
           ],
-          "espnEventId": "401938088",
-          "espnLeague": "esp.copa_del_rey",
-          "kickoffLocal": "2026-12-16 12:00",
+          "espnEventId": "401915620",
+          "espnLeague": "uefa.europa.conf",
+          "kickoffLocal": "2026-12-17 14:00",
           "oddsEstimated": false,
           "verified": true
         },
@@ -172,21 +171,21 @@
           "sourceName": "ESPN / DraftKings",
           "sport": "Football",
           "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
-          "match": "Reus FC Reddis vs. Real Sociedad",
-          "tournament": "Copa del Rey (12:00 CST)",
-          "selection": "Real Sociedad Ganador Directo (2)",
-          "odds": 1.28,
-          "confidencePct": 72,
-          "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -360 → @ 1.28; prob. de mercado sin margen 74%; forma últimos 5 Reus FC Reddis WWLW vs Real Sociedad WWLLL; goles esperados (Poisson) 3.44; Últimos 5: Reus FC Reddis (6 anotados / 8 recibidos goles) vs Real Sociedad (8 anotados / 13 recibidos); prob. modelo 72%; EV -7.8%.",
+          "match": "Inter D'Escaldes vs. AGF",
+          "tournament": "UEFA Conference League (14:00 CST)",
+          "selection": "AGF Ganador Directo (2)",
+          "odds": 1.34,
+          "confidencePct": 75,
+          "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -290 → @ 1.34; prob. de mercado sin margen 71%; forma últimos 5 Inter D'Escaldes LWLLL vs AGF WDWWW; goles esperados (Poisson) 3.26; Últimos 5: Inter D'Escaldes (5 anotados / 11 recibidos goles) vs AGF (12 anotados / 4 recibidos); prob. modelo 75%; EV +0.6%.",
           "markets": [
             {
               "type": "ML",
               "side": "away"
             }
           ],
-          "espnEventId": "401938082",
-          "espnLeague": "esp.copa_del_rey",
-          "kickoffLocal": "2026-12-16 12:00",
+          "espnEventId": "401915619",
+          "espnLeague": "uefa.europa.conf",
+          "kickoffLocal": "2026-12-17 14:00",
           "oddsEstimated": false,
           "verified": true
         },
@@ -194,46 +193,45 @@
           "sourceName": "ESPN / DraftKings",
           "sport": "Football",
           "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
-          "match": "Liverpool vs. AFC Bournemouth",
-          "tournament": "Carabao Cup (14:00 CST)",
-          "selection": "Más de 2.5 Goles Totales (Over 2.5)",
-          "odds": 1.59,
-          "confidencePct": 60,
-          "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -170 → @ 1.59; prob. de mercado sin margen 60%; forma últimos 5 Liverpool DLLWD vs AFC Bournemouth DLLDW; goles esperados (Poisson) 3.09; Últimos 5: Liverpool (4 anotados / 7 recibidos goles) vs AFC Bournemouth (5 anotados / 10 recibidos); prob. modelo 60%; EV -5.2%.",
+          "match": "Granada vs. Athletic Club",
+          "tournament": "Copa del Rey (14:00 CST)",
+          "selection": "Athletic Club Ganador Directo (2)",
+          "odds": 1.47,
+          "confidencePct": 66,
+          "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -215 → @ 1.47; prob. de mercado sin margen 65%; forma últimos 5 Granada DLDWW vs Athletic Club DWDWW; goles esperados (Poisson) 2.84; Últimos 5: Granada (5 anotados / 3 recibidos goles) vs Athletic Club (13 anotados / 5 recibidos); prob. modelo 66%; EV -3.4%.",
           "markets": [
             {
-              "type": "TOTAL",
-              "side": "over",
-              "line": 2.5
+              "type": "ML",
+              "side": "away"
             }
           ],
-          "espnEventId": "401932187",
-          "espnLeague": "eng.league_cup",
-          "kickoffLocal": "2026-12-16 14:00",
+          "espnEventId": "401938070",
+          "espnLeague": "esp.copa_del_rey",
+          "kickoffLocal": "2026-12-17 14:00",
           "oddsEstimated": false,
           "verified": true
         }
       ],
       "combinations": [
         {
-          "name": "Doble 1 (⚽ Castellón + ⚽ Real Sociedad)",
-          "odds": 2.0,
-          "formula": "1.56 × 1.28"
+          "name": "Doble 1 (⚽ SC Freiburg + ⚽ AGF)",
+          "odds": 1.57,
+          "formula": "1.17 × 1.34"
         },
         {
-          "name": "Doble 2 (⚽ Castellón + ⚽ Liverpool)",
-          "odds": 2.48,
-          "formula": "1.56 × 1.59"
+          "name": "Doble 2 (⚽ SC Freiburg + ⚽ Athletic Club)",
+          "odds": 1.72,
+          "formula": "1.17 × 1.47"
         },
         {
-          "name": "Doble 3 (⚽ Real Sociedad + ⚽ Liverpool)",
-          "odds": 2.04,
-          "formula": "1.28 × 1.59"
+          "name": "Doble 3 (⚽ AGF + ⚽ Athletic Club)",
+          "odds": 1.97,
+          "formula": "1.34 × 1.47"
         },
         {
           "name": "Triple (Pleno 3/3)",
-          "odds": 3.17,
-          "formula": "1.56 × 1.28 × 1.59"
+          "odds": 2.3,
+          "formula": "1.17 × 1.34 × 1.47"
         }
       ],
       "real_life_example": {
@@ -246,38 +244,38 @@
           "title": "¿Cómo se cobra con el Sistema 2/3?",
           "match_examples": [
             {
-              "match": "Escenario 2 de 3 (Castellón + Real Sociedad)",
+              "match": "Escenario 2 de 3 (SC Freiburg + AGF)",
               "min_result": "Fallan solo el tercero",
-              "explanation": "Cobras la Doble 1: $50.00."
+              "explanation": "Cobras la Doble 1: $39.25."
             },
             {
-              "match": "Escenario 2 de 3 (Castellón + Liverpool)",
+              "match": "Escenario 2 de 3 (SC Freiburg + Athletic Club)",
               "min_result": "Falla solo el segundo",
-              "explanation": "Cobras la Doble 2: $62.00."
+              "explanation": "Cobras la Doble 2: $43.00."
             },
             {
               "match": "Escenario Pleno 3 de 3",
               "min_result": "Aciertan los 3",
-              "explanation": "Cobras $242.25."
+              "explanation": "Cobras $189.00."
             }
           ],
-          "payout_example": "Con $100 cobras hasta $242.25 si aciertan los 3."
+          "payout_example": "Con $100 cobras hasta $189.00 si aciertan los 3."
         },
-        "copy_text": "👑 BLACK ROYAL — MODO B: SISTEMA 2/3 (16 DICIEMBRE)\n• Pick A: ⚽ Castellón vs. Albacete (Castellón Ganador Directo (1)) @ 1.56\n• Pick B: ⚽ Reus FC Reddis vs. Real Sociedad (Real Sociedad Ganador Directo (2)) @ 1.28\n• Pick C: ⚽ Liverpool vs. AFC Bournemouth (Más de 2.5 Goles Totales (Over 2.5)) @ 1.59"
+        "copy_text": "👑 BLACK ROYAL — MODO B: SISTEMA 2/3 (17 DICIEMBRE)\n• Pick A: ⚽ Kauno Zalgiris vs. SC Freiburg (SC Freiburg Ganador Directo (2)) @ 1.17\n• Pick B: ⚽ Inter D'Escaldes vs. AGF (AGF Ganador Directo (2)) @ 1.34\n• Pick C: ⚽ Granada vs. Athletic Club (Athletic Club Ganador Directo (2)) @ 1.47"
       }
     },
     "modo_c_banker": {
       "id": "STRATEGY-MODO-C",
       "modeName": "Modo C: Doble Banker 100% Fútbol (2 Legs)",
-      "modeShort": "Modo C: Doble Banker (@ 1.76x)",
+      "modeShort": "Modo C: Doble Banker (@ 1.61x)",
       "badge": "BAJA VOLATILIDAD",
       "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
       "tagColor": "amber",
-      "description": "Combinada de 2 piernas de alta probabilidad (Castellón vs. Albacete y Reus FC Reddis vs. Real Sociedad).",
-      "totalOdds": 1.76,
-      "fairOdds": 1.95,
-      "expectedWinRate": "51.3%",
-      "combinedEv": "-9.6%",
+      "description": "Combinada de 2 piernas de alta probabilidad (Kauno Zalgiris vs. SC Freiburg y Inter D'Escaldes vs. AGF).",
+      "totalOdds": 1.61,
+      "fairOdds": 1.77,
+      "expectedWinRate": "56.5%",
+      "combinedEv": "-9.0%",
       "recommendedStake": "2.0% – 3.0% Bankroll",
       "riskLevel": "BAJO",
       "picks": [
@@ -285,41 +283,12 @@
           "sourceName": "ESPN / DraftKings",
           "sport": "Football",
           "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
-          "match": "Castellón vs. Albacete",
-          "tournament": "Copa del Rey (12:00 CST)",
-          "selection": "Castellón Doble Oportunidad (1X) + Más 1.5 Goles Totales",
-          "odds": 1.44,
-          "confidencePct": 66,
-          "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.44; prob. de mercado sin margen 66%; forma últimos 5 Castellón WWWWD vs Albacete DDWWL; goles esperados (Poisson) 2.93; Últimos 5: Castellón (12 anotados / 1 recibidos goles) vs Albacete (9 anotados / 5 recibidos); prob. modelo 66%; EV -4.9%.",
-          "markets": [
-            {
-              "type": "DC",
-              "side": "1X"
-            },
-            {
-              "type": "TOTAL",
-              "side": "over",
-              "line": 1.5
-            }
-          ],
-          "espnEventId": "401938088",
-          "espnLeague": "esp.copa_del_rey",
-          "kickoffLocal": "2026-12-16 12:00",
-          "oddsEstimated": true,
-          "verified": true,
-          "stadium": "Nou Estadi Castalia",
-          "singleReturn": 144.0
-        },
-        {
-          "sourceName": "ESPN / DraftKings",
-          "sport": "Football",
-          "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
-          "match": "Reus FC Reddis vs. Real Sociedad",
-          "tournament": "Copa del Rey (12:00 CST)",
-          "selection": "Real Sociedad Doble Oportunidad (X2) + Más 1.5 Goles Totales",
-          "odds": 1.22,
-          "confidencePct": 78,
-          "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.22; prob. de mercado sin margen 78%; forma últimos 5 Reus FC Reddis WWLW vs Real Sociedad WWLLL; goles esperados (Poisson) 3.44; Últimos 5: Reus FC Reddis (6 anotados / 8 recibidos goles) vs Real Sociedad (8 anotados / 13 recibidos); prob. modelo 78%; EV -5.2%.",
+          "match": "Kauno Zalgiris vs. SC Freiburg",
+          "tournament": "UEFA Conference League (14:00 CST)",
+          "selection": "SC Freiburg Doble Oportunidad (X2) + Más 1.5 Goles Totales",
+          "odds": 1.26,
+          "confidencePct": 76,
+          "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.26; prob. de mercado sin margen 76%; forma últimos 5 Kauno Zalgiris DWLLL vs SC Freiburg WWDWD; goles esperados (Poisson) 2.96; Últimos 5: Kauno Zalgiris (5 anotados / 12 recibidos goles) vs SC Freiburg (11 anotados / 6 recibidos); prob. modelo 76%; EV -4.2%.",
           "markets": [
             {
               "type": "DC",
@@ -331,38 +300,67 @@
               "line": 1.5
             }
           ],
-          "espnEventId": "401938082",
-          "espnLeague": "esp.copa_del_rey",
-          "kickoffLocal": "2026-12-16 12:00",
+          "espnEventId": "401915620",
+          "espnLeague": "uefa.europa.conf",
+          "kickoffLocal": "2026-12-17 14:00",
           "oddsEstimated": true,
           "verified": true,
-          "stadium": "Camp Nou Municipal",
-          "singleReturn": 122.0
+          "stadium": "S. Darius and S. Gireno Stadium",
+          "singleReturn": 126.0
+        },
+        {
+          "sourceName": "ESPN / DraftKings",
+          "sport": "Football",
+          "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+          "match": "Inter D'Escaldes vs. AGF",
+          "tournament": "UEFA Conference League (14:00 CST)",
+          "selection": "AGF Doble Oportunidad (X2) + Más 1.5 Goles Totales",
+          "odds": 1.28,
+          "confidencePct": 74,
+          "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.28; prob. de mercado sin margen 74%; forma últimos 5 Inter D'Escaldes LWLLL vs AGF WDWWW; goles esperados (Poisson) 3.26; Últimos 5: Inter D'Escaldes (5 anotados / 11 recibidos goles) vs AGF (12 anotados / 4 recibidos); prob. modelo 74%; EV -4.9%.",
+          "markets": [
+            {
+              "type": "DC",
+              "side": "X2"
+            },
+            {
+              "type": "TOTAL",
+              "side": "over",
+              "line": 1.5
+            }
+          ],
+          "espnEventId": "401915619",
+          "espnLeague": "uefa.europa.conf",
+          "kickoffLocal": "2026-12-17 14:00",
+          "oddsEstimated": true,
+          "verified": true,
+          "stadium": "Estadi de la FAF d'Encamp",
+          "singleReturn": 128.0
         }
       ],
       "real_life_example": {
         "bookie_steps": [
           "Abre tu casa de apuestas.",
-          "Selecciona: Castellón vs. Albacete (Castellón Doble Oportunidad (1X) + Más 1.5 Goles Totales) y Reus FC Reddis vs. Real Sociedad (Real Sociedad Doble Oportunidad (X2) + Más 1.5 Goles Totales).",
-          "Coloca una Combinada / Parlay. Cuota aprox.: 1.76x (verifica la cuota real en tu casa)."
+          "Selecciona: Kauno Zalgiris vs. SC Freiburg (SC Freiburg Doble Oportunidad (X2) + Más 1.5 Goles Totales) y Inter D'Escaldes vs. AGF (AGF Doble Oportunidad (X2) + Más 1.5 Goles Totales).",
+          "Coloca una Combinada / Parlay. Cuota aprox.: 1.61x (verifica la cuota real en tu casa)."
         ],
         "winning_scenario": {
           "title": "¿Cómo se gana con la Doble Banker?",
           "match_examples": [
             {
-              "match": "Castellón vs. Albacete",
-              "min_result": "Castellón Doble Oportunidad (1X) + Más 1.5 Goles Totales",
-              "explanation": "Probabilidad modelo 66%."
+              "match": "Kauno Zalgiris vs. SC Freiburg",
+              "min_result": "SC Freiburg Doble Oportunidad (X2) + Más 1.5 Goles Totales",
+              "explanation": "Probabilidad modelo 76%."
             },
             {
-              "match": "Reus FC Reddis vs. Real Sociedad",
-              "min_result": "Real Sociedad Doble Oportunidad (X2) + Más 1.5 Goles Totales",
-              "explanation": "Probabilidad modelo 78%."
+              "match": "Inter D'Escaldes vs. AGF",
+              "min_result": "AGF Doble Oportunidad (X2) + Más 1.5 Goles Totales",
+              "explanation": "Probabilidad modelo 74%."
             }
           ],
-          "payout_example": "Si ambas se cumplen, con $100 cobras $176.00 (+$76.00 neto)."
+          "payout_example": "Si ambas se cumplen, con $100 cobras $161.00 (+$61.00 neto)."
         },
-        "copy_text": "👑 BLACK ROYAL — MODO C: DOBLE BANKER (16 DICIEMBRE)\n1. ⚽ Castellón vs. Albacete (Castellón Doble Oportunidad (1X) + Más 1.5 Goles Totales) @ 1.44\n2. ⚽ Reus FC Reddis vs. Real Sociedad (Real Sociedad Doble Oportunidad (X2) + Más 1.5 Goles Totales) @ 1.22"
+        "copy_text": "👑 BLACK ROYAL — MODO C: DOBLE BANKER (17 DICIEMBRE)\n1. ⚽ Kauno Zalgiris vs. SC Freiburg (SC Freiburg Doble Oportunidad (X2) + Más 1.5 Goles Totales) @ 1.26\n2. ⚽ Inter D'Escaldes vs. AGF (AGF Doble Oportunidad (X2) + Más 1.5 Goles Totales) @ 1.28"
       }
     }
   },
@@ -370,106 +368,106 @@
   "hybrid_edition": {
     "title": "Módulo de Arbitraje Híbrido Multideporte (Fútbol + Basketball)",
     "subtitle": "Fusión cuantitativa del fútbol con las mejores asimetrías de Basketball.",
-    "trigger_reason": "ACTIVADO: Arbitraje multideporte combinando Castellón vs. Albacete con New Orleans Pelicans vs. New York Knicks y Detroit Pistons vs. Phoenix Suns.",
+    "trigger_reason": "ACTIVADO: Arbitraje multideporte combinando Inter D'Escaldes vs. AGF con Philadelphia 76ers vs. Dallas Mavericks y Denver Nuggets vs. Atlanta Hawks.",
     "active_sports": [
       "Football",
       "Basketball"
     ],
-    "expectedWinRate": "64.8%",
-    "avgOdds": 1.49,
-    "combinedEv": "-3.3%",
+    "expectedWinRate": "70.4%",
+    "avgOdds": 1.39,
+    "combinedEv": "-2.5%",
     "picks": [
       {
         "sourceName": "ESPN / DraftKings",
         "sport": "Football",
         "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
-        "match": "Castellón vs. Albacete",
-        "tournament": "Copa del Rey (12:00 CST)",
-        "selection": "Castellón Ganador Directo (1)",
-        "odds": 1.56,
-        "confidencePct": 63,
-        "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -180 → @ 1.56; prob. de mercado sin margen 61%; forma últimos 5 Castellón WWWWD vs Albacete DDWWL; goles esperados (Poisson) 2.93; Últimos 5: Castellón (12 anotados / 1 recibidos goles) vs Albacete (9 anotados / 5 recibidos); prob. modelo 63%; EV -1.8%.",
-        "markets": [
-          {
-            "type": "ML",
-            "side": "home"
-          }
-        ],
-        "espnEventId": "401938088",
-        "espnLeague": "esp.copa_del_rey",
-        "kickoffLocal": "2026-12-16 12:00",
-        "oddsEstimated": false,
-        "verified": true,
-        "stadium": "Nou Estadi Castalia",
-        "singleReturn": 156.0,
-        "safeSelection": "Castellón Doble Oportunidad (1X)",
-        "safeOdds": 1.15
-      },
-      {
-        "sourceName": "NBA Second Spectrum",
-        "sport": "Basketball",
-        "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
-        "match": "New Orleans Pelicans vs. New York Knicks",
-        "tournament": "NBA 2026-27 (19:00 CST)",
-        "selection": "New York Knicks Ganador Directo (Moneyline)",
-        "odds": 1.41,
-        "confidencePct": 68,
-        "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -242 → @ 1.41; prob. de mercado sin margen 68%; forma últimos 5 New Orleans Pelicans — vs New York Knicks —; Predictor Oficial ESPN: New Orleans Pelicans 24.8% vs New York Knicks 75.2%; Últimos 5: New Orleans Pelicans (467 anotados / 470 recibidos pts) vs New York Knicks (540 anotados / 543 recibidos); prob. modelo 68%; EV -4.0%.",
+        "match": "Inter D'Escaldes vs. AGF",
+        "tournament": "UEFA Conference League (14:00 CST)",
+        "selection": "AGF Ganador Directo (2)",
+        "odds": 1.34,
+        "confidencePct": 75,
+        "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -290 → @ 1.34; prob. de mercado sin margen 71%; forma últimos 5 Inter D'Escaldes LWLLL vs AGF WDWWW; goles esperados (Poisson) 3.26; Últimos 5: Inter D'Escaldes (5 anotados / 11 recibidos goles) vs AGF (12 anotados / 4 recibidos); prob. modelo 75%; EV +0.6%.",
         "markets": [
           {
             "type": "ML",
             "side": "away"
           }
         ],
-        "espnEventId": "401910126",
-        "espnLeague": "basketball/nba",
-        "kickoffLocal": "2026-12-16 19:00",
+        "espnEventId": "401915619",
+        "espnLeague": "uefa.europa.conf",
+        "kickoffLocal": "2026-12-17 14:00",
         "oddsEstimated": false,
         "verified": true,
-        "stadium": "Smoothie King Center",
-        "singleReturn": 141.0,
-        "safeSelection": "New York Knicks Ganador Directo (Moneyline)",
-        "safeOdds": 1.41
+        "stadium": "Estadi de la FAF d'Encamp",
+        "singleReturn": 134.0,
+        "safeSelection": "Menos de 4.5 Goles Totales (Under 4.5)",
+        "safeOdds": 1.24
       },
       {
         "sourceName": "NBA Second Spectrum",
         "sport": "Basketball",
         "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
-        "match": "Detroit Pistons vs. Phoenix Suns",
+        "match": "Philadelphia 76ers vs. Dallas Mavericks",
         "tournament": "NBA 2026-27 (18:00 CST)",
-        "selection": "Detroit Pistons Ganador Directo (Moneyline)",
-        "odds": 1.51,
-        "confidencePct": 63,
-        "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -195 → @ 1.51; prob. de mercado sin margen 63%; forma últimos 5 Detroit Pistons — vs Phoenix Suns —; Predictor Oficial ESPN: Detroit Pistons 65.0% vs Phoenix Suns 35.0%; Últimos 5: Detroit Pistons (524 anotados / 529 recibidos pts) vs Phoenix Suns (573 anotados / 582 recibidos); prob. modelo 63%; EV -4.0%.",
+        "selection": "Philadelphia 76ers Ganador Directo (Moneyline)",
+        "odds": 1.28,
+        "confidencePct": 75,
+        "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -353 → @ 1.28; prob. de mercado sin margen 75%; forma últimos 5 Philadelphia 76ers — vs Dallas Mavericks —; Predictor Oficial ESPN: Philadelphia 76ers 70.0% vs Dallas Mavericks 30.0%; Últimos 5: Philadelphia 76ers (511 anotados / 571 recibidos pts) vs Dallas Mavericks (590 anotados / 550 recibidos); prob. modelo 75%; EV -4.0%.",
         "markets": [
           {
             "type": "ML",
             "side": "home"
           }
         ],
-        "espnEventId": "401910119",
+        "espnEventId": "401910131",
         "espnLeague": "basketball/nba",
-        "kickoffLocal": "2026-12-16 18:00",
+        "kickoffLocal": "2026-12-17 18:00",
         "oddsEstimated": false,
         "verified": true,
-        "stadium": "Little Caesars Arena",
-        "singleReturn": 151.0,
-        "safeSelection": "Detroit Pistons Ganador Directo (Moneyline)",
-        "safeOdds": 1.51
+        "stadium": "Xfinity Mobile Arena",
+        "singleReturn": 128.0,
+        "safeSelection": "Philadelphia 76ers Ganador Directo (Moneyline)",
+        "safeOdds": 1.28
+      },
+      {
+        "sourceName": "NBA Second Spectrum",
+        "sport": "Basketball",
+        "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+        "match": "Denver Nuggets vs. Atlanta Hawks",
+        "tournament": "NBA 2026-27 (20:00 CST)",
+        "selection": "Denver Nuggets Ganador Directo (Moneyline)",
+        "odds": 1.56,
+        "confidencePct": 61,
+        "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -178 → @ 1.56; prob. de mercado sin margen 61%; forma últimos 5 Denver Nuggets — vs Atlanta Hawks —; Predictor Oficial ESPN: Denver Nuggets 56.2% vs Atlanta Hawks 43.8%; Últimos 5: Denver Nuggets (592 anotados / 597 recibidos pts) vs Atlanta Hawks (550 anotados / 574 recibidos); prob. modelo 61%; EV -4.0%.",
+        "markets": [
+          {
+            "type": "ML",
+            "side": "home"
+          }
+        ],
+        "espnEventId": "401910132",
+        "espnLeague": "basketball/nba",
+        "kickoffLocal": "2026-12-17 20:00",
+        "oddsEstimated": false,
+        "verified": true,
+        "stadium": "Ball Arena",
+        "singleReturn": 156.0,
+        "safeSelection": "Denver Nuggets Ganador Directo (Moneyline)",
+        "safeOdds": 1.56
       }
     ],
     "strategies": {
       "modo_a_simples": {
         "id": "STRATEGY-HYBRID-A",
         "modeName": "Modo A: Simples Híbridas (Fútbol + Basketball)",
-        "modeShort": "Modo A: Simples Híbridas (64.8% Win Rate)",
+        "modeShort": "Modo A: Simples Híbridas (70.4% Win Rate)",
         "badge": "MÁXIMO WIN RATE HÍBRIDO",
         "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
         "tagColor": "purple",
-        "description": "3 Selecciones multideporte de élite para el Miércoles 16 de Diciembre. Cada acierto cobra por separado amortizando el riesgo.",
-        "avgOdds": 1.49,
-        "expectedWinRate": "64.8%",
-        "combinedEv": "-3.3%",
+        "description": "3 Selecciones multideporte de élite para el Jueves 17 de Diciembre. Cada acierto cobra por separado amortizando el riesgo.",
+        "avgOdds": 1.39,
+        "expectedWinRate": "70.4%",
+        "combinedEv": "-2.5%",
         "recommendedStake": "1.0% por selección (Flat Staking)",
         "riskLevel": "MÍNIMO",
         "picks": [
@@ -477,109 +475,109 @@
             "sourceName": "ESPN / DraftKings",
             "sport": "Football",
             "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
-            "match": "Castellón vs. Albacete",
-            "tournament": "Copa del Rey (12:00 CST)",
-            "selection": "Castellón Ganador Directo (1)",
-            "odds": 1.56,
-            "confidencePct": 63,
-            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -180 → @ 1.56; prob. de mercado sin margen 61%; forma últimos 5 Castellón WWWWD vs Albacete DDWWL; goles esperados (Poisson) 2.93; Últimos 5: Castellón (12 anotados / 1 recibidos goles) vs Albacete (9 anotados / 5 recibidos); prob. modelo 63%; EV -1.8%.",
-            "markets": [
-              {
-                "type": "ML",
-                "side": "home"
-              }
-            ],
-            "espnEventId": "401938088",
-            "espnLeague": "esp.copa_del_rey",
-            "kickoffLocal": "2026-12-16 12:00",
-            "oddsEstimated": false,
-            "verified": true,
-            "stadium": "Nou Estadi Castalia",
-            "singleReturn": 156.0,
-            "safeSelection": "Castellón Doble Oportunidad (1X)",
-            "safeOdds": 1.15
-          },
-          {
-            "sourceName": "NBA Second Spectrum",
-            "sport": "Basketball",
-            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
-            "match": "New Orleans Pelicans vs. New York Knicks",
-            "tournament": "NBA 2026-27 (19:00 CST)",
-            "selection": "New York Knicks Ganador Directo (Moneyline)",
-            "odds": 1.41,
-            "confidencePct": 68,
-            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -242 → @ 1.41; prob. de mercado sin margen 68%; forma últimos 5 New Orleans Pelicans — vs New York Knicks —; Predictor Oficial ESPN: New Orleans Pelicans 24.8% vs New York Knicks 75.2%; Últimos 5: New Orleans Pelicans (467 anotados / 470 recibidos pts) vs New York Knicks (540 anotados / 543 recibidos); prob. modelo 68%; EV -4.0%.",
+            "match": "Inter D'Escaldes vs. AGF",
+            "tournament": "UEFA Conference League (14:00 CST)",
+            "selection": "AGF Ganador Directo (2)",
+            "odds": 1.34,
+            "confidencePct": 75,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -290 → @ 1.34; prob. de mercado sin margen 71%; forma últimos 5 Inter D'Escaldes LWLLL vs AGF WDWWW; goles esperados (Poisson) 3.26; Últimos 5: Inter D'Escaldes (5 anotados / 11 recibidos goles) vs AGF (12 anotados / 4 recibidos); prob. modelo 75%; EV +0.6%.",
             "markets": [
               {
                 "type": "ML",
                 "side": "away"
               }
             ],
-            "espnEventId": "401910126",
-            "espnLeague": "basketball/nba",
-            "kickoffLocal": "2026-12-16 19:00",
+            "espnEventId": "401915619",
+            "espnLeague": "uefa.europa.conf",
+            "kickoffLocal": "2026-12-17 14:00",
             "oddsEstimated": false,
             "verified": true,
-            "stadium": "Smoothie King Center",
-            "singleReturn": 141.0,
-            "safeSelection": "New York Knicks Ganador Directo (Moneyline)",
-            "safeOdds": 1.41
+            "stadium": "Estadi de la FAF d'Encamp",
+            "singleReturn": 134.0,
+            "safeSelection": "Menos de 4.5 Goles Totales (Under 4.5)",
+            "safeOdds": 1.24
           },
           {
             "sourceName": "NBA Second Spectrum",
             "sport": "Basketball",
             "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
-            "match": "Detroit Pistons vs. Phoenix Suns",
+            "match": "Philadelphia 76ers vs. Dallas Mavericks",
             "tournament": "NBA 2026-27 (18:00 CST)",
-            "selection": "Detroit Pistons Ganador Directo (Moneyline)",
-            "odds": 1.51,
-            "confidencePct": 63,
-            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -195 → @ 1.51; prob. de mercado sin margen 63%; forma últimos 5 Detroit Pistons — vs Phoenix Suns —; Predictor Oficial ESPN: Detroit Pistons 65.0% vs Phoenix Suns 35.0%; Últimos 5: Detroit Pistons (524 anotados / 529 recibidos pts) vs Phoenix Suns (573 anotados / 582 recibidos); prob. modelo 63%; EV -4.0%.",
+            "selection": "Philadelphia 76ers Ganador Directo (Moneyline)",
+            "odds": 1.28,
+            "confidencePct": 75,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -353 → @ 1.28; prob. de mercado sin margen 75%; forma últimos 5 Philadelphia 76ers — vs Dallas Mavericks —; Predictor Oficial ESPN: Philadelphia 76ers 70.0% vs Dallas Mavericks 30.0%; Últimos 5: Philadelphia 76ers (511 anotados / 571 recibidos pts) vs Dallas Mavericks (590 anotados / 550 recibidos); prob. modelo 75%; EV -4.0%.",
             "markets": [
               {
                 "type": "ML",
                 "side": "home"
               }
             ],
-            "espnEventId": "401910119",
+            "espnEventId": "401910131",
             "espnLeague": "basketball/nba",
-            "kickoffLocal": "2026-12-16 18:00",
+            "kickoffLocal": "2026-12-17 18:00",
             "oddsEstimated": false,
             "verified": true,
-            "stadium": "Little Caesars Arena",
-            "singleReturn": 151.0,
-            "safeSelection": "Detroit Pistons Ganador Directo (Moneyline)",
-            "safeOdds": 1.51
+            "stadium": "Xfinity Mobile Arena",
+            "singleReturn": 128.0,
+            "safeSelection": "Philadelphia 76ers Ganador Directo (Moneyline)",
+            "safeOdds": 1.28
+          },
+          {
+            "sourceName": "NBA Second Spectrum",
+            "sport": "Basketball",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "match": "Denver Nuggets vs. Atlanta Hawks",
+            "tournament": "NBA 2026-27 (20:00 CST)",
+            "selection": "Denver Nuggets Ganador Directo (Moneyline)",
+            "odds": 1.56,
+            "confidencePct": 61,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -178 → @ 1.56; prob. de mercado sin margen 61%; forma últimos 5 Denver Nuggets — vs Atlanta Hawks —; Predictor Oficial ESPN: Denver Nuggets 56.2% vs Atlanta Hawks 43.8%; Últimos 5: Denver Nuggets (592 anotados / 597 recibidos pts) vs Atlanta Hawks (550 anotados / 574 recibidos); prob. modelo 61%; EV -4.0%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "home"
+              }
+            ],
+            "espnEventId": "401910132",
+            "espnLeague": "basketball/nba",
+            "kickoffLocal": "2026-12-17 20:00",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Ball Arena",
+            "singleReturn": 156.0,
+            "safeSelection": "Denver Nuggets Ganador Directo (Moneyline)",
+            "safeOdds": 1.56
           }
         ],
         "real_life_example": {
           "bookie_steps": [
             "Abre tu casa de apuestas (Caliente, Bet365, Betano, DraftKings, etc.).",
-            "Coloca 3 apuestas SIMPLES independientes: Castellón vs. Albacete, New Orleans Pelicans vs. New York Knicks y Detroit Pistons vs. Phoenix Suns.",
+            "Coloca 3 apuestas SIMPLES independientes: Inter D'Escaldes vs. AGF, Philadelphia 76ers vs. Dallas Mavericks y Denver Nuggets vs. Atlanta Hawks.",
             "Apuesta el mismo monto en cada una (ej. $100)."
           ],
           "winning_scenario": {
             "title": "¿Cómo se cobra con las Simples Híbridas?",
             "match_examples": [
               {
-                "match": "Castellón vs. Albacete",
-                "min_result": "Castellón Ganador Directo (1)",
+                "match": "Inter D'Escaldes vs. AGF",
+                "min_result": "AGF Ganador Directo (2)",
+                "explanation": "Cobras $134.00."
+              },
+              {
+                "match": "Philadelphia 76ers vs. Dallas Mavericks",
+                "min_result": "Philadelphia 76ers Ganador Directo (Moneyline)",
+                "explanation": "Cobras $128.00."
+              },
+              {
+                "match": "Denver Nuggets vs. Atlanta Hawks",
+                "min_result": "Denver Nuggets Ganador Directo (Moneyline)",
                 "explanation": "Cobras $156.00."
-              },
-              {
-                "match": "New Orleans Pelicans vs. New York Knicks",
-                "min_result": "New York Knicks Ganador Directo (Moneyline)",
-                "explanation": "Cobras $141.00."
-              },
-              {
-                "match": "Detroit Pistons vs. Phoenix Suns",
-                "min_result": "Detroit Pistons Ganador Directo (Moneyline)",
-                "explanation": "Cobras $151.00."
               }
             ],
-            "payout_example": "Con 2 aciertos de 3 aseguras ganancia neta. Con pleno cobras $448.00."
+            "payout_example": "Con 2 aciertos de 3 aseguras ganancia neta. Con pleno cobras $418.00."
           },
-          "copy_text": "👑 BLACK ROYAL — SIMPLES HÍBRIDAS (16 DICIEMBRE)\n1. Castellón vs. Albacete: Castellón Ganador Directo (1) @ 1.56\n2. New Orleans Pelicans vs. New York Knicks: New York Knicks Ganador Directo (Moneyline) @ 1.41\n3. Detroit Pistons vs. Phoenix Suns: Detroit Pistons Ganador Directo (Moneyline) @ 1.51"
+          "copy_text": "👑 BLACK ROYAL — SIMPLES HÍBRIDAS (17 DICIEMBRE)\n1. Inter D'Escaldes vs. AGF: AGF Ganador Directo (2) @ 1.34\n2. Philadelphia 76ers vs. Dallas Mavericks: Philadelphia 76ers Ganador Directo (Moneyline) @ 1.28\n3. Denver Nuggets vs. Atlanta Hawks: Denver Nuggets Ganador Directo (Moneyline) @ 1.56"
         }
       },
       "modo_b_sistema": {
@@ -591,8 +589,8 @@
         "tagColor": "cyan",
         "description": "4 combinadas automáticas (3 Dobles + 1 Triple) combinando Fútbol y deportes americanos. Si 1 falla, ¡cobras la doble correspondiente!",
         "totalCombinations": "4 Apuestas (3 Dobles + 1 Triple)",
-        "expectedWinRate": "71.6%",
-        "combinedEv": "-7.3%",
+        "expectedWinRate": "79.1%",
+        "combinedEv": "-5.9%",
         "recommendedStake": "$25 por combinación ($100 total)",
         "riskLevel": "BAJO",
         "picks": [
@@ -600,43 +598,21 @@
             "sourceName": "ESPN / DraftKings",
             "sport": "Football",
             "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
-            "match": "Castellón vs. Albacete",
-            "tournament": "Copa del Rey (12:00 CST)",
-            "selection": "Castellón Ganador Directo (1)",
-            "odds": 1.56,
-            "confidencePct": 63,
-            "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -180 → @ 1.56; prob. de mercado sin margen 61%; forma últimos 5 Castellón WWWWD vs Albacete DDWWL; goles esperados (Poisson) 2.93; Últimos 5: Castellón (12 anotados / 1 recibidos goles) vs Albacete (9 anotados / 5 recibidos); prob. modelo 63%; EV -1.8%.",
-            "markets": [
-              {
-                "type": "ML",
-                "side": "home"
-              }
-            ],
-            "espnEventId": "401938088",
-            "espnLeague": "esp.copa_del_rey",
-            "kickoffLocal": "2026-12-16 12:00",
-            "oddsEstimated": false,
-            "verified": true
-          },
-          {
-            "sourceName": "NBA Second Spectrum",
-            "sport": "Basketball",
-            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
-            "match": "New Orleans Pelicans vs. New York Knicks",
-            "tournament": "NBA 2026-27 (19:00 CST)",
-            "selection": "New York Knicks Ganador Directo (Moneyline)",
-            "odds": 1.41,
-            "confidencePct": 68,
-            "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -242 → @ 1.41; prob. de mercado sin margen 68%; forma últimos 5 New Orleans Pelicans — vs New York Knicks —; Predictor Oficial ESPN: New Orleans Pelicans 24.8% vs New York Knicks 75.2%; Últimos 5: New Orleans Pelicans (467 anotados / 470 recibidos pts) vs New York Knicks (540 anotados / 543 recibidos); prob. modelo 68%; EV -4.0%.",
+            "match": "Inter D'Escaldes vs. AGF",
+            "tournament": "UEFA Conference League (14:00 CST)",
+            "selection": "AGF Ganador Directo (2)",
+            "odds": 1.34,
+            "confidencePct": 75,
+            "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -290 → @ 1.34; prob. de mercado sin margen 71%; forma últimos 5 Inter D'Escaldes LWLLL vs AGF WDWWW; goles esperados (Poisson) 3.26; Últimos 5: Inter D'Escaldes (5 anotados / 11 recibidos goles) vs AGF (12 anotados / 4 recibidos); prob. modelo 75%; EV +0.6%.",
             "markets": [
               {
                 "type": "ML",
                 "side": "away"
               }
             ],
-            "espnEventId": "401910126",
-            "espnLeague": "basketball/nba",
-            "kickoffLocal": "2026-12-16 19:00",
+            "espnEventId": "401915619",
+            "espnLeague": "uefa.europa.conf",
+            "kickoffLocal": "2026-12-17 14:00",
             "oddsEstimated": false,
             "verified": true
           },
@@ -644,45 +620,67 @@
             "sourceName": "NBA Second Spectrum",
             "sport": "Basketball",
             "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
-            "match": "Detroit Pistons vs. Phoenix Suns",
+            "match": "Philadelphia 76ers vs. Dallas Mavericks",
             "tournament": "NBA 2026-27 (18:00 CST)",
-            "selection": "Detroit Pistons Ganador Directo (Moneyline)",
-            "odds": 1.51,
-            "confidencePct": 63,
-            "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -195 → @ 1.51; prob. de mercado sin margen 63%; forma últimos 5 Detroit Pistons — vs Phoenix Suns —; Predictor Oficial ESPN: Detroit Pistons 65.0% vs Phoenix Suns 35.0%; Últimos 5: Detroit Pistons (524 anotados / 529 recibidos pts) vs Phoenix Suns (573 anotados / 582 recibidos); prob. modelo 63%; EV -4.0%.",
+            "selection": "Philadelphia 76ers Ganador Directo (Moneyline)",
+            "odds": 1.28,
+            "confidencePct": 75,
+            "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -353 → @ 1.28; prob. de mercado sin margen 75%; forma últimos 5 Philadelphia 76ers — vs Dallas Mavericks —; Predictor Oficial ESPN: Philadelphia 76ers 70.0% vs Dallas Mavericks 30.0%; Últimos 5: Philadelphia 76ers (511 anotados / 571 recibidos pts) vs Dallas Mavericks (590 anotados / 550 recibidos); prob. modelo 75%; EV -4.0%.",
             "markets": [
               {
                 "type": "ML",
                 "side": "home"
               }
             ],
-            "espnEventId": "401910119",
+            "espnEventId": "401910131",
             "espnLeague": "basketball/nba",
-            "kickoffLocal": "2026-12-16 18:00",
+            "kickoffLocal": "2026-12-17 18:00",
+            "oddsEstimated": false,
+            "verified": true
+          },
+          {
+            "sourceName": "NBA Second Spectrum",
+            "sport": "Basketball",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "match": "Denver Nuggets vs. Atlanta Hawks",
+            "tournament": "NBA 2026-27 (20:00 CST)",
+            "selection": "Denver Nuggets Ganador Directo (Moneyline)",
+            "odds": 1.56,
+            "confidencePct": 61,
+            "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -178 → @ 1.56; prob. de mercado sin margen 61%; forma últimos 5 Denver Nuggets — vs Atlanta Hawks —; Predictor Oficial ESPN: Denver Nuggets 56.2% vs Atlanta Hawks 43.8%; Últimos 5: Denver Nuggets (592 anotados / 597 recibidos pts) vs Atlanta Hawks (550 anotados / 574 recibidos); prob. modelo 61%; EV -4.0%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "home"
+              }
+            ],
+            "espnEventId": "401910132",
+            "espnLeague": "basketball/nba",
+            "kickoffLocal": "2026-12-17 20:00",
             "oddsEstimated": false,
             "verified": true
           }
         ],
         "combinations": [
           {
-            "name": "Doble 1 (Castellón + New Orleans Pelicans)",
-            "odds": 2.2,
-            "formula": "1.56 × 1.41"
+            "name": "Doble 1 (Inter D'Escaldes + Philadelphia 76ers)",
+            "odds": 1.72,
+            "formula": "1.34 × 1.28"
           },
           {
-            "name": "Doble 2 (Castellón + Detroit Pistons)",
-            "odds": 2.36,
-            "formula": "1.56 × 1.51"
+            "name": "Doble 2 (Inter D'Escaldes + Denver Nuggets)",
+            "odds": 2.09,
+            "formula": "1.34 × 1.56"
           },
           {
-            "name": "Doble 3 (New Orleans Pelicans + Detroit Pistons)",
-            "odds": 2.13,
-            "formula": "1.41 × 1.51"
+            "name": "Doble 3 (Philadelphia 76ers + Denver Nuggets)",
+            "odds": 2.0,
+            "formula": "1.28 × 1.56"
           },
           {
             "name": "Triple (Pleno Multideporte)",
-            "odds": 3.32,
-            "formula": "1.56 × 1.41 × 1.51"
+            "odds": 2.68,
+            "formula": "1.34 × 1.28 × 1.56"
           }
         ],
         "real_life_example": {
@@ -695,33 +693,33 @@
             "title": "¿Cómo se cobra con el Sistema Híbrido?",
             "match_examples": [
               {
-                "match": "Escenario 2 de 3 (Castellón + New Orleans Pelicans)",
+                "match": "Escenario 2 de 3 (Inter D'Escaldes + Philadelphia 76ers)",
                 "min_result": "Ganan los 2 primeros",
-                "explanation": "Cobras Doble 1 (@ 2.2x): $55.00 amortizando."
+                "explanation": "Cobras Doble 1 (@ 1.72x): $43.00 amortizando."
               },
               {
                 "match": "Escenario Pleno 3 de 3",
                 "min_result": "Cumplen los 3",
-                "explanation": "Cobras las 3 Dobles + Triple: $250.25."
+                "explanation": "Cobras las 3 Dobles + Triple: $212.25."
               }
             ],
-            "payout_example": "Con $100 cobras hasta $250.25 si aciertan los 3, o amortizas si 1 falla."
+            "payout_example": "Con $100 cobras hasta $212.25 si aciertan los 3, o amortizas si 1 falla."
           },
-          "copy_text": "👑 BLACK ROYAL — SISTEMA 2/3 HÍBRIDO (16 DICIEMBRE)\n• Pick A: Castellón vs. Albacete (Castellón Ganador Directo (1)) @ 1.56\n• Pick B: New Orleans Pelicans vs. New York Knicks (New York Knicks Ganador Directo (Moneyline)) @ 1.41\n• Pick C: Detroit Pistons vs. Phoenix Suns (Detroit Pistons Ganador Directo (Moneyline)) @ 1.51"
+          "copy_text": "👑 BLACK ROYAL — SISTEMA 2/3 HÍBRIDO (17 DICIEMBRE)\n• Pick A: Inter D'Escaldes vs. AGF (AGF Ganador Directo (2)) @ 1.34\n• Pick B: Philadelphia 76ers vs. Dallas Mavericks (Philadelphia 76ers Ganador Directo (Moneyline)) @ 1.28\n• Pick C: Denver Nuggets vs. Atlanta Hawks (Denver Nuggets Ganador Directo (Moneyline)) @ 1.56"
         }
       },
       "modo_c_banker": {
         "id": "STRATEGY-HYBRID-C",
-        "modeName": "Modo C: Doble Banker Híbrida (Duplicador @ 1.62x)",
-        "modeShort": "Modo C: Doble Banker Híbrida (@ 1.62x)",
+        "modeName": "Modo C: Doble Banker Híbrida (Duplicador @ 1.59x)",
+        "modeShort": "Modo C: Doble Banker Híbrida (@ 1.59x)",
         "badge": "DUPLICADOR HÍBRIDO",
         "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
         "tagColor": "amber",
-        "description": "Combinada estricta de solo 2 eventos de altísima certeza: Castellón vs. Albacete y New Orleans Pelicans vs. New York Knicks.",
-        "totalOdds": 1.62,
+        "description": "Combinada estricta de solo 2 eventos de altísima certeza: Inter D'Escaldes vs. AGF y Philadelphia 76ers vs. Dallas Mavericks.",
+        "totalOdds": 1.59,
         "fairOdds": 1.74,
-        "expectedWinRate": "57.5%",
-        "combinedEv": "-6.8%",
+        "expectedWinRate": "57.6%",
+        "combinedEv": "-8.4%",
         "recommendedStake": "2.5% – 3.0% Bankroll",
         "riskLevel": "BAJO",
         "picks": [
@@ -729,74 +727,75 @@
             "sourceName": "ESPN / DraftKings",
             "sport": "Football",
             "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
-            "match": "Castellón vs. Albacete",
-            "tournament": "Copa del Rey (12:00 CST)",
-            "selection": "Castellón Doble Oportunidad (1X)",
-            "odds": 1.15,
-            "confidencePct": 85,
-            "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.15; prob. de mercado sin margen 83%; forma últimos 5 Castellón WWWWD vs Albacete DDWWL; goles esperados (Poisson) 2.93; Últimos 5: Castellón (12 anotados / 1 recibidos goles) vs Albacete (9 anotados / 5 recibidos); prob. modelo 85%; EV -2.6%.",
+            "match": "Inter D'Escaldes vs. AGF",
+            "tournament": "UEFA Conference League (14:00 CST)",
+            "selection": "Menos de 4.5 Goles Totales (Under 4.5)",
+            "odds": 1.24,
+            "confidencePct": 77,
+            "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.24; prob. de mercado sin margen 77%; forma últimos 5 Inter D'Escaldes LWLLL vs AGF WDWWW; goles esperados (Poisson) 3.26; Últimos 5: Inter D'Escaldes (5 anotados / 11 recibidos goles) vs AGF (12 anotados / 4 recibidos); prob. modelo 77%; EV -4.8%.",
             "markets": [
               {
-                "type": "DC",
-                "side": "1X"
+                "type": "TOTAL",
+                "side": "under",
+                "line": 4.5
               }
             ],
-            "espnEventId": "401938088",
-            "espnLeague": "esp.copa_del_rey",
-            "kickoffLocal": "2026-12-16 12:00",
+            "espnEventId": "401915619",
+            "espnLeague": "uefa.europa.conf",
+            "kickoffLocal": "2026-12-17 14:00",
             "oddsEstimated": true,
             "verified": true,
-            "stadium": "Nou Estadi Castalia",
-            "singleReturn": 115.0
+            "stadium": "Estadi de la FAF d'Encamp",
+            "singleReturn": 124.0
           },
           {
             "sourceName": "NBA Second Spectrum",
             "sport": "Basketball",
             "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
-            "match": "New Orleans Pelicans vs. New York Knicks",
-            "tournament": "NBA 2026-27 (19:00 CST)",
-            "selection": "New York Knicks Ganador Directo (Moneyline)",
-            "odds": 1.41,
-            "confidencePct": 68,
-            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -242 → @ 1.41; prob. de mercado sin margen 68%; forma últimos 5 New Orleans Pelicans — vs New York Knicks —; Predictor Oficial ESPN: New Orleans Pelicans 24.8% vs New York Knicks 75.2%; Últimos 5: New Orleans Pelicans (467 anotados / 470 recibidos pts) vs New York Knicks (540 anotados / 543 recibidos); prob. modelo 68%; EV -4.0%.",
+            "match": "Philadelphia 76ers vs. Dallas Mavericks",
+            "tournament": "NBA 2026-27 (18:00 CST)",
+            "selection": "Philadelphia 76ers Ganador Directo (Moneyline)",
+            "odds": 1.28,
+            "confidencePct": 75,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -353 → @ 1.28; prob. de mercado sin margen 75%; forma últimos 5 Philadelphia 76ers — vs Dallas Mavericks —; Predictor Oficial ESPN: Philadelphia 76ers 70.0% vs Dallas Mavericks 30.0%; Últimos 5: Philadelphia 76ers (511 anotados / 571 recibidos pts) vs Dallas Mavericks (590 anotados / 550 recibidos); prob. modelo 75%; EV -4.0%.",
             "markets": [
               {
                 "type": "ML",
-                "side": "away"
+                "side": "home"
               }
             ],
-            "espnEventId": "401910126",
+            "espnEventId": "401910131",
             "espnLeague": "basketball/nba",
-            "kickoffLocal": "2026-12-16 19:00",
+            "kickoffLocal": "2026-12-17 18:00",
             "oddsEstimated": false,
             "verified": true,
-            "stadium": "Smoothie King Center",
-            "singleReturn": 141.0
+            "stadium": "Xfinity Mobile Arena",
+            "singleReturn": 128.0
           }
         ],
         "real_life_example": {
           "bookie_steps": [
             "Abre tu casa de apuestas.",
-            "Selecciona: Castellón vs. Albacete y New Orleans Pelicans vs. New York Knicks.",
-            "Coloca Parlay / Combinada @ 1.62x."
+            "Selecciona: Inter D'Escaldes vs. AGF y Philadelphia 76ers vs. Dallas Mavericks.",
+            "Coloca Parlay / Combinada @ 1.59x."
           ],
           "winning_scenario": {
             "title": "¿Cómo se gana con la Doble Banker Híbrida?",
             "match_examples": [
               {
-                "match": "Castellón vs. Albacete",
-                "min_result": "Castellón Doble Oportunidad (1X)",
-                "explanation": "Probabilidad modelo 85%."
+                "match": "Inter D'Escaldes vs. AGF",
+                "min_result": "Menos de 4.5 Goles Totales (Under 4.5)",
+                "explanation": "Probabilidad modelo 77%."
               },
               {
-                "match": "New Orleans Pelicans vs. New York Knicks",
-                "min_result": "New York Knicks Ganador Directo (Moneyline)",
-                "explanation": "Probabilidad modelo 68%."
+                "match": "Philadelphia 76ers vs. Dallas Mavericks",
+                "min_result": "Philadelphia 76ers Ganador Directo (Moneyline)",
+                "explanation": "Probabilidad modelo 75%."
               }
             ],
-            "payout_example": "Si ambos cumplen, con $100 cobras $162.00."
+            "payout_example": "Si ambos cumplen, con $100 cobras $159.00."
           },
-          "copy_text": "👑 BLACK ROYAL — DOBLE BANKER HÍBRIDA (16 DICIEMBRE)\n1. Castellón vs. Albacete (Castellón Doble Oportunidad (1X)) @ 1.15\n2. New Orleans Pelicans vs. New York Knicks (New York Knicks Ganador Directo (Moneyline)) @ 1.41"
+          "copy_text": "👑 BLACK ROYAL — DOBLE BANKER HÍBRIDA (17 DICIEMBRE)\n1. Inter D'Escaldes vs. AGF (Menos de 4.5 Goles Totales (Under 4.5)) @ 1.24\n2. Philadelphia 76ers vs. Dallas Mavericks (Philadelphia 76ers Ganador Directo (Moneyline)) @ 1.28"
         }
       }
     }
