@@ -60050,7 +60050,7 @@
     "2026-12-17": {
       "date": "2026-12-17",
       "saved_at": "2026-12-17 12:44:32",
-      "status": "PENDING_EVALUATION",
+      "status": "EVALUATED",
       "strategies": {
         "modo_a_simples": {
           "id": "STRATEGY-MODO-A",
@@ -60167,7 +60167,8 @@
               "payout_example": "Con $100 por selección: los 3 aciertos pagan $398.00."
             },
             "copy_text": "👑 BLACK ROYAL — MODO A: SIMPLES (17 DICIEMBRE)\n1. ⚽ Kauno Zalgiris vs. SC Freiburg: SC Freiburg Ganador Directo (2) @ 1.17\n2. ⚽ Inter D'Escaldes vs. AGF: AGF Ganador Directo (2) @ 1.34\n3. ⚽ Granada vs. Athletic Club: Athletic Club Ganador Directo (2) @ 1.47"
-          }
+          },
+          "status": "PARTIAL"
         },
         "modo_b_sistema": {
           "id": "STRATEGY-MODO-B",
@@ -60300,7 +60301,8 @@
               "payout_example": "Con $100 cobras hasta $189.00 si aciertan los 3."
             },
             "copy_text": "👑 BLACK ROYAL — MODO B: SISTEMA 2/3 (17 DICIEMBRE)\n• Pick A: ⚽ Kauno Zalgiris vs. SC Freiburg (SC Freiburg Ganador Directo (2)) @ 1.17\n• Pick B: ⚽ Inter D'Escaldes vs. AGF (AGF Ganador Directo (2)) @ 1.34\n• Pick C: ⚽ Granada vs. Athletic Club (Athletic Club Ganador Directo (2)) @ 1.47"
-          }
+          },
+          "status": "PARTIAL"
         },
         "modo_c_banker": {
           "id": "STRATEGY-MODO-C",
@@ -60399,15 +60401,21 @@
               "payout_example": "Si ambas se cumplen, con $100 cobras $161.00 (+$61.00 neto)."
             },
             "copy_text": "👑 BLACK ROYAL — MODO C: DOBLE BANKER (17 DICIEMBRE)\n1. ⚽ Kauno Zalgiris vs. SC Freiburg (SC Freiburg Doble Oportunidad (X2) + Más 1.5 Goles Totales) @ 1.26\n2. ⚽ Inter D'Escaldes vs. AGF (AGF Doble Oportunidad (X2) + Más 1.5 Goles Totales) @ 1.28"
-          }
+          },
+          "status": "LOST"
         }
       },
       "metrics": {
         "totalModes": 3,
         "simulatedTotalStake": 500.0,
-        "evaluated": false,
-        "netPnL": 0.0,
-        "roiPct": "0.0%"
+        "evaluated": true,
+        "netPnL": -193.0,
+        "roiPct": "-38.6%",
+        "wonModes": 0,
+        "simulatedTotalReturn": 307.0,
+        "winRate": "60.0% de selecciones (3/5) | Modo A $264.00 (2/3) + Modo B $43.00 + Modo C $0.00",
+        "evaluatedAt": "2026-12-18 12:29:37",
+        "auditSource": "ESPN API (marcadores oficiales) — liquidación automática pronostico_diario.py"
       },
       "has_hybrid_edition": true,
       "hybrid_edition": {
@@ -60623,7 +60631,8 @@
                 "payout_example": "Con 2 aciertos de 3 aseguras ganancia neta. Con pleno cobras $418.00."
               },
               "copy_text": "👑 BLACK ROYAL — SIMPLES HÍBRIDAS (17 DICIEMBRE)\n1. Inter D'Escaldes vs. AGF: AGF Ganador Directo (2) @ 1.34\n2. Philadelphia 76ers vs. Dallas Mavericks: Philadelphia 76ers Ganador Directo (Moneyline) @ 1.28\n3. Denver Nuggets vs. Atlanta Hawks: Denver Nuggets Ganador Directo (Moneyline) @ 1.56"
-            }
+            },
+            "status": "PARTIAL"
           },
           "modo_b_sistema": {
             "id": "STRATEGY-HYBRID-B",
@@ -60751,7 +60760,8 @@
                 "payout_example": "Con $100 cobras hasta $212.25 si aciertan los 3, o amortizas si 1 falla."
               },
               "copy_text": "👑 BLACK ROYAL — SISTEMA 2/3 HÍBRIDO (17 DICIEMBRE)\n• Pick A: Inter D'Escaldes vs. AGF (AGF Ganador Directo (2)) @ 1.34\n• Pick B: Philadelphia 76ers vs. Dallas Mavericks (Philadelphia 76ers Ganador Directo (Moneyline)) @ 1.28\n• Pick C: Denver Nuggets vs. Atlanta Hawks (Denver Nuggets Ganador Directo (Moneyline)) @ 1.56"
-            }
+            },
+            "status": "LOST"
           },
           "modo_c_banker": {
             "id": "STRATEGY-HYBRID-C",
@@ -60841,6 +60851,830 @@
                 "payout_example": "Si ambos cumplen, con $100 cobras $159.00."
               },
               "copy_text": "👑 BLACK ROYAL — DOBLE BANKER HÍBRIDA (17 DICIEMBRE)\n1. Inter D'Escaldes vs. AGF (Menos de 4.5 Goles Totales (Under 4.5)) @ 1.24\n2. Philadelphia 76ers vs. Dallas Mavericks (Philadelphia 76ers Ganador Directo (Moneyline)) @ 1.28"
+            },
+            "status": "WON"
+          }
+        },
+        "metrics": {
+          "totalModes": 3,
+          "wonModes": 1,
+          "simulatedTotalStake": 500.0,
+          "simulatedTotalReturn": 286.72,
+          "netPnL": -213.28,
+          "roiPct": "-42.7%",
+          "winRate": "50.0% de selecciones (2/4) | Modo A $128.00 (1/3) + Modo B $0.00 + Modo C $158.72",
+          "evaluated": true,
+          "evaluatedAt": "2026-12-18 12:29:37",
+          "auditSource": "ESPN API (marcadores oficiales) — liquidación automática pronostico_diario.py"
+        }
+      },
+      "match_results": {
+        "Kauno Zalgiris vs. SC Freiburg": "0-3 — SC Freiburg Ganador Directo (2) ✅ | SC Freiburg Doble Oportunidad (X2) + Más 1.5 Goles Totales ✅",
+        "Inter D'Escaldes vs. AGF": "0-0 — AGF Ganador Directo (2) ❌ | AGF Doble Oportunidad (X2) + Más 1.5 Goles Totales ❌",
+        "Granada vs. Athletic Club": "0-6 — Athletic Club Ganador Directo (2) ✅",
+        "Philadelphia 76ers vs. Dallas Mavericks": "111-108 — Philadelphia 76ers Ganador Directo (Moneyline) ✅",
+        "Denver Nuggets vs. Atlanta Hawks": "115-122 — Denver Nuggets Ganador Directo (Moneyline) ❌"
+      },
+      "evaluatedAt": "2026-12-18 12:29:37"
+    },
+    "2026-12-18": {
+      "date": "2026-12-18",
+      "saved_at": "2026-12-18 12:29:38",
+      "status": "PENDING_EVALUATION",
+      "strategies": {
+        "modo_a_simples": {
+          "id": "STRATEGY-MODO-A",
+          "modeName": "Modo A: Apuestas Simples de Valor (100% Fútbol)",
+          "modeShort": "Modo A: Simples Fútbol (71.1% prob. media)",
+          "badge": "MAYOR PROBABILIDAD",
+          "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+          "tagColor": "emerald",
+          "description": "3 selecciones con cuotas reales DraftKings para el Viernes 18 de Diciembre (Bundesliga, MLS, Serie A). Cada acierto cobra por separado.",
+          "avgOdds": 1.34,
+          "expectedWinRate": "71.1%",
+          "combinedEv": "-5.5%",
+          "recommendedStake": "1.0% por selección (Flat Staking)",
+          "riskLevel": "BAJO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "Lecce vs. Internazionale",
+              "tournament": "Serie A (13:45 CST)",
+              "selection": "Internazionale Ganador Directo (2)",
+              "odds": 1.26,
+              "confidencePct": 76,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -390 → @ 1.26; prob. de mercado sin margen 74%; forma últimos 5 Lecce LWLLD vs Internazionale DLDWW; goles esperados (Poisson) 3.34; Últimos 5: Lecce (3 anotados / 7 recibidos goles) vs Internazionale (13 anotados / 9 recibidos); prob. modelo 76%; EV -5.0%.",
+              "markets": [
+                {
+                  "type": "ML",
+                  "side": "away"
+                }
+              ],
+              "espnEventId": "401874996",
+              "espnLeague": "ita.1",
+              "kickoffLocal": "2026-12-18 13:45",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "Via Del Mare",
+              "singleReturn": 126.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "Bayern Munich vs. Werder Bremen",
+              "tournament": "Bundesliga (13:30 CST)",
+              "selection": "Bayern Munich Ganador Directo (1)",
+              "odds": 1.26,
+              "confidencePct": 75,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -390 → @ 1.26; prob. de mercado sin margen 74%; forma últimos 5 Bayern Munich LLWWD vs Werder Bremen LLDWL; goles esperados (Poisson) 4.07; Últimos 5: Bayern Munich (11 anotados / 9 recibidos goles) vs Werder Bremen (8 anotados / 9 recibidos); prob. modelo 75%; EV -5.9%.",
+              "markets": [
+                {
+                  "type": "ML",
+                  "side": "home"
+                }
+              ],
+              "espnEventId": "401884700",
+              "espnLeague": "ger.1",
+              "kickoffLocal": "2026-12-18 13:30",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "Allianz Arena",
+              "singleReturn": 126.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+              "match": "Vancouver Whitecaps vs. New England Revolution",
+              "tournament": "MLS (20:00 CST)",
+              "selection": "Vancouver Whitecaps Ganador Directo (1)",
+              "odds": 1.5,
+              "confidencePct": 63,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -200 → @ 1.50; prob. de mercado sin margen 62%; forma últimos 5 Vancouver Whitecaps WWWWW vs New England Revolution WWWLW; goles esperados (Poisson) 2.94; Últimos 5: Vancouver Whitecaps (11 anotados / 2 recibidos goles) vs New England Revolution (8 anotados / 3 recibidos); prob. modelo 63%; EV -5.7%.",
+              "markets": [
+                {
+                  "type": "ML",
+                  "side": "home"
+                }
+              ],
+              "espnEventId": "401938809",
+              "espnLeague": "usa.1",
+              "kickoffLocal": "2026-12-18 20:00",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "BC Place",
+              "singleReturn": 150.0
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Abre tu casa de apuestas (Caliente, Bet365, Betano, DraftKings, etc.).",
+              "Busca cada partido y coloca una apuesta SIMPLE independiente en cada selección.",
+              "Apuesta el mismo monto en cada una (ej. $100)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se cobra con las Simples?",
+              "match_examples": [
+                {
+                  "match": "Lecce vs. Internazionale",
+                  "min_result": "Internazionale Ganador Directo (2)",
+                  "explanation": "Si se cumple cobras $126.00 (+$26.00 neto)."
+                },
+                {
+                  "match": "Bayern Munich vs. Werder Bremen",
+                  "min_result": "Bayern Munich Ganador Directo (1)",
+                  "explanation": "Si se cumple cobras $126.00 (+$26.00 neto)."
+                },
+                {
+                  "match": "Vancouver Whitecaps vs. New England Revolution",
+                  "min_result": "Vancouver Whitecaps Ganador Directo (1)",
+                  "explanation": "Si se cumple cobras $150.00 (+$50.00 neto)."
+                }
+              ],
+              "payout_example": "Con $100 por selección: los 3 aciertos pagan $402.00."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO A: SIMPLES (18 DICIEMBRE)\n1. ⚽ Lecce vs. Internazionale: Internazionale Ganador Directo (2) @ 1.26\n2. ⚽ Bayern Munich vs. Werder Bremen: Bayern Munich Ganador Directo (1) @ 1.26\n3. ⚽ Vancouver Whitecaps vs. New England Revolution: Vancouver Whitecaps Ganador Directo (1) @ 1.50"
+          }
+        },
+        "modo_b_sistema": {
+          "id": "STRATEGY-MODO-B",
+          "modeName": "Modo B: Sistema 2 de 3 (Trixie / Round Robin 100% Fútbol)",
+          "modeShort": "Modo B: Sistema 2/3 (Seguro contra 1 Fallo)",
+          "badge": "SEGURO CONTRA 1 FALLO",
+          "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+          "tagColor": "cyan",
+          "description": "4 combinadas automáticas (3 Dobles + 1 Triple) con las mismas 3 selecciones del Modo A.",
+          "totalCombinations": "4 Apuestas (3 Dobles + 1 Triple)",
+          "expectedWinRate": "80.1%",
+          "combinedEv": "-11.6%",
+          "recommendedStake": "$25 por combinación ($100 total)",
+          "riskLevel": "MEDIO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "Lecce vs. Internazionale",
+              "tournament": "Serie A (13:45 CST)",
+              "selection": "Internazionale Ganador Directo (2)",
+              "odds": 1.26,
+              "confidencePct": 76,
+              "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -390 → @ 1.26; prob. de mercado sin margen 74%; forma últimos 5 Lecce LWLLD vs Internazionale DLDWW; goles esperados (Poisson) 3.34; Últimos 5: Lecce (3 anotados / 7 recibidos goles) vs Internazionale (13 anotados / 9 recibidos); prob. modelo 76%; EV -5.0%.",
+              "markets": [
+                {
+                  "type": "ML",
+                  "side": "away"
+                }
+              ],
+              "espnEventId": "401874996",
+              "espnLeague": "ita.1",
+              "kickoffLocal": "2026-12-18 13:45",
+              "oddsEstimated": false,
+              "verified": true
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "Bayern Munich vs. Werder Bremen",
+              "tournament": "Bundesliga (13:30 CST)",
+              "selection": "Bayern Munich Ganador Directo (1)",
+              "odds": 1.26,
+              "confidencePct": 75,
+              "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -390 → @ 1.26; prob. de mercado sin margen 74%; forma últimos 5 Bayern Munich LLWWD vs Werder Bremen LLDWL; goles esperados (Poisson) 4.07; Últimos 5: Bayern Munich (11 anotados / 9 recibidos goles) vs Werder Bremen (8 anotados / 9 recibidos); prob. modelo 75%; EV -5.9%.",
+              "markets": [
+                {
+                  "type": "ML",
+                  "side": "home"
+                }
+              ],
+              "espnEventId": "401884700",
+              "espnLeague": "ger.1",
+              "kickoffLocal": "2026-12-18 13:30",
+              "oddsEstimated": false,
+              "verified": true
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+              "match": "Vancouver Whitecaps vs. New England Revolution",
+              "tournament": "MLS (20:00 CST)",
+              "selection": "Vancouver Whitecaps Ganador Directo (1)",
+              "odds": 1.5,
+              "confidencePct": 63,
+              "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -200 → @ 1.50; prob. de mercado sin margen 62%; forma últimos 5 Vancouver Whitecaps WWWWW vs New England Revolution WWWLW; goles esperados (Poisson) 2.94; Últimos 5: Vancouver Whitecaps (11 anotados / 2 recibidos goles) vs New England Revolution (8 anotados / 3 recibidos); prob. modelo 63%; EV -5.7%.",
+              "markets": [
+                {
+                  "type": "ML",
+                  "side": "home"
+                }
+              ],
+              "espnEventId": "401938809",
+              "espnLeague": "usa.1",
+              "kickoffLocal": "2026-12-18 20:00",
+              "oddsEstimated": false,
+              "verified": true
+            }
+          ],
+          "combinations": [
+            {
+              "name": "Doble 1 (⚽ Internazionale + ⚽ Bayern Munich)",
+              "odds": 1.59,
+              "formula": "1.26 × 1.26"
+            },
+            {
+              "name": "Doble 2 (⚽ Internazionale + ⚽ Vancouver Whitecaps)",
+              "odds": 1.89,
+              "formula": "1.26 × 1.5"
+            },
+            {
+              "name": "Doble 3 (⚽ Bayern Munich + ⚽ Vancouver Whitecaps)",
+              "odds": 1.89,
+              "formula": "1.26 × 1.5"
+            },
+            {
+              "name": "Triple (Pleno 3/3)",
+              "odds": 2.38,
+              "formula": "1.26 × 1.26 × 1.5"
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Agrega las 3 selecciones al cupón.",
+              "Elige 'Sistema' → 'Trixie' (3 dobles + 1 triple).",
+              "Apuesta $25 por línea ($100 total)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se cobra con el Sistema 2/3?",
+              "match_examples": [
+                {
+                  "match": "Escenario 2 de 3 (Internazionale + Bayern Munich)",
+                  "min_result": "Fallan solo el tercero",
+                  "explanation": "Cobras la Doble 1: $39.75."
+                },
+                {
+                  "match": "Escenario 2 de 3 (Internazionale + Vancouver Whitecaps)",
+                  "min_result": "Falla solo el segundo",
+                  "explanation": "Cobras la Doble 2: $47.25."
+                },
+                {
+                  "match": "Escenario Pleno 3 de 3",
+                  "min_result": "Aciertan los 3",
+                  "explanation": "Cobras $193.75."
+                }
+              ],
+              "payout_example": "Con $100 cobras hasta $193.75 si aciertan los 3."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO B: SISTEMA 2/3 (18 DICIEMBRE)\n• Pick A: ⚽ Lecce vs. Internazionale (Internazionale Ganador Directo (2)) @ 1.26\n• Pick B: ⚽ Bayern Munich vs. Werder Bremen (Bayern Munich Ganador Directo (1)) @ 1.26\n• Pick C: ⚽ Vancouver Whitecaps vs. New England Revolution (Vancouver Whitecaps Ganador Directo (1)) @ 1.50"
+          }
+        },
+        "modo_c_banker": {
+          "id": "STRATEGY-MODO-C",
+          "modeName": "Modo C: Doble Banker 100% Fútbol (2 Legs)",
+          "modeShort": "Modo C: Doble Banker (@ 1.37x)",
+          "badge": "BAJA VOLATILIDAD",
+          "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+          "tagColor": "amber",
+          "description": "Combinada de 2 piernas de alta probabilidad (Lecce vs. Internazionale y Bayern Munich vs. Werder Bremen).",
+          "totalOdds": 1.37,
+          "fairOdds": 1.59,
+          "expectedWinRate": "62.9%",
+          "combinedEv": "-13.8%",
+          "recommendedStake": "2.0% – 3.0% Bankroll",
+          "riskLevel": "BAJO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "Lecce vs. Internazionale",
+              "tournament": "Serie A (13:45 CST)",
+              "selection": "Internazionale Doble Oportunidad (X2) + Más 1.5 Goles Totales",
+              "odds": 1.21,
+              "confidencePct": 77,
+              "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.21; prob. de mercado sin margen 77%; forma últimos 5 Lecce LWLLD vs Internazionale DLDWW; goles esperados (Poisson) 3.34; Últimos 5: Lecce (3 anotados / 7 recibidos goles) vs Internazionale (13 anotados / 9 recibidos); prob. modelo 77%; EV -6.9%.",
+              "markets": [
+                {
+                  "type": "DC",
+                  "side": "X2"
+                },
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 1.5
+                }
+              ],
+              "espnEventId": "401874996",
+              "espnLeague": "ita.1",
+              "kickoffLocal": "2026-12-18 13:45",
+              "oddsEstimated": true,
+              "verified": true,
+              "stadium": "Via Del Mare",
+              "singleReturn": 121.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "Bayern Munich vs. Werder Bremen",
+              "tournament": "Bundesliga (13:30 CST)",
+              "selection": "Bayern Munich Doble Oportunidad (1X) + Más 1.5 Goles Totales",
+              "odds": 1.13,
+              "confidencePct": 82,
+              "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.13; prob. de mercado sin margen 82%; forma últimos 5 Bayern Munich LLWWD vs Werder Bremen LLDWL; goles esperados (Poisson) 4.07; Últimos 5: Bayern Munich (11 anotados / 9 recibidos goles) vs Werder Bremen (8 anotados / 9 recibidos); prob. modelo 82%; EV -7.6%.",
+              "markets": [
+                {
+                  "type": "DC",
+                  "side": "1X"
+                },
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 1.5
+                }
+              ],
+              "espnEventId": "401884700",
+              "espnLeague": "ger.1",
+              "kickoffLocal": "2026-12-18 13:30",
+              "oddsEstimated": true,
+              "verified": true,
+              "stadium": "Allianz Arena",
+              "singleReturn": 113.0
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Abre tu casa de apuestas.",
+              "Selecciona: Lecce vs. Internazionale (Internazionale Doble Oportunidad (X2) + Más 1.5 Goles Totales) y Bayern Munich vs. Werder Bremen (Bayern Munich Doble Oportunidad (1X) + Más 1.5 Goles Totales).",
+              "Coloca una Combinada / Parlay. Cuota aprox.: 1.37x (verifica la cuota real en tu casa)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se gana con la Doble Banker?",
+              "match_examples": [
+                {
+                  "match": "Lecce vs. Internazionale",
+                  "min_result": "Internazionale Doble Oportunidad (X2) + Más 1.5 Goles Totales",
+                  "explanation": "Probabilidad modelo 77%."
+                },
+                {
+                  "match": "Bayern Munich vs. Werder Bremen",
+                  "min_result": "Bayern Munich Doble Oportunidad (1X) + Más 1.5 Goles Totales",
+                  "explanation": "Probabilidad modelo 82%."
+                }
+              ],
+              "payout_example": "Si ambas se cumplen, con $100 cobras $137.00 (+$37.00 neto)."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO C: DOBLE BANKER (18 DICIEMBRE)\n1. ⚽ Lecce vs. Internazionale (Internazionale Doble Oportunidad (X2) + Más 1.5 Goles Totales) @ 1.21\n2. ⚽ Bayern Munich vs. Werder Bremen (Bayern Munich Doble Oportunidad (1X) + Más 1.5 Goles Totales) @ 1.13"
+          }
+        }
+      },
+      "metrics": {
+        "totalModes": 3,
+        "simulatedTotalStake": 500.0,
+        "evaluated": false,
+        "netPnL": 0.0,
+        "roiPct": "0.0%"
+      },
+      "has_hybrid_edition": true,
+      "hybrid_edition": {
+        "title": "Módulo de Arbitraje Híbrido Multideporte (Fútbol + Basketball)",
+        "subtitle": "Fusión cuantitativa del fútbol con las mejores asimetrías de Basketball.",
+        "trigger_reason": "ACTIVADO: Arbitraje multideporte combinando Lecce vs. Internazionale con New Orleans Pelicans vs. Sacramento Kings y Washington Wizards vs. New York Knicks.",
+        "active_sports": [
+          "Football",
+          "Basketball"
+        ],
+        "expectedWinRate": "72.4%",
+        "avgOdds": 1.32,
+        "combinedEv": "-4.3%",
+        "picks": [
+          {
+            "sourceName": "ESPN / DraftKings",
+            "sport": "Football",
+            "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+            "match": "Lecce vs. Internazionale",
+            "tournament": "Serie A (13:45 CST)",
+            "selection": "Internazionale Ganador Directo (2)",
+            "odds": 1.26,
+            "confidencePct": 76,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -390 → @ 1.26; prob. de mercado sin margen 74%; forma últimos 5 Lecce LWLLD vs Internazionale DLDWW; goles esperados (Poisson) 3.34; Últimos 5: Lecce (3 anotados / 7 recibidos goles) vs Internazionale (13 anotados / 9 recibidos); prob. modelo 76%; EV -5.0%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "away"
+              }
+            ],
+            "espnEventId": "401874996",
+            "espnLeague": "ita.1",
+            "kickoffLocal": "2026-12-18 13:45",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Via Del Mare",
+            "singleReturn": 126.0,
+            "safeSelection": "Internazionale Doble Oportunidad (X2) + Más 1.5 Goles Totales",
+            "safeOdds": 1.21
+          },
+          {
+            "sourceName": "NBA Second Spectrum",
+            "sport": "Basketball",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "match": "New Orleans Pelicans vs. Sacramento Kings",
+            "tournament": "NBA 2026-27 (19:00 CST)",
+            "selection": "New Orleans Pelicans Ganador Directo (Moneyline)",
+            "odds": 1.32,
+            "confidencePct": 73,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -308 → @ 1.32; prob. de mercado sin margen 73%; forma últimos 5 New Orleans Pelicans — vs Sacramento Kings —; Predictor Oficial ESPN: New Orleans Pelicans 70.9% vs Sacramento Kings 29.1%; Últimos 5: New Orleans Pelicans (457 anotados / 455 recibidos pts) vs Sacramento Kings (524 anotados / 572 recibidos); prob. modelo 73%; EV -3.9%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "home"
+              }
+            ],
+            "espnEventId": "401910143",
+            "espnLeague": "basketball/nba",
+            "kickoffLocal": "2026-12-18 19:00",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Smoothie King Center",
+            "singleReturn": 132.0,
+            "safeSelection": "New Orleans Pelicans Ganador Directo (Moneyline)",
+            "safeOdds": 1.32
+          },
+          {
+            "sourceName": "NBA Second Spectrum",
+            "sport": "Basketball",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "match": "Washington Wizards vs. New York Knicks",
+            "tournament": "NBA 2026-27 (18:00 CST)",
+            "selection": "New York Knicks Ganador Directo (Moneyline)",
+            "odds": 1.39,
+            "confidencePct": 69,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -257 → @ 1.39; prob. de mercado sin margen 69%; forma últimos 5 Washington Wizards — vs New York Knicks —; Predictor Oficial ESPN: Washington Wizards 27.5% vs New York Knicks 72.5%; Últimos 5: Washington Wizards (528 anotados / 566 recibidos pts) vs New York Knicks (551 anotados / 542 recibidos); prob. modelo 69%; EV -4.0%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "away"
+              }
+            ],
+            "espnEventId": "401910135",
+            "espnLeague": "basketball/nba",
+            "kickoffLocal": "2026-12-18 18:00",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Capital One Arena",
+            "singleReturn": 139.0,
+            "safeSelection": "New York Knicks Ganador Directo (Moneyline)",
+            "safeOdds": 1.39
+          }
+        ],
+        "strategies": {
+          "modo_a_simples": {
+            "id": "STRATEGY-HYBRID-A",
+            "modeName": "Modo A: Simples Híbridas (Fútbol + Basketball)",
+            "modeShort": "Modo A: Simples Híbridas (72.4% Win Rate)",
+            "badge": "MÁXIMO WIN RATE HÍBRIDO",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "tagColor": "purple",
+            "description": "3 Selecciones multideporte de élite para el Viernes 18 de Diciembre. Cada acierto cobra por separado amortizando el riesgo.",
+            "avgOdds": 1.32,
+            "expectedWinRate": "72.4%",
+            "combinedEv": "-4.3%",
+            "recommendedStake": "1.0% por selección (Flat Staking)",
+            "riskLevel": "MÍNIMO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "Lecce vs. Internazionale",
+                "tournament": "Serie A (13:45 CST)",
+                "selection": "Internazionale Ganador Directo (2)",
+                "odds": 1.26,
+                "confidencePct": 76,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -390 → @ 1.26; prob. de mercado sin margen 74%; forma últimos 5 Lecce LWLLD vs Internazionale DLDWW; goles esperados (Poisson) 3.34; Últimos 5: Lecce (3 anotados / 7 recibidos goles) vs Internazionale (13 anotados / 9 recibidos); prob. modelo 76%; EV -5.0%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401874996",
+                "espnLeague": "ita.1",
+                "kickoffLocal": "2026-12-18 13:45",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Via Del Mare",
+                "singleReturn": 126.0,
+                "safeSelection": "Internazionale Doble Oportunidad (X2) + Más 1.5 Goles Totales",
+                "safeOdds": 1.21
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "New Orleans Pelicans vs. Sacramento Kings",
+                "tournament": "NBA 2026-27 (19:00 CST)",
+                "selection": "New Orleans Pelicans Ganador Directo (Moneyline)",
+                "odds": 1.32,
+                "confidencePct": 73,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -308 → @ 1.32; prob. de mercado sin margen 73%; forma últimos 5 New Orleans Pelicans — vs Sacramento Kings —; Predictor Oficial ESPN: New Orleans Pelicans 70.9% vs Sacramento Kings 29.1%; Últimos 5: New Orleans Pelicans (457 anotados / 455 recibidos pts) vs Sacramento Kings (524 anotados / 572 recibidos); prob. modelo 73%; EV -3.9%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401910143",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-18 19:00",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Smoothie King Center",
+                "singleReturn": 132.0,
+                "safeSelection": "New Orleans Pelicans Ganador Directo (Moneyline)",
+                "safeOdds": 1.32
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Washington Wizards vs. New York Knicks",
+                "tournament": "NBA 2026-27 (18:00 CST)",
+                "selection": "New York Knicks Ganador Directo (Moneyline)",
+                "odds": 1.39,
+                "confidencePct": 69,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -257 → @ 1.39; prob. de mercado sin margen 69%; forma últimos 5 Washington Wizards — vs New York Knicks —; Predictor Oficial ESPN: Washington Wizards 27.5% vs New York Knicks 72.5%; Últimos 5: Washington Wizards (528 anotados / 566 recibidos pts) vs New York Knicks (551 anotados / 542 recibidos); prob. modelo 69%; EV -4.0%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401910135",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-18 18:00",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Capital One Arena",
+                "singleReturn": 139.0,
+                "safeSelection": "New York Knicks Ganador Directo (Moneyline)",
+                "safeOdds": 1.39
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Abre tu casa de apuestas (Caliente, Bet365, Betano, DraftKings, etc.).",
+                "Coloca 3 apuestas SIMPLES independientes: Lecce vs. Internazionale, New Orleans Pelicans vs. Sacramento Kings y Washington Wizards vs. New York Knicks.",
+                "Apuesta el mismo monto en cada una (ej. $100)."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se cobra con las Simples Híbridas?",
+                "match_examples": [
+                  {
+                    "match": "Lecce vs. Internazionale",
+                    "min_result": "Internazionale Ganador Directo (2)",
+                    "explanation": "Cobras $126.00."
+                  },
+                  {
+                    "match": "New Orleans Pelicans vs. Sacramento Kings",
+                    "min_result": "New Orleans Pelicans Ganador Directo (Moneyline)",
+                    "explanation": "Cobras $132.00."
+                  },
+                  {
+                    "match": "Washington Wizards vs. New York Knicks",
+                    "min_result": "New York Knicks Ganador Directo (Moneyline)",
+                    "explanation": "Cobras $139.00."
+                  }
+                ],
+                "payout_example": "Con 2 aciertos de 3 aseguras ganancia neta. Con pleno cobras $397.00."
+              },
+              "copy_text": "👑 BLACK ROYAL — SIMPLES HÍBRIDAS (18 DICIEMBRE)\n1. Lecce vs. Internazionale: Internazionale Ganador Directo (2) @ 1.26\n2. New Orleans Pelicans vs. Sacramento Kings: New Orleans Pelicans Ganador Directo (Moneyline) @ 1.32\n3. Washington Wizards vs. New York Knicks: New York Knicks Ganador Directo (Moneyline) @ 1.39"
+            }
+          },
+          "modo_b_sistema": {
+            "id": "STRATEGY-HYBRID-B",
+            "modeName": "Modo B: Sistema 2 de 3 Híbrido (Trixie / Round Robin)",
+            "modeShort": "Modo B: Sistema 2/3 Híbrido (Seguro contra 1 Fallo)",
+            "badge": "SEGURO MULTIDEPORTE",
+            "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+            "tagColor": "cyan",
+            "description": "4 combinadas automáticas (3 Dobles + 1 Triple) combinando Fútbol y deportes americanos. Si 1 falla, ¡cobras la doble correspondiente!",
+            "totalCombinations": "4 Apuestas (3 Dobles + 1 Triple)",
+            "expectedWinRate": "81.4%",
+            "combinedEv": "-9.5%",
+            "recommendedStake": "$25 por combinación ($100 total)",
+            "riskLevel": "BAJO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "Lecce vs. Internazionale",
+                "tournament": "Serie A (13:45 CST)",
+                "selection": "Internazionale Ganador Directo (2)",
+                "odds": 1.26,
+                "confidencePct": 76,
+                "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -390 → @ 1.26; prob. de mercado sin margen 74%; forma últimos 5 Lecce LWLLD vs Internazionale DLDWW; goles esperados (Poisson) 3.34; Últimos 5: Lecce (3 anotados / 7 recibidos goles) vs Internazionale (13 anotados / 9 recibidos); prob. modelo 76%; EV -5.0%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401874996",
+                "espnLeague": "ita.1",
+                "kickoffLocal": "2026-12-18 13:45",
+                "oddsEstimated": false,
+                "verified": true
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "New Orleans Pelicans vs. Sacramento Kings",
+                "tournament": "NBA 2026-27 (19:00 CST)",
+                "selection": "New Orleans Pelicans Ganador Directo (Moneyline)",
+                "odds": 1.32,
+                "confidencePct": 73,
+                "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -308 → @ 1.32; prob. de mercado sin margen 73%; forma últimos 5 New Orleans Pelicans — vs Sacramento Kings —; Predictor Oficial ESPN: New Orleans Pelicans 70.9% vs Sacramento Kings 29.1%; Últimos 5: New Orleans Pelicans (457 anotados / 455 recibidos pts) vs Sacramento Kings (524 anotados / 572 recibidos); prob. modelo 73%; EV -3.9%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401910143",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-18 19:00",
+                "oddsEstimated": false,
+                "verified": true
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Washington Wizards vs. New York Knicks",
+                "tournament": "NBA 2026-27 (18:00 CST)",
+                "selection": "New York Knicks Ganador Directo (Moneyline)",
+                "odds": 1.39,
+                "confidencePct": 69,
+                "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -257 → @ 1.39; prob. de mercado sin margen 69%; forma últimos 5 Washington Wizards — vs New York Knicks —; Predictor Oficial ESPN: Washington Wizards 27.5% vs New York Knicks 72.5%; Últimos 5: Washington Wizards (528 anotados / 566 recibidos pts) vs New York Knicks (551 anotados / 542 recibidos); prob. modelo 69%; EV -4.0%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "away"
+                  }
+                ],
+                "espnEventId": "401910135",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-18 18:00",
+                "oddsEstimated": false,
+                "verified": true
+              }
+            ],
+            "combinations": [
+              {
+                "name": "Doble 1 (Lecce + New Orleans Pelicans)",
+                "odds": 1.66,
+                "formula": "1.26 × 1.32"
+              },
+              {
+                "name": "Doble 2 (Lecce + Washington Wizards)",
+                "odds": 1.75,
+                "formula": "1.26 × 1.39"
+              },
+              {
+                "name": "Doble 3 (New Orleans Pelicans + Washington Wizards)",
+                "odds": 1.83,
+                "formula": "1.32 × 1.39"
+              },
+              {
+                "name": "Triple (Pleno Multideporte)",
+                "odds": 2.31,
+                "formula": "1.26 × 1.32 × 1.39"
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Selecciona los 3 eventos en el cupón.",
+                "Elige pestaña Sistema → Trixie.",
+                "Apuesta $25 por línea ($100 total)."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se cobra con el Sistema Híbrido?",
+                "match_examples": [
+                  {
+                    "match": "Escenario 2 de 3 (Lecce + New Orleans Pelicans)",
+                    "min_result": "Ganan los 2 primeros",
+                    "explanation": "Cobras Doble 1 (@ 1.66x): $41.50 amortizando."
+                  },
+                  {
+                    "match": "Escenario Pleno 3 de 3",
+                    "min_result": "Cumplen los 3",
+                    "explanation": "Cobras las 3 Dobles + Triple: $188.75."
+                  }
+                ],
+                "payout_example": "Con $100 cobras hasta $188.75 si aciertan los 3, o amortizas si 1 falla."
+              },
+              "copy_text": "👑 BLACK ROYAL — SISTEMA 2/3 HÍBRIDO (18 DICIEMBRE)\n• Pick A: Lecce vs. Internazionale (Internazionale Ganador Directo (2)) @ 1.26\n• Pick B: New Orleans Pelicans vs. Sacramento Kings (New Orleans Pelicans Ganador Directo (Moneyline)) @ 1.32\n• Pick C: Washington Wizards vs. New York Knicks (New York Knicks Ganador Directo (Moneyline)) @ 1.39"
+            }
+          },
+          "modo_c_banker": {
+            "id": "STRATEGY-HYBRID-C",
+            "modeName": "Modo C: Doble Banker Híbrida (Duplicador @ 1.60x)",
+            "modeShort": "Modo C: Doble Banker Híbrida (@ 1.60x)",
+            "badge": "DUPLICADOR HÍBRIDO",
+            "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+            "tagColor": "amber",
+            "description": "Combinada estricta de solo 2 eventos de altísima certeza: Lecce vs. Internazionale y New Orleans Pelicans vs. Sacramento Kings.",
+            "totalOdds": 1.6,
+            "fairOdds": 1.79,
+            "expectedWinRate": "55.8%",
+            "combinedEv": "-10.7%",
+            "recommendedStake": "2.5% – 3.0% Bankroll",
+            "riskLevel": "BAJO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "Lecce vs. Internazionale",
+                "tournament": "Serie A (13:45 CST)",
+                "selection": "Internazionale Doble Oportunidad (X2) + Más 1.5 Goles Totales",
+                "odds": 1.21,
+                "confidencePct": 77,
+                "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.21; prob. de mercado sin margen 77%; forma últimos 5 Lecce LWLLD vs Internazionale DLDWW; goles esperados (Poisson) 3.34; Últimos 5: Lecce (3 anotados / 7 recibidos goles) vs Internazionale (13 anotados / 9 recibidos); prob. modelo 77%; EV -6.9%.",
+                "markets": [
+                  {
+                    "type": "DC",
+                    "side": "X2"
+                  },
+                  {
+                    "type": "TOTAL",
+                    "side": "over",
+                    "line": 1.5
+                  }
+                ],
+                "espnEventId": "401874996",
+                "espnLeague": "ita.1",
+                "kickoffLocal": "2026-12-18 13:45",
+                "oddsEstimated": true,
+                "verified": true,
+                "stadium": "Via Del Mare",
+                "singleReturn": 121.0
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "New Orleans Pelicans vs. Sacramento Kings",
+                "tournament": "NBA 2026-27 (19:00 CST)",
+                "selection": "New Orleans Pelicans Ganador Directo (Moneyline)",
+                "odds": 1.32,
+                "confidencePct": 73,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -308 → @ 1.32; prob. de mercado sin margen 73%; forma últimos 5 New Orleans Pelicans — vs Sacramento Kings —; Predictor Oficial ESPN: New Orleans Pelicans 70.9% vs Sacramento Kings 29.1%; Últimos 5: New Orleans Pelicans (457 anotados / 455 recibidos pts) vs Sacramento Kings (524 anotados / 572 recibidos); prob. modelo 73%; EV -3.9%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401910143",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-18 19:00",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Smoothie King Center",
+                "singleReturn": 132.0
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Abre tu casa de apuestas.",
+                "Selecciona: Lecce vs. Internazionale y New Orleans Pelicans vs. Sacramento Kings.",
+                "Coloca Parlay / Combinada @ 1.60x."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se gana con la Doble Banker Híbrida?",
+                "match_examples": [
+                  {
+                    "match": "Lecce vs. Internazionale",
+                    "min_result": "Internazionale Doble Oportunidad (X2) + Más 1.5 Goles Totales",
+                    "explanation": "Probabilidad modelo 77%."
+                  },
+                  {
+                    "match": "New Orleans Pelicans vs. Sacramento Kings",
+                    "min_result": "New Orleans Pelicans Ganador Directo (Moneyline)",
+                    "explanation": "Probabilidad modelo 73%."
+                  }
+                ],
+                "payout_example": "Si ambos cumplen, con $100 cobras $160.00."
+              },
+              "copy_text": "👑 BLACK ROYAL — DOBLE BANKER HÍBRIDA (18 DICIEMBRE)\n1. Lecce vs. Internazionale (Internazionale Doble Oportunidad (X2) + Más 1.5 Goles Totales) @ 1.21\n2. New Orleans Pelicans vs. Sacramento Kings (New Orleans Pelicans Ganador Directo (Moneyline)) @ 1.32"
             }
           }
         }
