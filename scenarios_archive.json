@@ -60880,7 +60880,7 @@
     "2026-12-18": {
       "date": "2026-12-18",
       "saved_at": "2026-12-18 12:29:38",
-      "status": "PENDING_EVALUATION",
+      "status": "EVALUATED",
       "strategies": {
         "modo_a_simples": {
           "id": "STRATEGY-MODO-A",
@@ -60997,7 +60997,8 @@
               "payout_example": "Con $100 por selección: los 3 aciertos pagan $402.00."
             },
             "copy_text": "👑 BLACK ROYAL — MODO A: SIMPLES (18 DICIEMBRE)\n1. ⚽ Lecce vs. Internazionale: Internazionale Ganador Directo (2) @ 1.26\n2. ⚽ Bayern Munich vs. Werder Bremen: Bayern Munich Ganador Directo (1) @ 1.26\n3. ⚽ Vancouver Whitecaps vs. New England Revolution: Vancouver Whitecaps Ganador Directo (1) @ 1.50"
-          }
+          },
+          "status": "WON"
         },
         "modo_b_sistema": {
           "id": "STRATEGY-MODO-B",
@@ -61130,7 +61131,8 @@
               "payout_example": "Con $100 cobras hasta $193.75 si aciertan los 3."
             },
             "copy_text": "👑 BLACK ROYAL — MODO B: SISTEMA 2/3 (18 DICIEMBRE)\n• Pick A: ⚽ Lecce vs. Internazionale (Internazionale Ganador Directo (2)) @ 1.26\n• Pick B: ⚽ Bayern Munich vs. Werder Bremen (Bayern Munich Ganador Directo (1)) @ 1.26\n• Pick C: ⚽ Vancouver Whitecaps vs. New England Revolution (Vancouver Whitecaps Ganador Directo (1)) @ 1.50"
-          }
+          },
+          "status": "WON"
         },
         "modo_c_banker": {
           "id": "STRATEGY-MODO-C",
@@ -61229,15 +61231,21 @@
               "payout_example": "Si ambas se cumplen, con $100 cobras $137.00 (+$37.00 neto)."
             },
             "copy_text": "👑 BLACK ROYAL — MODO C: DOBLE BANKER (18 DICIEMBRE)\n1. ⚽ Lecce vs. Internazionale (Internazionale Doble Oportunidad (X2) + Más 1.5 Goles Totales) @ 1.21\n2. ⚽ Bayern Munich vs. Werder Bremen (Bayern Munich Doble Oportunidad (1X) + Más 1.5 Goles Totales) @ 1.13"
-          }
+          },
+          "status": "WON"
         }
       },
       "metrics": {
         "totalModes": 3,
         "simulatedTotalStake": 500.0,
-        "evaluated": false,
-        "netPnL": 0.0,
-        "roiPct": "0.0%"
+        "evaluated": true,
+        "netPnL": 232.45,
+        "roiPct": "+46.5%",
+        "wonModes": 3,
+        "simulatedTotalReturn": 732.45,
+        "winRate": "100.0% de selecciones (5/5) | Modo A $402.00 (3/3) + Modo B $193.73 + Modo C $136.73",
+        "evaluatedAt": "2026-12-19 11:57:49",
+        "auditSource": "ESPN API (marcadores oficiales) — liquidación automática pronostico_diario.py"
       },
       "has_hybrid_edition": true,
       "hybrid_edition": {
@@ -61453,7 +61461,8 @@
                 "payout_example": "Con 2 aciertos de 3 aseguras ganancia neta. Con pleno cobras $397.00."
               },
               "copy_text": "👑 BLACK ROYAL — SIMPLES HÍBRIDAS (18 DICIEMBRE)\n1. Lecce vs. Internazionale: Internazionale Ganador Directo (2) @ 1.26\n2. New Orleans Pelicans vs. Sacramento Kings: New Orleans Pelicans Ganador Directo (Moneyline) @ 1.32\n3. Washington Wizards vs. New York Knicks: New York Knicks Ganador Directo (Moneyline) @ 1.39"
-            }
+            },
+            "status": "PARTIAL"
           },
           "modo_b_sistema": {
             "id": "STRATEGY-HYBRID-B",
@@ -61581,7 +61590,8 @@
                 "payout_example": "Con $100 cobras hasta $188.75 si aciertan los 3, o amortizas si 1 falla."
               },
               "copy_text": "👑 BLACK ROYAL — SISTEMA 2/3 HÍBRIDO (18 DICIEMBRE)\n• Pick A: Lecce vs. Internazionale (Internazionale Ganador Directo (2)) @ 1.26\n• Pick B: New Orleans Pelicans vs. Sacramento Kings (New Orleans Pelicans Ganador Directo (Moneyline)) @ 1.32\n• Pick C: Washington Wizards vs. New York Knicks (New York Knicks Ganador Directo (Moneyline)) @ 1.39"
-            }
+            },
+            "status": "LOST"
           },
           "modo_c_banker": {
             "id": "STRATEGY-HYBRID-C",
@@ -61675,6 +61685,827 @@
                 "payout_example": "Si ambos cumplen, con $100 cobras $160.00."
               },
               "copy_text": "👑 BLACK ROYAL — DOBLE BANKER HÍBRIDA (18 DICIEMBRE)\n1. Lecce vs. Internazionale (Internazionale Doble Oportunidad (X2) + Más 1.5 Goles Totales) @ 1.21\n2. New Orleans Pelicans vs. Sacramento Kings (New Orleans Pelicans Ganador Directo (Moneyline)) @ 1.32"
+            },
+            "status": "LOST"
+          }
+        },
+        "metrics": {
+          "totalModes": 3,
+          "wonModes": 0,
+          "simulatedTotalStake": 500.0,
+          "simulatedTotalReturn": 126.0,
+          "netPnL": -374.0,
+          "roiPct": "-74.8%",
+          "winRate": "50.0% de selecciones (2/4) | Modo A $126.00 (1/3) + Modo B $0.00 + Modo C $0.00",
+          "evaluated": true,
+          "evaluatedAt": "2026-12-19 11:57:49",
+          "auditSource": "ESPN API (marcadores oficiales) — liquidación automática pronostico_diario.py"
+        }
+      },
+      "match_results": {
+        "Lecce vs. Internazionale": "1-5 — Internazionale Ganador Directo (2) ✅ | Internazionale Doble Oportunidad (X2) + Más 1.5 Goles Totales ✅",
+        "Bayern Munich vs. Werder Bremen": "2-0 — Bayern Munich Ganador Directo (1) ✅ | Bayern Munich Doble Oportunidad (1X) + Más 1.5 Goles Totales ✅",
+        "Vancouver Whitecaps vs. New England Revolution": "1-0 — Vancouver Whitecaps Ganador Directo (1) ✅",
+        "New Orleans Pelicans vs. Sacramento Kings": "112-123 — New Orleans Pelicans Ganador Directo (Moneyline) ❌",
+        "Washington Wizards vs. New York Knicks": "108-105 — New York Knicks Ganador Directo (Moneyline) ❌"
+      },
+      "evaluatedAt": "2026-12-19 11:57:49"
+    },
+    "2026-12-19": {
+      "date": "2026-12-19",
+      "saved_at": "2026-12-19 11:57:50",
+      "status": "PENDING_EVALUATION",
+      "strategies": {
+        "modo_a_simples": {
+          "id": "STRATEGY-MODO-A",
+          "modeName": "Modo A: Apuestas Simples de Valor (100% Fútbol)",
+          "modeShort": "Modo A: Simples Fútbol (57.3% prob. media)",
+          "badge": "MAYOR PROBABILIDAD",
+          "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+          "tagColor": "emerald",
+          "description": "3 selecciones con cuotas reales DraftKings para el Sábado 19 de Diciembre (Eredivisie, Jupiler Pro League, Serie A). Cada acierto cobra por separado.",
+          "avgOdds": 1.64,
+          "expectedWinRate": "57.3%",
+          "combinedEv": "-6.3%",
+          "recommendedStake": "1.0% por selección (Flat Staking)",
+          "riskLevel": "MEDIO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "FC Utrecht vs. Heerenveen",
+              "tournament": "Eredivisie (14:00 CST)",
+              "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+              "odds": 1.57,
+              "confidencePct": 59,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -175 → @ 1.57; prob. de mercado sin margen 59%; forma últimos 5 FC Utrecht DLWWL vs Heerenveen WWWWW; goles esperados (Poisson) 3.08; Últimos 5: FC Utrecht (12 anotados / 12 recibidos goles) vs Heerenveen (13 anotados / 3 recibidos); prob. modelo 59%; EV -6.7%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 2.5
+                }
+              ],
+              "espnEventId": "401875510",
+              "espnLeague": "ned.1",
+              "kickoffLocal": "2026-12-19 14:00",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "Stadion Galgenwaard",
+              "singleReturn": 157.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "AS Roma vs. Juventus",
+              "tournament": "Serie A (13:45 CST)",
+              "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+              "odds": 1.65,
+              "confidencePct": 57,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -155 → @ 1.65; prob. de mercado sin margen 57%; forma últimos 5 AS Roma LDLWD vs Juventus LWWWL; goles esperados (Poisson) 2.98; Últimos 5: AS Roma (7 anotados / 5 recibidos goles) vs Juventus (12 anotados / 7 recibidos); prob. modelo 57%; EV -5.9%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 2.5
+                }
+              ],
+              "espnEventId": "401874813",
+              "espnLeague": "ita.1",
+              "kickoffLocal": "2026-12-19 13:45",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "Olimpico",
+              "singleReturn": 165.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+              "match": "Royal Charleroi SC vs. Racing Genk",
+              "tournament": "Jupiler Pro League (13:45 CST)",
+              "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+              "odds": 1.69,
+              "confidencePct": 55,
+              "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -145 → @ 1.69; prob. de mercado sin margen 55%; forma últimos 5 Royal Charleroi SC LDDWW vs Racing Genk LDWLL; goles esperados (Poisson) 2.90; Últimos 5: Royal Charleroi SC (12 anotados / 8 recibidos goles) vs Racing Genk (7 anotados / 9 recibidos); prob. modelo 55%; EV -6.4%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 2.5
+                }
+              ],
+              "espnEventId": "401878912",
+              "espnLeague": "bel.1",
+              "kickoffLocal": "2026-12-19 13:45",
+              "oddsEstimated": false,
+              "verified": true,
+              "stadium": "Stade du Pays de Charleroi",
+              "singleReturn": 169.0
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Abre tu casa de apuestas (Caliente, Bet365, Betano, DraftKings, etc.).",
+              "Busca cada partido y coloca una apuesta SIMPLE independiente en cada selección.",
+              "Apuesta el mismo monto en cada una (ej. $100)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se cobra con las Simples?",
+              "match_examples": [
+                {
+                  "match": "FC Utrecht vs. Heerenveen",
+                  "min_result": "Más de 2.5 Goles Totales (Over 2.5)",
+                  "explanation": "Si se cumple cobras $157.00 (+$57.00 neto)."
+                },
+                {
+                  "match": "AS Roma vs. Juventus",
+                  "min_result": "Más de 2.5 Goles Totales (Over 2.5)",
+                  "explanation": "Si se cumple cobras $165.00 (+$65.00 neto)."
+                },
+                {
+                  "match": "Royal Charleroi SC vs. Racing Genk",
+                  "min_result": "Más de 2.5 Goles Totales (Over 2.5)",
+                  "explanation": "Si se cumple cobras $169.00 (+$69.00 neto)."
+                }
+              ],
+              "payout_example": "Con $100 por selección: los 3 aciertos pagan $491.00."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO A: SIMPLES (19 DICIEMBRE)\n1. ⚽ FC Utrecht vs. Heerenveen: Más de 2.5 Goles Totales (Over 2.5) @ 1.57\n2. ⚽ AS Roma vs. Juventus: Más de 2.5 Goles Totales (Over 2.5) @ 1.65\n3. ⚽ Royal Charleroi SC vs. Racing Genk: Más de 2.5 Goles Totales (Over 2.5) @ 1.69"
+          }
+        },
+        "modo_b_sistema": {
+          "id": "STRATEGY-MODO-B",
+          "modeName": "Modo B: Sistema 2 de 3 (Trixie / Round Robin 100% Fútbol)",
+          "modeShort": "Modo B: Sistema 2/3 (Seguro contra 1 Fallo)",
+          "badge": "SEGURO CONTRA 1 FALLO",
+          "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+          "tagColor": "cyan",
+          "description": "4 combinadas automáticas (3 Dobles + 1 Triple) con las mismas 3 selecciones del Modo A.",
+          "totalCombinations": "4 Apuestas (3 Dobles + 1 Triple)",
+          "expectedWinRate": "60.9%",
+          "combinedEv": "-13.4%",
+          "recommendedStake": "$25 por combinación ($100 total)",
+          "riskLevel": "MEDIO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "FC Utrecht vs. Heerenveen",
+              "tournament": "Eredivisie (14:00 CST)",
+              "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+              "odds": 1.57,
+              "confidencePct": 59,
+              "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -175 → @ 1.57; prob. de mercado sin margen 59%; forma últimos 5 FC Utrecht DLWWL vs Heerenveen WWWWW; goles esperados (Poisson) 3.08; Últimos 5: FC Utrecht (12 anotados / 12 recibidos goles) vs Heerenveen (13 anotados / 3 recibidos); prob. modelo 59%; EV -6.7%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 2.5
+                }
+              ],
+              "espnEventId": "401875510",
+              "espnLeague": "ned.1",
+              "kickoffLocal": "2026-12-19 14:00",
+              "oddsEstimated": false,
+              "verified": true
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "AS Roma vs. Juventus",
+              "tournament": "Serie A (13:45 CST)",
+              "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+              "odds": 1.65,
+              "confidencePct": 57,
+              "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -155 → @ 1.65; prob. de mercado sin margen 57%; forma últimos 5 AS Roma LDLWD vs Juventus LWWWL; goles esperados (Poisson) 2.98; Últimos 5: AS Roma (7 anotados / 5 recibidos goles) vs Juventus (12 anotados / 7 recibidos); prob. modelo 57%; EV -5.9%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 2.5
+                }
+              ],
+              "espnEventId": "401874813",
+              "espnLeague": "ita.1",
+              "kickoffLocal": "2026-12-19 13:45",
+              "oddsEstimated": false,
+              "verified": true
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+              "match": "Royal Charleroi SC vs. Racing Genk",
+              "tournament": "Jupiler Pro League (13:45 CST)",
+              "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+              "odds": 1.69,
+              "confidencePct": 55,
+              "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -145 → @ 1.69; prob. de mercado sin margen 55%; forma últimos 5 Royal Charleroi SC LDDWW vs Racing Genk LDWLL; goles esperados (Poisson) 2.90; Últimos 5: Royal Charleroi SC (12 anotados / 8 recibidos goles) vs Racing Genk (7 anotados / 9 recibidos); prob. modelo 55%; EV -6.4%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 2.5
+                }
+              ],
+              "espnEventId": "401878912",
+              "espnLeague": "bel.1",
+              "kickoffLocal": "2026-12-19 13:45",
+              "oddsEstimated": false,
+              "verified": true
+            }
+          ],
+          "combinations": [
+            {
+              "name": "Doble 1 (⚽ FC Utrecht + ⚽ AS Roma)",
+              "odds": 2.59,
+              "formula": "1.57 × 1.65"
+            },
+            {
+              "name": "Doble 2 (⚽ FC Utrecht + ⚽ Royal Charleroi SC)",
+              "odds": 2.65,
+              "formula": "1.57 × 1.69"
+            },
+            {
+              "name": "Doble 3 (⚽ AS Roma + ⚽ Royal Charleroi SC)",
+              "odds": 2.79,
+              "formula": "1.65 × 1.69"
+            },
+            {
+              "name": "Triple (Pleno 3/3)",
+              "odds": 4.38,
+              "formula": "1.57 × 1.65 × 1.69"
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Agrega las 3 selecciones al cupón.",
+              "Elige 'Sistema' → 'Trixie' (3 dobles + 1 triple).",
+              "Apuesta $25 por línea ($100 total)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se cobra con el Sistema 2/3?",
+              "match_examples": [
+                {
+                  "match": "Escenario 2 de 3 (FC Utrecht + AS Roma)",
+                  "min_result": "Fallan solo el tercero",
+                  "explanation": "Cobras la Doble 1: $64.75."
+                },
+                {
+                  "match": "Escenario 2 de 3 (FC Utrecht + Royal Charleroi SC)",
+                  "min_result": "Falla solo el segundo",
+                  "explanation": "Cobras la Doble 2: $66.25."
+                },
+                {
+                  "match": "Escenario Pleno 3 de 3",
+                  "min_result": "Aciertan los 3",
+                  "explanation": "Cobras $310.25."
+                }
+              ],
+              "payout_example": "Con $100 cobras hasta $310.25 si aciertan los 3."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO B: SISTEMA 2/3 (19 DICIEMBRE)\n• Pick A: ⚽ FC Utrecht vs. Heerenveen (Más de 2.5 Goles Totales (Over 2.5)) @ 1.57\n• Pick B: ⚽ AS Roma vs. Juventus (Más de 2.5 Goles Totales (Over 2.5)) @ 1.65\n• Pick C: ⚽ Royal Charleroi SC vs. Racing Genk (Más de 2.5 Goles Totales (Over 2.5)) @ 1.69"
+          }
+        },
+        "modo_c_banker": {
+          "id": "STRATEGY-MODO-C",
+          "modeName": "Modo C: Doble Banker 100% Fútbol (2 Legs)",
+          "modeShort": "Modo C: Doble Banker (@ 1.36x)",
+          "badge": "BAJA VOLATILIDAD",
+          "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+          "tagColor": "amber",
+          "description": "Combinada de 2 piernas de alta probabilidad (FC Utrecht vs. Heerenveen y AS Roma vs. Juventus).",
+          "totalOdds": 1.36,
+          "fairOdds": 1.54,
+          "expectedWinRate": "64.8%",
+          "combinedEv": "-11.9%",
+          "recommendedStake": "2.0% – 3.0% Bankroll",
+          "riskLevel": "BAJO",
+          "picks": [
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+              "match": "FC Utrecht vs. Heerenveen",
+              "tournament": "Eredivisie (14:00 CST)",
+              "selection": "Más de 1.5 Goles Totales (Over 1.5)",
+              "odds": 1.17,
+              "confidencePct": 81,
+              "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.17; prob. de mercado sin margen 81%; forma últimos 5 FC Utrecht DLWWL vs Heerenveen WWWWW; goles esperados (Poisson) 3.08; Últimos 5: FC Utrecht (12 anotados / 12 recibidos goles) vs Heerenveen (13 anotados / 3 recibidos); prob. modelo 81%; EV -5.1%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 1.5
+                }
+              ],
+              "espnEventId": "401875510",
+              "espnLeague": "ned.1",
+              "kickoffLocal": "2026-12-19 14:00",
+              "oddsEstimated": true,
+              "verified": true,
+              "stadium": "Stadion Galgenwaard",
+              "singleReturn": 117.0
+            },
+            {
+              "sourceName": "ESPN / DraftKings",
+              "sport": "Football",
+              "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+              "match": "AS Roma vs. Juventus",
+              "tournament": "Serie A (13:45 CST)",
+              "selection": "Más de 1.5 Goles Totales (Over 1.5)",
+              "odds": 1.16,
+              "confidencePct": 80,
+              "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.16; prob. de mercado sin margen 80%; forma últimos 5 AS Roma LDLWD vs Juventus LWWWL; goles esperados (Poisson) 2.98; Últimos 5: AS Roma (7 anotados / 5 recibidos goles) vs Juventus (12 anotados / 7 recibidos); prob. modelo 80%; EV -7.4%.",
+              "markets": [
+                {
+                  "type": "TOTAL",
+                  "side": "over",
+                  "line": 1.5
+                }
+              ],
+              "espnEventId": "401874813",
+              "espnLeague": "ita.1",
+              "kickoffLocal": "2026-12-19 13:45",
+              "oddsEstimated": true,
+              "verified": true,
+              "stadium": "Olimpico",
+              "singleReturn": 116.0
+            }
+          ],
+          "real_life_example": {
+            "bookie_steps": [
+              "Abre tu casa de apuestas.",
+              "Selecciona: FC Utrecht vs. Heerenveen (Más de 1.5 Goles Totales (Over 1.5)) y AS Roma vs. Juventus (Más de 1.5 Goles Totales (Over 1.5)).",
+              "Coloca una Combinada / Parlay. Cuota aprox.: 1.36x (verifica la cuota real en tu casa)."
+            ],
+            "winning_scenario": {
+              "title": "¿Cómo se gana con la Doble Banker?",
+              "match_examples": [
+                {
+                  "match": "FC Utrecht vs. Heerenveen",
+                  "min_result": "Más de 1.5 Goles Totales (Over 1.5)",
+                  "explanation": "Probabilidad modelo 81%."
+                },
+                {
+                  "match": "AS Roma vs. Juventus",
+                  "min_result": "Más de 1.5 Goles Totales (Over 1.5)",
+                  "explanation": "Probabilidad modelo 80%."
+                }
+              ],
+              "payout_example": "Si ambas se cumplen, con $100 cobras $136.00 (+$36.00 neto)."
+            },
+            "copy_text": "👑 BLACK ROYAL — MODO C: DOBLE BANKER (19 DICIEMBRE)\n1. ⚽ FC Utrecht vs. Heerenveen (Más de 1.5 Goles Totales (Over 1.5)) @ 1.17\n2. ⚽ AS Roma vs. Juventus (Más de 1.5 Goles Totales (Over 1.5)) @ 1.16"
+          }
+        }
+      },
+      "metrics": {
+        "totalModes": 3,
+        "simulatedTotalStake": 500.0,
+        "evaluated": false,
+        "netPnL": 0.0,
+        "roiPct": "0.0%"
+      },
+      "has_hybrid_edition": true,
+      "hybrid_edition": {
+        "title": "Módulo de Arbitraje Híbrido Multideporte (Fútbol + Basketball)",
+        "subtitle": "Fusión cuantitativa del fútbol con las mejores asimetrías de Basketball.",
+        "trigger_reason": "ACTIVADO: Arbitraje multideporte combinando FC Utrecht vs. Heerenveen con Dallas Mavericks vs. Chicago Bulls y Denver Nuggets vs. Los Angeles Lakers.",
+        "active_sports": [
+          "Football",
+          "Basketball"
+        ],
+        "expectedWinRate": "64.0%",
+        "avgOdds": 1.49,
+        "combinedEv": "-4.8%",
+        "picks": [
+          {
+            "sourceName": "ESPN / DraftKings",
+            "sport": "Football",
+            "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+            "match": "FC Utrecht vs. Heerenveen",
+            "tournament": "Eredivisie (14:00 CST)",
+            "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+            "odds": 1.57,
+            "confidencePct": 59,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -175 → @ 1.57; prob. de mercado sin margen 59%; forma últimos 5 FC Utrecht DLWWL vs Heerenveen WWWWW; goles esperados (Poisson) 3.08; Últimos 5: FC Utrecht (12 anotados / 12 recibidos goles) vs Heerenveen (13 anotados / 3 recibidos); prob. modelo 59%; EV -6.7%.",
+            "markets": [
+              {
+                "type": "TOTAL",
+                "side": "over",
+                "line": 2.5
+              }
+            ],
+            "espnEventId": "401875510",
+            "espnLeague": "ned.1",
+            "kickoffLocal": "2026-12-19 14:00",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Stadion Galgenwaard",
+            "singleReturn": 157.0,
+            "safeSelection": "Más de 1.5 Goles Totales (Over 1.5)",
+            "safeOdds": 1.17
+          },
+          {
+            "sourceName": "NBA Second Spectrum",
+            "sport": "Basketball",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "match": "Dallas Mavericks vs. Chicago Bulls",
+            "tournament": "NBA 2026-27 (19:00 CST)",
+            "selection": "Dallas Mavericks Ganador Directo (Moneyline)",
+            "odds": 1.44,
+            "confidencePct": 67,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -229 → @ 1.44; prob. de mercado sin margen 67%; forma últimos 5 Dallas Mavericks — vs Chicago Bulls —; Predictor Oficial ESPN: Dallas Mavericks 63.3% vs Chicago Bulls 36.7%; Últimos 5: Dallas Mavericks (602 anotados / 557 recibidos pts) vs Chicago Bulls (583 anotados / 536 recibidos); prob. modelo 67%; EV -3.9%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "home"
+              }
+            ],
+            "espnEventId": "401910147",
+            "espnLeague": "basketball/nba",
+            "kickoffLocal": "2026-12-19 19:00",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "American Airlines Center",
+            "singleReturn": 144.0,
+            "safeSelection": "Dallas Mavericks Ganador Directo (Moneyline)",
+            "safeOdds": 1.44
+          },
+          {
+            "sourceName": "NBA Second Spectrum",
+            "sport": "Basketball",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "match": "Denver Nuggets vs. Los Angeles Lakers",
+            "tournament": "NBA 2026-27 (20:00 CST)",
+            "selection": "Denver Nuggets Ganador Directo (Moneyline)",
+            "odds": 1.47,
+            "confidencePct": 66,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -215 → @ 1.47; prob. de mercado sin margen 66%; forma últimos 5 Denver Nuggets — vs Los Angeles Lakers —; Predictor Oficial ESPN: Denver Nuggets 47.1% vs Los Angeles Lakers 52.9%; Últimos 5: Denver Nuggets (604 anotados / 600 recibidos pts) vs Los Angeles Lakers (599 anotados / 570 recibidos); prob. modelo 66%; EV -3.9%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "home"
+              }
+            ],
+            "espnEventId": "401910148",
+            "espnLeague": "basketball/nba",
+            "kickoffLocal": "2026-12-19 20:00",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Ball Arena",
+            "singleReturn": 147.0,
+            "safeSelection": "Denver Nuggets Ganador Directo (Moneyline)",
+            "safeOdds": 1.47
+          }
+        ],
+        "strategies": {
+          "modo_a_simples": {
+            "id": "STRATEGY-HYBRID-A",
+            "modeName": "Modo A: Simples Híbridas (Fútbol + Basketball)",
+            "modeShort": "Modo A: Simples Híbridas (64.0% Win Rate)",
+            "badge": "MÁXIMO WIN RATE HÍBRIDO",
+            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+            "tagColor": "purple",
+            "description": "3 Selecciones multideporte de élite para el Sábado 19 de Diciembre. Cada acierto cobra por separado amortizando el riesgo.",
+            "avgOdds": 1.49,
+            "expectedWinRate": "64.0%",
+            "combinedEv": "-4.8%",
+            "recommendedStake": "1.0% por selección (Flat Staking)",
+            "riskLevel": "MÍNIMO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "FC Utrecht vs. Heerenveen",
+                "tournament": "Eredivisie (14:00 CST)",
+                "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+                "odds": 1.57,
+                "confidencePct": 59,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -175 → @ 1.57; prob. de mercado sin margen 59%; forma últimos 5 FC Utrecht DLWWL vs Heerenveen WWWWW; goles esperados (Poisson) 3.08; Últimos 5: FC Utrecht (12 anotados / 12 recibidos goles) vs Heerenveen (13 anotados / 3 recibidos); prob. modelo 59%; EV -6.7%.",
+                "markets": [
+                  {
+                    "type": "TOTAL",
+                    "side": "over",
+                    "line": 2.5
+                  }
+                ],
+                "espnEventId": "401875510",
+                "espnLeague": "ned.1",
+                "kickoffLocal": "2026-12-19 14:00",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Stadion Galgenwaard",
+                "singleReturn": 157.0,
+                "safeSelection": "Más de 1.5 Goles Totales (Over 1.5)",
+                "safeOdds": 1.17
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Dallas Mavericks vs. Chicago Bulls",
+                "tournament": "NBA 2026-27 (19:00 CST)",
+                "selection": "Dallas Mavericks Ganador Directo (Moneyline)",
+                "odds": 1.44,
+                "confidencePct": 67,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -229 → @ 1.44; prob. de mercado sin margen 67%; forma últimos 5 Dallas Mavericks — vs Chicago Bulls —; Predictor Oficial ESPN: Dallas Mavericks 63.3% vs Chicago Bulls 36.7%; Últimos 5: Dallas Mavericks (602 anotados / 557 recibidos pts) vs Chicago Bulls (583 anotados / 536 recibidos); prob. modelo 67%; EV -3.9%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401910147",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-19 19:00",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "American Airlines Center",
+                "singleReturn": 144.0,
+                "safeSelection": "Dallas Mavericks Ganador Directo (Moneyline)",
+                "safeOdds": 1.44
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Denver Nuggets vs. Los Angeles Lakers",
+                "tournament": "NBA 2026-27 (20:00 CST)",
+                "selection": "Denver Nuggets Ganador Directo (Moneyline)",
+                "odds": 1.47,
+                "confidencePct": 66,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -215 → @ 1.47; prob. de mercado sin margen 66%; forma últimos 5 Denver Nuggets — vs Los Angeles Lakers —; Predictor Oficial ESPN: Denver Nuggets 47.1% vs Los Angeles Lakers 52.9%; Últimos 5: Denver Nuggets (604 anotados / 600 recibidos pts) vs Los Angeles Lakers (599 anotados / 570 recibidos); prob. modelo 66%; EV -3.9%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401910148",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-19 20:00",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "Ball Arena",
+                "singleReturn": 147.0,
+                "safeSelection": "Denver Nuggets Ganador Directo (Moneyline)",
+                "safeOdds": 1.47
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Abre tu casa de apuestas (Caliente, Bet365, Betano, DraftKings, etc.).",
+                "Coloca 3 apuestas SIMPLES independientes: FC Utrecht vs. Heerenveen, Dallas Mavericks vs. Chicago Bulls y Denver Nuggets vs. Los Angeles Lakers.",
+                "Apuesta el mismo monto en cada una (ej. $100)."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se cobra con las Simples Híbridas?",
+                "match_examples": [
+                  {
+                    "match": "FC Utrecht vs. Heerenveen",
+                    "min_result": "Más de 2.5 Goles Totales (Over 2.5)",
+                    "explanation": "Cobras $157.00."
+                  },
+                  {
+                    "match": "Dallas Mavericks vs. Chicago Bulls",
+                    "min_result": "Dallas Mavericks Ganador Directo (Moneyline)",
+                    "explanation": "Cobras $144.00."
+                  },
+                  {
+                    "match": "Denver Nuggets vs. Los Angeles Lakers",
+                    "min_result": "Denver Nuggets Ganador Directo (Moneyline)",
+                    "explanation": "Cobras $147.00."
+                  }
+                ],
+                "payout_example": "Con 2 aciertos de 3 aseguras ganancia neta. Con pleno cobras $448.00."
+              },
+              "copy_text": "👑 BLACK ROYAL — SIMPLES HÍBRIDAS (19 DICIEMBRE)\n1. FC Utrecht vs. Heerenveen: Más de 2.5 Goles Totales (Over 2.5) @ 1.57\n2. Dallas Mavericks vs. Chicago Bulls: Dallas Mavericks Ganador Directo (Moneyline) @ 1.44\n3. Denver Nuggets vs. Los Angeles Lakers: Denver Nuggets Ganador Directo (Moneyline) @ 1.47"
+            }
+          },
+          "modo_b_sistema": {
+            "id": "STRATEGY-HYBRID-B",
+            "modeName": "Modo B: Sistema 2 de 3 Híbrido (Trixie / Round Robin)",
+            "modeShort": "Modo B: Sistema 2/3 Híbrido (Seguro contra 1 Fallo)",
+            "badge": "SEGURO MULTIDEPORTE",
+            "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+            "tagColor": "cyan",
+            "description": "4 combinadas automáticas (3 Dobles + 1 Triple) combinando Fútbol y deportes americanos. Si 1 falla, ¡cobras la doble correspondiente!",
+            "totalCombinations": "4 Apuestas (3 Dobles + 1 Triple)",
+            "expectedWinRate": "70.4%",
+            "combinedEv": "-10.2%",
+            "recommendedStake": "$25 por combinación ($100 total)",
+            "riskLevel": "BAJO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "FC Utrecht vs. Heerenveen",
+                "tournament": "Eredivisie (14:00 CST)",
+                "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+                "odds": 1.57,
+                "confidencePct": 59,
+                "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -175 → @ 1.57; prob. de mercado sin margen 59%; forma últimos 5 FC Utrecht DLWWL vs Heerenveen WWWWW; goles esperados (Poisson) 3.08; Últimos 5: FC Utrecht (12 anotados / 12 recibidos goles) vs Heerenveen (13 anotados / 3 recibidos); prob. modelo 59%; EV -6.7%.",
+                "markets": [
+                  {
+                    "type": "TOTAL",
+                    "side": "over",
+                    "line": 2.5
+                  }
+                ],
+                "espnEventId": "401875510",
+                "espnLeague": "ned.1",
+                "kickoffLocal": "2026-12-19 14:00",
+                "oddsEstimated": false,
+                "verified": true
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Dallas Mavericks vs. Chicago Bulls",
+                "tournament": "NBA 2026-27 (19:00 CST)",
+                "selection": "Dallas Mavericks Ganador Directo (Moneyline)",
+                "odds": 1.44,
+                "confidencePct": 67,
+                "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -229 → @ 1.44; prob. de mercado sin margen 67%; forma últimos 5 Dallas Mavericks — vs Chicago Bulls —; Predictor Oficial ESPN: Dallas Mavericks 63.3% vs Chicago Bulls 36.7%; Últimos 5: Dallas Mavericks (602 anotados / 557 recibidos pts) vs Chicago Bulls (583 anotados / 536 recibidos); prob. modelo 67%; EV -3.9%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401910147",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-19 19:00",
+                "oddsEstimated": false,
+                "verified": true
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Denver Nuggets vs. Los Angeles Lakers",
+                "tournament": "NBA 2026-27 (20:00 CST)",
+                "selection": "Denver Nuggets Ganador Directo (Moneyline)",
+                "odds": 1.47,
+                "confidencePct": 66,
+                "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -215 → @ 1.47; prob. de mercado sin margen 66%; forma últimos 5 Denver Nuggets — vs Los Angeles Lakers —; Predictor Oficial ESPN: Denver Nuggets 47.1% vs Los Angeles Lakers 52.9%; Últimos 5: Denver Nuggets (604 anotados / 600 recibidos pts) vs Los Angeles Lakers (599 anotados / 570 recibidos); prob. modelo 66%; EV -3.9%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401910148",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-19 20:00",
+                "oddsEstimated": false,
+                "verified": true
+              }
+            ],
+            "combinations": [
+              {
+                "name": "Doble 1 (FC Utrecht + Dallas Mavericks)",
+                "odds": 2.26,
+                "formula": "1.57 × 1.44"
+              },
+              {
+                "name": "Doble 2 (FC Utrecht + Denver Nuggets)",
+                "odds": 2.31,
+                "formula": "1.57 × 1.47"
+              },
+              {
+                "name": "Doble 3 (Dallas Mavericks + Denver Nuggets)",
+                "odds": 2.12,
+                "formula": "1.44 × 1.47"
+              },
+              {
+                "name": "Triple (Pleno Multideporte)",
+                "odds": 3.32,
+                "formula": "1.57 × 1.44 × 1.47"
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Selecciona los 3 eventos en el cupón.",
+                "Elige pestaña Sistema → Trixie.",
+                "Apuesta $25 por línea ($100 total)."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se cobra con el Sistema Híbrido?",
+                "match_examples": [
+                  {
+                    "match": "Escenario 2 de 3 (FC Utrecht + Dallas Mavericks)",
+                    "min_result": "Ganan los 2 primeros",
+                    "explanation": "Cobras Doble 1 (@ 2.26x): $56.50 amortizando."
+                  },
+                  {
+                    "match": "Escenario Pleno 3 de 3",
+                    "min_result": "Cumplen los 3",
+                    "explanation": "Cobras las 3 Dobles + Triple: $250.25."
+                  }
+                ],
+                "payout_example": "Con $100 cobras hasta $250.25 si aciertan los 3, o amortizas si 1 falla."
+              },
+              "copy_text": "👑 BLACK ROYAL — SISTEMA 2/3 HÍBRIDO (19 DICIEMBRE)\n• Pick A: FC Utrecht vs. Heerenveen (Más de 2.5 Goles Totales (Over 2.5)) @ 1.57\n• Pick B: Dallas Mavericks vs. Chicago Bulls (Dallas Mavericks Ganador Directo (Moneyline)) @ 1.44\n• Pick C: Denver Nuggets vs. Los Angeles Lakers (Denver Nuggets Ganador Directo (Moneyline)) @ 1.47"
+            }
+          },
+          "modo_c_banker": {
+            "id": "STRATEGY-HYBRID-C",
+            "modeName": "Modo C: Doble Banker Híbrida (Duplicador @ 1.68x)",
+            "modeShort": "Modo C: Doble Banker Híbrida (@ 1.68x)",
+            "badge": "DUPLICADOR HÍBRIDO",
+            "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+            "tagColor": "amber",
+            "description": "Combinada estricta de solo 2 eventos de altísima certeza: FC Utrecht vs. Heerenveen y Dallas Mavericks vs. Chicago Bulls.",
+            "totalOdds": 1.68,
+            "fairOdds": 1.84,
+            "expectedWinRate": "54.3%",
+            "combinedEv": "-8.8%",
+            "recommendedStake": "2.5% – 3.0% Bankroll",
+            "riskLevel": "BAJO",
+            "picks": [
+              {
+                "sourceName": "ESPN / DraftKings",
+                "sport": "Football",
+                "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+                "match": "FC Utrecht vs. Heerenveen",
+                "tournament": "Eredivisie (14:00 CST)",
+                "selection": "Más de 1.5 Goles Totales (Over 1.5)",
+                "odds": 1.17,
+                "confidencePct": 81,
+                "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.17; prob. de mercado sin margen 81%; forma últimos 5 FC Utrecht DLWWL vs Heerenveen WWWWW; goles esperados (Poisson) 3.08; Últimos 5: FC Utrecht (12 anotados / 12 recibidos goles) vs Heerenveen (13 anotados / 3 recibidos); prob. modelo 81%; EV -5.1%.",
+                "markets": [
+                  {
+                    "type": "TOTAL",
+                    "side": "over",
+                    "line": 1.5
+                  }
+                ],
+                "espnEventId": "401875510",
+                "espnLeague": "ned.1",
+                "kickoffLocal": "2026-12-19 14:00",
+                "oddsEstimated": true,
+                "verified": true,
+                "stadium": "Stadion Galgenwaard",
+                "singleReturn": 117.0
+              },
+              {
+                "sourceName": "NBA Second Spectrum",
+                "sport": "Basketball",
+                "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
+                "match": "Dallas Mavericks vs. Chicago Bulls",
+                "tournament": "NBA 2026-27 (19:00 CST)",
+                "selection": "Dallas Mavericks Ganador Directo (Moneyline)",
+                "odds": 1.44,
+                "confidencePct": 67,
+                "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -229 → @ 1.44; prob. de mercado sin margen 67%; forma últimos 5 Dallas Mavericks — vs Chicago Bulls —; Predictor Oficial ESPN: Dallas Mavericks 63.3% vs Chicago Bulls 36.7%; Últimos 5: Dallas Mavericks (602 anotados / 557 recibidos pts) vs Chicago Bulls (583 anotados / 536 recibidos); prob. modelo 67%; EV -3.9%.",
+                "markets": [
+                  {
+                    "type": "ML",
+                    "side": "home"
+                  }
+                ],
+                "espnEventId": "401910147",
+                "espnLeague": "basketball/nba",
+                "kickoffLocal": "2026-12-19 19:00",
+                "oddsEstimated": false,
+                "verified": true,
+                "stadium": "American Airlines Center",
+                "singleReturn": 144.0
+              }
+            ],
+            "real_life_example": {
+              "bookie_steps": [
+                "Abre tu casa de apuestas.",
+                "Selecciona: FC Utrecht vs. Heerenveen y Dallas Mavericks vs. Chicago Bulls.",
+                "Coloca Parlay / Combinada @ 1.68x."
+              ],
+              "winning_scenario": {
+                "title": "¿Cómo se gana con la Doble Banker Híbrida?",
+                "match_examples": [
+                  {
+                    "match": "FC Utrecht vs. Heerenveen",
+                    "min_result": "Más de 1.5 Goles Totales (Over 1.5)",
+                    "explanation": "Probabilidad modelo 81%."
+                  },
+                  {
+                    "match": "Dallas Mavericks vs. Chicago Bulls",
+                    "min_result": "Dallas Mavericks Ganador Directo (Moneyline)",
+                    "explanation": "Probabilidad modelo 67%."
+                  }
+                ],
+                "payout_example": "Si ambos cumplen, con $100 cobras $168.00."
+              },
+              "copy_text": "👑 BLACK ROYAL — DOBLE BANKER HÍBRIDA (19 DICIEMBRE)\n1. FC Utrecht vs. Heerenveen (Más de 1.5 Goles Totales (Over 1.5)) @ 1.17\n2. Dallas Mavericks vs. Chicago Bulls (Dallas Mavericks Ganador Directo (Moneyline)) @ 1.44"
             }
           }
         }
