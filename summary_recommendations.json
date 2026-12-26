@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-20 12:02:47",
+  "generated_at": "2026-12-26 12:31:39",
   "hybrid_mode": true,
-  "hybrid_trigger_reason": "EDICIÓN DUAL: 100% Fútbol (3 partidos) + Modo Híbrido (Football, Basketball)",
+  "hybrid_trigger_reason": "EDICIÓN DUAL: 100% Fútbol (3 partidos) + Modo Híbrido (Football, Basketball, NFL)",
   "active_sports": [
     "Football"
   ],
   "verification_meta": {
     "verified": true,
-    "verified_date": "2026-12-20",
-    "verified_at": "2026-12-20 12:02:47",
+    "verified_date": "2026-12-26",
+    "verified_at": "2026-12-26 12:31:39",
     "verification_status": "PARTIDOS Y CUOTAS REALES (ESPN API / DraftKings)",
     "auditor": "Black Royal — pronostico_diario.py",
     "total_matches_verified": 3
@@ -17,51 +17,76 @@
     "modo_a_simples": {
       "id": "STRATEGY-MODO-A",
       "modeName": "Modo A: Apuestas Simples de Valor (100% Fútbol)",
-      "modeShort": "Modo A: Simples Fútbol (65.4% prob. media)",
+      "modeShort": "Modo A: Simples Fútbol (59.3% prob. media)",
       "badge": "MAYOR PROBABILIDAD",
       "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
       "tagColor": "emerald",
-      "description": "3 selecciones con cuotas reales DraftKings para el Domingo 20 de Diciembre (Bundesliga, LaLiga, Primeira Liga). Cada acierto cobra por separado.",
-      "avgOdds": 1.49,
-      "expectedWinRate": "65.4%",
-      "combinedEv": "-4.8%",
+      "description": "3 selecciones con cuotas reales DraftKings para el Sábado 26 de Diciembre (Jupiler Pro League, Premier League). Cada acierto cobra por separado.",
+      "avgOdds": 1.59,
+      "expectedWinRate": "59.3%",
+      "combinedEv": "-5.9%",
       "recommendedStake": "1.0% por selección (Flat Staking)",
-      "riskLevel": "BAJO",
+      "riskLevel": "MEDIO",
       "picks": [
         {
           "sourceName": "ESPN / DraftKings",
           "sport": "Football",
           "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
-          "match": "Deportivo vs. Real Madrid",
-          "tournament": "LaLiga (14:00 CST)",
-          "selection": "Real Madrid Ganador Directo (2)",
-          "odds": 1.2,
-          "confidencePct": 81,
-          "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -500 → @ 1.20; prob. de mercado sin margen 80%; forma últimos 5 Deportivo WDWWL vs Real Madrid WWWDW; goles esperados (Poisson) 3.75; Últimos 5: Deportivo (9 anotados / 10 recibidos goles) vs Real Madrid (17 anotados / 4 recibidos); prob. modelo 81%; EV -2.7%.",
+          "match": "Standard Liege vs. Union St.-Gilloise",
+          "tournament": "Jupiler Pro League (13:45 CST)",
+          "selection": "Union St.-Gilloise Ganador Directo (2)",
+          "odds": 1.44,
+          "confidencePct": 65,
+          "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -225 → @ 1.44; prob. de mercado sin margen 65%; forma últimos 5 Standard Liege DLWWW vs Union St.-Gilloise DWDWD; goles esperados (Poisson) 3.04; Últimos 5: Standard Liege (7 anotados / 9 recibidos goles) vs Union St.-Gilloise (13 anotados / 7 recibidos); prob. modelo 65%; EV -6.2%.",
           "markets": [
             {
               "type": "ML",
               "side": "away"
             }
           ],
-          "espnEventId": "401882763",
-          "espnLeague": "esp.1",
-          "kickoffLocal": "2026-12-20 14:00",
+          "espnEventId": "401878898",
+          "espnLeague": "bel.1",
+          "kickoffLocal": "2026-12-26 13:45",
           "oddsEstimated": false,
           "verified": true,
-          "stadium": "Riazor",
-          "singleReturn": 120.0
+          "stadium": "Stade Maurice Dufrasne",
+          "singleReturn": 144.0
         },
         {
           "sourceName": "ESPN / DraftKings",
           "sport": "Football",
           "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
-          "match": "Schalke 04 vs. Borussia Mönchengladbach",
-          "tournament": "Bundesliga (12:30 CST)",
-          "selection": "Más de 2.5 Goles Totales (Over 2.5)",
-          "odds": 1.61,
+          "match": "Newcastle United vs. Manchester City",
+          "tournament": "Premier League (14:00 CST)",
+          "selection": "Menos de 3.5 Goles Totales (Under 3.5)",
+          "odds": 1.62,
           "confidencePct": 59,
-          "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -165 → @ 1.61; prob. de mercado sin margen 59%; forma últimos 5 Schalke 04 WLLDL vs Borussia Mönchengladbach DLLDL; goles esperados (Poisson) 3.05; Últimos 5: Schalke 04 (5 anotados / 12 recibidos goles) vs Borussia Mönchengladbach (7 anotados / 11 recibidos); prob. modelo 59%; EV -5.4%.",
+          "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -160 → @ 1.62; prob. de mercado sin margen 59%; forma últimos 5 Newcastle United DWLWW vs Manchester City WWDLD; goles esperados (Poisson) 3.27; Últimos 5: Newcastle United (10 anotados / 3 recibidos goles) vs Manchester City (12 anotados / 7 recibidos); prob. modelo 59%; EV -4.8%.",
+          "markets": [
+            {
+              "type": "TOTAL",
+              "side": "under",
+              "line": 3.5
+            }
+          ],
+          "espnEventId": "401878732",
+          "espnLeague": "eng.1",
+          "kickoffLocal": "2026-12-26 14:00",
+          "oddsEstimated": false,
+          "verified": true,
+          "stadium": "St. James' Park",
+          "singleReturn": 162.0
+        },
+        {
+          "sourceName": "ESPN / DraftKings",
+          "sport": "Football",
+          "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
+          "match": "RAAL La Louvière vs. Waasland-Beveren",
+          "tournament": "Jupiler Pro League (13:45 CST)",
+          "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+          "odds": 1.71,
+          "confidencePct": 54,
+          "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -140 → @ 1.71; prob. de mercado sin margen 54%; forma últimos 5 RAAL La Louvière DDWLL vs Waasland-Beveren DWDWL; goles esperados (Poisson) 2.86; Últimos 5: RAAL La Louvière (7 anotados / 9 recibidos goles) vs Waasland-Beveren (5 anotados / 4 recibidos); prob. modelo 54%; EV -6.6%.",
           "markets": [
             {
               "type": "TOTAL",
@@ -69,38 +94,13 @@
               "line": 2.5
             }
           ],
-          "espnEventId": "401884693",
-          "espnLeague": "ger.1",
-          "kickoffLocal": "2026-12-20 12:30",
+          "espnEventId": "401878899",
+          "espnLeague": "bel.1",
+          "kickoffLocal": "2026-12-26 13:45",
           "oddsEstimated": false,
           "verified": true,
-          "stadium": "Veltins Arena",
-          "singleReturn": 161.0
-        },
-        {
-          "sourceName": "ESPN / DraftKings",
-          "sport": "Football",
-          "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
-          "match": "Santa Clara vs. Vitória de Guimaraes",
-          "tournament": "Primeira Liga (14:30 CST)",
-          "selection": "Menos de 2.5 Goles Totales (Under 2.5)",
-          "odds": 1.67,
-          "confidencePct": 56,
-          "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -150 → @ 1.67; prob. de mercado sin margen 56%; forma últimos 5 Santa Clara DDWLW vs Vitória de Guimaraes WDDLL; goles esperados (Poisson) 2.42; Últimos 5: Santa Clara (7 anotados / 8 recibidos goles) vs Vitória de Guimaraes (4 anotados / 6 recibidos); prob. modelo 56%; EV -6.1%.",
-          "markets": [
-            {
-              "type": "TOTAL",
-              "side": "under",
-              "line": 2.5
-            }
-          ],
-          "espnEventId": "401885359",
-          "espnLeague": "por.1",
-          "kickoffLocal": "2026-12-20 14:30",
-          "oddsEstimated": false,
-          "verified": true,
-          "stadium": "Estádio de São Miguel",
-          "singleReturn": 167.0
+          "stadium": "Easi Arena",
+          "singleReturn": 171.0
         }
       ],
       "real_life_example": {
@@ -113,24 +113,24 @@
           "title": "¿Cómo se cobra con las Simples?",
           "match_examples": [
             {
-              "match": "Deportivo vs. Real Madrid",
-              "min_result": "Real Madrid Ganador Directo (2)",
-              "explanation": "Si se cumple cobras $120.00 (+$20.00 neto)."
+              "match": "Standard Liege vs. Union St.-Gilloise",
+              "min_result": "Union St.-Gilloise Ganador Directo (2)",
+              "explanation": "Si se cumple cobras $144.00 (+$44.00 neto)."
             },
             {
-              "match": "Schalke 04 vs. Borussia Mönchengladbach",
+              "match": "Newcastle United vs. Manchester City",
+              "min_result": "Menos de 3.5 Goles Totales (Under 3.5)",
+              "explanation": "Si se cumple cobras $162.00 (+$62.00 neto)."
+            },
+            {
+              "match": "RAAL La Louvière vs. Waasland-Beveren",
               "min_result": "Más de 2.5 Goles Totales (Over 2.5)",
-              "explanation": "Si se cumple cobras $161.00 (+$61.00 neto)."
-            },
-            {
-              "match": "Santa Clara vs. Vitória de Guimaraes",
-              "min_result": "Menos de 2.5 Goles Totales (Under 2.5)",
-              "explanation": "Si se cumple cobras $167.00 (+$67.00 neto)."
+              "explanation": "Si se cumple cobras $171.00 (+$71.00 neto)."
             }
           ],
-          "payout_example": "Con $100 por selección: los 3 aciertos pagan $448.00."
+          "payout_example": "Con $100 por selección: los 3 aciertos pagan $477.00."
         },
-        "copy_text": "👑 BLACK ROYAL — MODO A: SIMPLES (20 DICIEMBRE)\n1. ⚽ Deportivo vs. Real Madrid: Real Madrid Ganador Directo (2) @ 1.20\n2. ⚽ Schalke 04 vs. Borussia Mönchengladbach: Más de 2.5 Goles Totales (Over 2.5) @ 1.61\n3. ⚽ Santa Clara vs. Vitória de Guimaraes: Menos de 2.5 Goles Totales (Under 2.5) @ 1.67"
+        "copy_text": "👑 BLACK ROYAL — MODO A: SIMPLES (26 DICIEMBRE)\n1. ⚽ Standard Liege vs. Union St.-Gilloise: Union St.-Gilloise Ganador Directo (2) @ 1.44\n2. ⚽ Newcastle United vs. Manchester City: Menos de 3.5 Goles Totales (Under 3.5) @ 1.62\n3. ⚽ RAAL La Louvière vs. Waasland-Beveren: Más de 2.5 Goles Totales (Over 2.5) @ 1.71"
       }
     },
     "modo_b_sistema": {
@@ -142,8 +142,8 @@
       "tagColor": "cyan",
       "description": "4 combinadas automáticas (3 Dobles + 1 Triple) con las mismas 3 selecciones del Modo A.",
       "totalCombinations": "4 Apuestas (3 Dobles + 1 Triple)",
-      "expectedWinRate": "72.8%",
-      "combinedEv": "-10.1%",
+      "expectedWinRate": "63.9%",
+      "combinedEv": "-13.3%",
       "recommendedStake": "$25 por combinación ($100 total)",
       "riskLevel": "MEDIO",
       "picks": [
@@ -151,21 +151,21 @@
           "sourceName": "ESPN / DraftKings",
           "sport": "Football",
           "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
-          "match": "Deportivo vs. Real Madrid",
-          "tournament": "LaLiga (14:00 CST)",
-          "selection": "Real Madrid Ganador Directo (2)",
-          "odds": 1.2,
-          "confidencePct": 81,
-          "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -500 → @ 1.20; prob. de mercado sin margen 80%; forma últimos 5 Deportivo WDWWL vs Real Madrid WWWDW; goles esperados (Poisson) 3.75; Últimos 5: Deportivo (9 anotados / 10 recibidos goles) vs Real Madrid (17 anotados / 4 recibidos); prob. modelo 81%; EV -2.7%.",
+          "match": "Standard Liege vs. Union St.-Gilloise",
+          "tournament": "Jupiler Pro League (13:45 CST)",
+          "selection": "Union St.-Gilloise Ganador Directo (2)",
+          "odds": 1.44,
+          "confidencePct": 65,
+          "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -225 → @ 1.44; prob. de mercado sin margen 65%; forma últimos 5 Standard Liege DLWWW vs Union St.-Gilloise DWDWD; goles esperados (Poisson) 3.04; Últimos 5: Standard Liege (7 anotados / 9 recibidos goles) vs Union St.-Gilloise (13 anotados / 7 recibidos); prob. modelo 65%; EV -6.2%.",
           "markets": [
             {
               "type": "ML",
               "side": "away"
             }
           ],
-          "espnEventId": "401882763",
-          "espnLeague": "esp.1",
-          "kickoffLocal": "2026-12-20 14:00",
+          "espnEventId": "401878898",
+          "espnLeague": "bel.1",
+          "kickoffLocal": "2026-12-26 13:45",
           "oddsEstimated": false,
           "verified": true
         },
@@ -173,22 +173,22 @@
           "sourceName": "ESPN / DraftKings",
           "sport": "Football",
           "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
-          "match": "Schalke 04 vs. Borussia Mönchengladbach",
-          "tournament": "Bundesliga (12:30 CST)",
-          "selection": "Más de 2.5 Goles Totales (Over 2.5)",
-          "odds": 1.61,
+          "match": "Newcastle United vs. Manchester City",
+          "tournament": "Premier League (14:00 CST)",
+          "selection": "Menos de 3.5 Goles Totales (Under 3.5)",
+          "odds": 1.62,
           "confidencePct": 59,
-          "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -165 → @ 1.61; prob. de mercado sin margen 59%; forma últimos 5 Schalke 04 WLLDL vs Borussia Mönchengladbach DLLDL; goles esperados (Poisson) 3.05; Últimos 5: Schalke 04 (5 anotados / 12 recibidos goles) vs Borussia Mönchengladbach (7 anotados / 11 recibidos); prob. modelo 59%; EV -5.4%.",
+          "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -160 → @ 1.62; prob. de mercado sin margen 59%; forma últimos 5 Newcastle United DWLWW vs Manchester City WWDLD; goles esperados (Poisson) 3.27; Últimos 5: Newcastle United (10 anotados / 3 recibidos goles) vs Manchester City (12 anotados / 7 recibidos); prob. modelo 59%; EV -4.8%.",
           "markets": [
             {
               "type": "TOTAL",
-              "side": "over",
-              "line": 2.5
+              "side": "under",
+              "line": 3.5
             }
           ],
-          "espnEventId": "401884693",
-          "espnLeague": "ger.1",
-          "kickoffLocal": "2026-12-20 12:30",
+          "espnEventId": "401878732",
+          "espnLeague": "eng.1",
+          "kickoffLocal": "2026-12-26 14:00",
           "oddsEstimated": false,
           "verified": true
         },
@@ -196,46 +196,46 @@
           "sourceName": "ESPN / DraftKings",
           "sport": "Football",
           "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
-          "match": "Santa Clara vs. Vitória de Guimaraes",
-          "tournament": "Primeira Liga (14:30 CST)",
-          "selection": "Menos de 2.5 Goles Totales (Under 2.5)",
-          "odds": 1.67,
-          "confidencePct": 56,
-          "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -150 → @ 1.67; prob. de mercado sin margen 56%; forma últimos 5 Santa Clara DDWLW vs Vitória de Guimaraes WDDLL; goles esperados (Poisson) 2.42; Últimos 5: Santa Clara (7 anotados / 8 recibidos goles) vs Vitória de Guimaraes (4 anotados / 6 recibidos); prob. modelo 56%; EV -6.1%.",
+          "match": "RAAL La Louvière vs. Waasland-Beveren",
+          "tournament": "Jupiler Pro League (13:45 CST)",
+          "selection": "Más de 2.5 Goles Totales (Over 2.5)",
+          "odds": 1.71,
+          "confidencePct": 54,
+          "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -140 → @ 1.71; prob. de mercado sin margen 54%; forma últimos 5 RAAL La Louvière DDWLL vs Waasland-Beveren DWDWL; goles esperados (Poisson) 2.86; Últimos 5: RAAL La Louvière (7 anotados / 9 recibidos goles) vs Waasland-Beveren (5 anotados / 4 recibidos); prob. modelo 54%; EV -6.6%.",
           "markets": [
             {
               "type": "TOTAL",
-              "side": "under",
+              "side": "over",
               "line": 2.5
             }
           ],
-          "espnEventId": "401885359",
-          "espnLeague": "por.1",
-          "kickoffLocal": "2026-12-20 14:30",
+          "espnEventId": "401878899",
+          "espnLeague": "bel.1",
+          "kickoffLocal": "2026-12-26 13:45",
           "oddsEstimated": false,
           "verified": true
         }
       ],
       "combinations": [
         {
-          "name": "Doble 1 (⚽ Real Madrid + ⚽ Schalke 04)",
-          "odds": 1.93,
-          "formula": "1.2 × 1.61"
+          "name": "Doble 1 (⚽ Union St.-Gilloise + ⚽ Newcastle United)",
+          "odds": 2.33,
+          "formula": "1.44 × 1.62"
         },
         {
-          "name": "Doble 2 (⚽ Real Madrid + ⚽ Santa Clara)",
-          "odds": 2.0,
-          "formula": "1.2 × 1.67"
+          "name": "Doble 2 (⚽ Union St.-Gilloise + ⚽ RAAL La Louvière)",
+          "odds": 2.46,
+          "formula": "1.44 × 1.71"
         },
         {
-          "name": "Doble 3 (⚽ Schalke 04 + ⚽ Santa Clara)",
-          "odds": 2.69,
-          "formula": "1.61 × 1.67"
+          "name": "Doble 3 (⚽ Newcastle United + ⚽ RAAL La Louvière)",
+          "odds": 2.77,
+          "formula": "1.62 × 1.71"
         },
         {
           "name": "Triple (Pleno 3/3)",
-          "odds": 3.23,
-          "formula": "1.2 × 1.61 × 1.67"
+          "odds": 3.99,
+          "formula": "1.44 × 1.62 × 1.71"
         }
       ],
       "real_life_example": {
@@ -248,38 +248,38 @@
           "title": "¿Cómo se cobra con el Sistema 2/3?",
           "match_examples": [
             {
-              "match": "Escenario 2 de 3 (Real Madrid + Schalke 04)",
+              "match": "Escenario 2 de 3 (Union St.-Gilloise + Newcastle United)",
               "min_result": "Fallan solo el tercero",
-              "explanation": "Cobras la Doble 1: $48.25."
+              "explanation": "Cobras la Doble 1: $58.25."
             },
             {
-              "match": "Escenario 2 de 3 (Real Madrid + Santa Clara)",
+              "match": "Escenario 2 de 3 (Union St.-Gilloise + RAAL La Louvière)",
               "min_result": "Falla solo el segundo",
-              "explanation": "Cobras la Doble 2: $50.00."
+              "explanation": "Cobras la Doble 2: $61.50."
             },
             {
               "match": "Escenario Pleno 3 de 3",
               "min_result": "Aciertan los 3",
-              "explanation": "Cobras $246.25."
+              "explanation": "Cobras $288.75."
             }
           ],
-          "payout_example": "Con $100 cobras hasta $246.25 si aciertan los 3."
+          "payout_example": "Con $100 cobras hasta $288.75 si aciertan los 3."
         },
-        "copy_text": "👑 BLACK ROYAL — MODO B: SISTEMA 2/3 (20 DICIEMBRE)\n• Pick A: ⚽ Deportivo vs. Real Madrid (Real Madrid Ganador Directo (2)) @ 1.20\n• Pick B: ⚽ Schalke 04 vs. Borussia Mönchengladbach (Más de 2.5 Goles Totales (Over 2.5)) @ 1.61\n• Pick C: ⚽ Santa Clara vs. Vitória de Guimaraes (Menos de 2.5 Goles Totales (Under 2.5)) @ 1.67"
+        "copy_text": "👑 BLACK ROYAL — MODO B: SISTEMA 2/3 (26 DICIEMBRE)\n• Pick A: ⚽ Standard Liege vs. Union St.-Gilloise (Union St.-Gilloise Ganador Directo (2)) @ 1.44\n• Pick B: ⚽ Newcastle United vs. Manchester City (Menos de 3.5 Goles Totales (Under 3.5)) @ 1.62\n• Pick C: ⚽ RAAL La Louvière vs. Waasland-Beveren (Más de 2.5 Goles Totales (Over 2.5)) @ 1.71"
       }
     },
     "modo_c_banker": {
       "id": "STRATEGY-MODO-C",
       "modeName": "Modo C: Doble Banker 100% Fútbol (2 Legs)",
-      "modeShort": "Modo C: Doble Banker (@ 1.33x)",
+      "modeShort": "Modo C: Doble Banker (@ 1.69x)",
       "badge": "BAJA VOLATILIDAD",
       "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
       "tagColor": "amber",
-      "description": "Combinada de 2 piernas de alta probabilidad (Deportivo vs. Real Madrid y Schalke 04 vs. Borussia Mönchengladbach).",
-      "totalOdds": 1.33,
-      "fairOdds": 1.5,
-      "expectedWinRate": "66.8%",
-      "combinedEv": "-11.1%",
+      "description": "Combinada de 2 piernas de alta probabilidad (Standard Liege vs. Union St.-Gilloise y Newcastle United vs. Manchester City).",
+      "totalOdds": 1.69,
+      "fairOdds": 1.87,
+      "expectedWinRate": "53.5%",
+      "combinedEv": "-9.6%",
       "recommendedStake": "2.0% – 3.0% Bankroll",
       "riskLevel": "BAJO",
       "picks": [
@@ -287,12 +287,12 @@
           "sourceName": "ESPN / DraftKings",
           "sport": "Football",
           "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
-          "match": "Deportivo vs. Real Madrid",
-          "tournament": "LaLiga (14:00 CST)",
-          "selection": "Real Madrid Doble Oportunidad (X2) + Más 1.5 Goles Totales",
-          "odds": 1.16,
-          "confidencePct": 83,
-          "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.16; prob. de mercado sin margen 83%; forma últimos 5 Deportivo WDWWL vs Real Madrid WWWDW; goles esperados (Poisson) 3.75; Últimos 5: Deportivo (9 anotados / 10 recibidos goles) vs Real Madrid (17 anotados / 4 recibidos); prob. modelo 83%; EV -4.1%.",
+          "match": "Standard Liege vs. Union St.-Gilloise",
+          "tournament": "Jupiler Pro League (13:45 CST)",
+          "selection": "Union St.-Gilloise Doble Oportunidad (X2) + Más 1.5 Goles Totales",
+          "odds": 1.35,
+          "confidencePct": 70,
+          "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.35; prob. de mercado sin margen 70%; forma últimos 5 Standard Liege DLWWW vs Union St.-Gilloise DWDWD; goles esperados (Poisson) 3.04; Últimos 5: Standard Liege (7 anotados / 9 recibidos goles) vs Union St.-Gilloise (13 anotados / 7 recibidos); prob. modelo 70%; EV -5.8%.",
           "markets": [
             {
               "type": "DC",
@@ -304,170 +304,171 @@
               "line": 1.5
             }
           ],
-          "espnEventId": "401882763",
-          "espnLeague": "esp.1",
-          "kickoffLocal": "2026-12-20 14:00",
+          "espnEventId": "401878898",
+          "espnLeague": "bel.1",
+          "kickoffLocal": "2026-12-26 13:45",
           "oddsEstimated": true,
           "verified": true,
-          "stadium": "Riazor",
-          "singleReturn": 116.0
+          "stadium": "Stade Maurice Dufrasne",
+          "singleReturn": 135.0
         },
         {
           "sourceName": "ESPN / DraftKings",
           "sport": "Football",
           "badgeClass": "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
-          "match": "Schalke 04 vs. Borussia Mönchengladbach",
-          "tournament": "Bundesliga (12:30 CST)",
-          "selection": "Más de 1.5 Goles Totales (Over 1.5)",
-          "odds": 1.15,
-          "confidencePct": 81,
-          "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.15; prob. de mercado sin margen 81%; forma últimos 5 Schalke 04 WLLDL vs Borussia Mönchengladbach DLLDL; goles esperados (Poisson) 3.05; Últimos 5: Schalke 04 (5 anotados / 12 recibidos goles) vs Borussia Mönchengladbach (7 anotados / 11 recibidos); prob. modelo 81%; EV -7.0%.",
+          "match": "Newcastle United vs. Manchester City",
+          "tournament": "Premier League (14:00 CST)",
+          "selection": "Menos de 4.5 Goles Totales (Under 4.5)",
+          "odds": 1.25,
+          "confidencePct": 77,
+          "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.25; prob. de mercado sin margen 77%; forma últimos 5 Newcastle United DWLWW vs Manchester City WWDLD; goles esperados (Poisson) 3.27; Últimos 5: Newcastle United (10 anotados / 3 recibidos goles) vs Manchester City (12 anotados / 7 recibidos); prob. modelo 77%; EV -4.1%.",
           "markets": [
             {
               "type": "TOTAL",
-              "side": "over",
-              "line": 1.5
+              "side": "under",
+              "line": 4.5
             }
           ],
-          "espnEventId": "401884693",
-          "espnLeague": "ger.1",
-          "kickoffLocal": "2026-12-20 12:30",
+          "espnEventId": "401878732",
+          "espnLeague": "eng.1",
+          "kickoffLocal": "2026-12-26 14:00",
           "oddsEstimated": true,
           "verified": true,
-          "stadium": "Veltins Arena",
-          "singleReturn": 115.0
+          "stadium": "St. James' Park",
+          "singleReturn": 125.0
         }
       ],
       "real_life_example": {
         "bookie_steps": [
           "Abre tu casa de apuestas.",
-          "Selecciona: Deportivo vs. Real Madrid (Real Madrid Doble Oportunidad (X2) + Más 1.5 Goles Totales) y Schalke 04 vs. Borussia Mönchengladbach (Más de 1.5 Goles Totales (Over 1.5)).",
-          "Coloca una Combinada / Parlay. Cuota aprox.: 1.33x (verifica la cuota real en tu casa)."
+          "Selecciona: Standard Liege vs. Union St.-Gilloise (Union St.-Gilloise Doble Oportunidad (X2) + Más 1.5 Goles Totales) y Newcastle United vs. Manchester City (Menos de 4.5 Goles Totales (Under 4.5)).",
+          "Coloca una Combinada / Parlay. Cuota aprox.: 1.69x (verifica la cuota real en tu casa)."
         ],
         "winning_scenario": {
           "title": "¿Cómo se gana con la Doble Banker?",
           "match_examples": [
             {
-              "match": "Deportivo vs. Real Madrid",
-              "min_result": "Real Madrid Doble Oportunidad (X2) + Más 1.5 Goles Totales",
-              "explanation": "Probabilidad modelo 83%."
+              "match": "Standard Liege vs. Union St.-Gilloise",
+              "min_result": "Union St.-Gilloise Doble Oportunidad (X2) + Más 1.5 Goles Totales",
+              "explanation": "Probabilidad modelo 70%."
             },
             {
-              "match": "Schalke 04 vs. Borussia Mönchengladbach",
-              "min_result": "Más de 1.5 Goles Totales (Over 1.5)",
-              "explanation": "Probabilidad modelo 81%."
+              "match": "Newcastle United vs. Manchester City",
+              "min_result": "Menos de 4.5 Goles Totales (Under 4.5)",
+              "explanation": "Probabilidad modelo 77%."
             }
           ],
-          "payout_example": "Si ambas se cumplen, con $100 cobras $133.00 (+$33.00 neto)."
+          "payout_example": "Si ambas se cumplen, con $100 cobras $169.00 (+$69.00 neto)."
         },
-        "copy_text": "👑 BLACK ROYAL — MODO C: DOBLE BANKER (20 DICIEMBRE)\n1. ⚽ Deportivo vs. Real Madrid (Real Madrid Doble Oportunidad (X2) + Más 1.5 Goles Totales) @ 1.16\n2. ⚽ Schalke 04 vs. Borussia Mönchengladbach (Más de 1.5 Goles Totales (Over 1.5)) @ 1.15"
+        "copy_text": "👑 BLACK ROYAL — MODO C: DOBLE BANKER (26 DICIEMBRE)\n1. ⚽ Standard Liege vs. Union St.-Gilloise (Union St.-Gilloise Doble Oportunidad (X2) + Más 1.5 Goles Totales) @ 1.35\n2. ⚽ Newcastle United vs. Manchester City (Menos de 4.5 Goles Totales (Under 4.5)) @ 1.25"
       }
     }
   },
   "has_hybrid_edition": true,
   "hybrid_edition": {
-    "title": "Módulo de Arbitraje Híbrido Multideporte (Fútbol + Basketball)",
+    "title": "Módulo de Arbitraje Híbrido Multideporte (Fútbol + Basketball + NFL)",
     "subtitle": "Fusión cuantitativa del fútbol con las mejores asimetrías de Basketball.",
-    "trigger_reason": "ACTIVADO: Arbitraje multideporte combinando Deportivo vs. Real Madrid con Boston Celtics vs. Detroit Pistons y Toronto Raptors vs. Houston Rockets.",
+    "trigger_reason": "ACTIVADO: Arbitraje multideporte combinando Standard Liege vs. Union St.-Gilloise con LA Clippers vs. Memphis Grizzlies y Minnesota Vikings vs. Washington Commanders.",
     "active_sports": [
       "Football",
-      "Basketball"
+      "Basketball",
+      "NFL"
     ],
-    "expectedWinRate": "75.7%",
-    "avgOdds": 1.28,
-    "combinedEv": "-3.5%",
+    "expectedWinRate": "71.7%",
+    "avgOdds": 1.33,
+    "combinedEv": "-4.7%",
     "picks": [
       {
         "sourceName": "ESPN / DraftKings",
         "sport": "Football",
         "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
-        "match": "Deportivo vs. Real Madrid",
-        "tournament": "LaLiga (14:00 CST)",
-        "selection": "Real Madrid Ganador Directo (2)",
-        "odds": 1.2,
-        "confidencePct": 81,
-        "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -500 → @ 1.20; prob. de mercado sin margen 80%; forma últimos 5 Deportivo WDWWL vs Real Madrid WWWDW; goles esperados (Poisson) 3.75; Últimos 5: Deportivo (9 anotados / 10 recibidos goles) vs Real Madrid (17 anotados / 4 recibidos); prob. modelo 81%; EV -2.7%.",
+        "match": "Standard Liege vs. Union St.-Gilloise",
+        "tournament": "Jupiler Pro League (13:45 CST)",
+        "selection": "Union St.-Gilloise Ganador Directo (2)",
+        "odds": 1.44,
+        "confidencePct": 65,
+        "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -225 → @ 1.44; prob. de mercado sin margen 65%; forma últimos 5 Standard Liege DLWWW vs Union St.-Gilloise DWDWD; goles esperados (Poisson) 3.04; Últimos 5: Standard Liege (7 anotados / 9 recibidos goles) vs Union St.-Gilloise (13 anotados / 7 recibidos); prob. modelo 65%; EV -6.2%.",
         "markets": [
           {
             "type": "ML",
             "side": "away"
           }
         ],
-        "espnEventId": "401882763",
-        "espnLeague": "esp.1",
-        "kickoffLocal": "2026-12-20 14:00",
+        "espnEventId": "401878898",
+        "espnLeague": "bel.1",
+        "kickoffLocal": "2026-12-26 13:45",
         "oddsEstimated": false,
         "verified": true,
-        "stadium": "Riazor",
-        "singleReturn": 120.0,
-        "safeSelection": "Real Madrid Doble Oportunidad (X2) + Más 1.5 Goles Totales",
-        "safeOdds": 1.16
+        "stadium": "Stade Maurice Dufrasne",
+        "singleReturn": 144.0,
+        "safeSelection": "Union St.-Gilloise Doble Oportunidad (X2)",
+        "safeOdds": 1.1
       },
       {
         "sourceName": "NBA Second Spectrum",
         "sport": "Basketball",
         "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
-        "match": "Boston Celtics vs. Detroit Pistons",
-        "tournament": "NBA 2026-27 (19:00 CST)",
-        "selection": "Boston Celtics Ganador Directo (Moneyline)",
-        "odds": 1.3,
+        "match": "LA Clippers vs. Memphis Grizzlies",
+        "tournament": "NBA 2026-27 (21:30 CST)",
+        "selection": "Memphis Grizzlies Ganador Directo (Moneyline)",
+        "odds": 1.27,
+        "confidencePct": 76,
+        "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -372 → @ 1.27; prob. de mercado sin margen 76%; forma últimos 5 LA Clippers — vs Memphis Grizzlies —; Predictor Oficial ESPN: LA Clippers 28.4% vs Memphis Grizzlies 71.6%; Últimos 5: LA Clippers (518 anotados / 593 recibidos pts) vs Memphis Grizzlies (556 anotados / 536 recibidos); prob. modelo 76%; EV -4.0%.",
+        "markets": [
+          {
+            "type": "ML",
+            "side": "away"
+          }
+        ],
+        "espnEventId": "401910194",
+        "espnLeague": "basketball/nba",
+        "kickoffLocal": "2026-12-26 21:30",
+        "oddsEstimated": false,
+        "verified": true,
+        "stadium": "Intuit Dome",
+        "singleReturn": 127.0,
+        "safeSelection": "Memphis Grizzlies Ganador Directo (Moneyline)",
+        "safeOdds": 1.27
+      },
+      {
+        "sourceName": "Next Gen Stats NFL",
+        "sport": "NFL",
+        "badgeClass": "bg-orange-500/15 text-orange-400 border-orange-500/30",
+        "match": "Minnesota Vikings vs. Washington Commanders",
+        "tournament": "NFL 2026 (19:00 CST)",
+        "selection": "Minnesota Vikings Ganador Directo (Moneyline)",
+        "odds": 1.29,
         "confidencePct": 74,
-        "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -335 → @ 1.30; prob. de mercado sin margen 74%; forma últimos 5 Boston Celtics — vs Detroit Pistons —; Predictor Oficial ESPN: Boston Celtics 73.3% vs Detroit Pistons 26.7%; Últimos 5: Boston Celtics (606 anotados / 535 recibidos pts) vs Detroit Pistons (550 anotados / 552 recibidos); prob. modelo 74%; EV -3.9%.",
+        "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -343 → @ 1.29; prob. de mercado sin margen 74%; forma últimos 5 Minnesota Vikings — vs Washington Commanders —; Predictor Oficial ESPN: Minnesota Vikings 71.2% vs Washington Commanders 28.6%; Últimos 5: Minnesota Vikings (102 anotados / 102 recibidos pts) vs Washington Commanders (90 anotados / 86 recibidos); prob. modelo 74%; EV -3.8%.",
         "markets": [
           {
             "type": "ML",
             "side": "home"
           }
         ],
-        "espnEventId": "401910156",
-        "espnLeague": "basketball/nba",
-        "kickoffLocal": "2026-12-20 19:00",
+        "espnEventId": "401873147",
+        "espnLeague": "football/nfl",
+        "kickoffLocal": "2026-12-26 19:00",
         "oddsEstimated": false,
         "verified": true,
-        "stadium": "TD Garden",
-        "singleReturn": 130.0,
-        "safeSelection": "Boston Celtics Ganador Directo (Moneyline)",
-        "safeOdds": 1.3
-      },
-      {
-        "sourceName": "NBA Second Spectrum",
-        "sport": "Basketball",
-        "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
-        "match": "Toronto Raptors vs. Houston Rockets",
-        "tournament": "NBA 2026-27 (14:30 CST)",
-        "selection": "Houston Rockets Ganador Directo (Moneyline)",
-        "odds": 1.33,
-        "confidencePct": 72,
-        "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -303 → @ 1.33; prob. de mercado sin margen 72%; forma últimos 5 Toronto Raptors — vs Houston Rockets —; Predictor Oficial ESPN: Toronto Raptors 27.3% vs Houston Rockets 72.7%; Últimos 5: Toronto Raptors (547 anotados / 563 recibidos pts) vs Houston Rockets (594 anotados / 556 recibidos); prob. modelo 72%; EV -3.9%.",
-        "markets": [
-          {
-            "type": "ML",
-            "side": "away"
-          }
-        ],
-        "espnEventId": "401910150",
-        "espnLeague": "basketball/nba",
-        "kickoffLocal": "2026-12-20 14:30",
-        "oddsEstimated": false,
-        "verified": true,
-        "stadium": "Scotiabank Arena",
-        "singleReturn": 133.0,
-        "safeSelection": "Houston Rockets Ganador Directo (Moneyline)",
-        "safeOdds": 1.33
+        "stadium": "U.S. Bank Stadium",
+        "singleReturn": 129.0,
+        "safeSelection": "Minnesota Vikings Ganador Directo (Moneyline)",
+        "safeOdds": 1.29
       }
     ],
     "strategies": {
       "modo_a_simples": {
         "id": "STRATEGY-HYBRID-A",
-        "modeName": "Modo A: Simples Híbridas (Fútbol + Basketball)",
-        "modeShort": "Modo A: Simples Híbridas (75.7% Win Rate)",
+        "modeName": "Modo A: Simples Híbridas (Fútbol + Basketball + NFL)",
+        "modeShort": "Modo A: Simples Híbridas (71.7% Win Rate)",
         "badge": "MÁXIMO WIN RATE HÍBRIDO",
         "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
         "tagColor": "purple",
-        "description": "3 Selecciones multideporte de élite para el Domingo 20 de Diciembre. Cada acierto cobra por separado amortizando el riesgo.",
-        "avgOdds": 1.28,
-        "expectedWinRate": "75.7%",
-        "combinedEv": "-3.5%",
+        "description": "3 Selecciones multideporte de élite para el Sábado 26 de Diciembre. Cada acierto cobra por separado amortizando el riesgo.",
+        "avgOdds": 1.33,
+        "expectedWinRate": "71.7%",
+        "combinedEv": "-4.7%",
         "recommendedStake": "1.0% por selección (Flat Staking)",
         "riskLevel": "MÍNIMO",
         "picks": [
@@ -475,109 +476,109 @@
             "sourceName": "ESPN / DraftKings",
             "sport": "Football",
             "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
-            "match": "Deportivo vs. Real Madrid",
-            "tournament": "LaLiga (14:00 CST)",
-            "selection": "Real Madrid Ganador Directo (2)",
-            "odds": 1.2,
-            "confidencePct": 81,
-            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -500 → @ 1.20; prob. de mercado sin margen 80%; forma últimos 5 Deportivo WDWWL vs Real Madrid WWWDW; goles esperados (Poisson) 3.75; Últimos 5: Deportivo (9 anotados / 10 recibidos goles) vs Real Madrid (17 anotados / 4 recibidos); prob. modelo 81%; EV -2.7%.",
+            "match": "Standard Liege vs. Union St.-Gilloise",
+            "tournament": "Jupiler Pro League (13:45 CST)",
+            "selection": "Union St.-Gilloise Ganador Directo (2)",
+            "odds": 1.44,
+            "confidencePct": 65,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -225 → @ 1.44; prob. de mercado sin margen 65%; forma últimos 5 Standard Liege DLWWW vs Union St.-Gilloise DWDWD; goles esperados (Poisson) 3.04; Últimos 5: Standard Liege (7 anotados / 9 recibidos goles) vs Union St.-Gilloise (13 anotados / 7 recibidos); prob. modelo 65%; EV -6.2%.",
             "markets": [
               {
                 "type": "ML",
                 "side": "away"
               }
             ],
-            "espnEventId": "401882763",
-            "espnLeague": "esp.1",
-            "kickoffLocal": "2026-12-20 14:00",
+            "espnEventId": "401878898",
+            "espnLeague": "bel.1",
+            "kickoffLocal": "2026-12-26 13:45",
             "oddsEstimated": false,
             "verified": true,
-            "stadium": "Riazor",
-            "singleReturn": 120.0,
-            "safeSelection": "Real Madrid Doble Oportunidad (X2) + Más 1.5 Goles Totales",
-            "safeOdds": 1.16
+            "stadium": "Stade Maurice Dufrasne",
+            "singleReturn": 144.0,
+            "safeSelection": "Union St.-Gilloise Doble Oportunidad (X2)",
+            "safeOdds": 1.1
           },
           {
             "sourceName": "NBA Second Spectrum",
             "sport": "Basketball",
             "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
-            "match": "Boston Celtics vs. Detroit Pistons",
-            "tournament": "NBA 2026-27 (19:00 CST)",
-            "selection": "Boston Celtics Ganador Directo (Moneyline)",
-            "odds": 1.3,
+            "match": "LA Clippers vs. Memphis Grizzlies",
+            "tournament": "NBA 2026-27 (21:30 CST)",
+            "selection": "Memphis Grizzlies Ganador Directo (Moneyline)",
+            "odds": 1.27,
+            "confidencePct": 76,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -372 → @ 1.27; prob. de mercado sin margen 76%; forma últimos 5 LA Clippers — vs Memphis Grizzlies —; Predictor Oficial ESPN: LA Clippers 28.4% vs Memphis Grizzlies 71.6%; Últimos 5: LA Clippers (518 anotados / 593 recibidos pts) vs Memphis Grizzlies (556 anotados / 536 recibidos); prob. modelo 76%; EV -4.0%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "away"
+              }
+            ],
+            "espnEventId": "401910194",
+            "espnLeague": "basketball/nba",
+            "kickoffLocal": "2026-12-26 21:30",
+            "oddsEstimated": false,
+            "verified": true,
+            "stadium": "Intuit Dome",
+            "singleReturn": 127.0,
+            "safeSelection": "Memphis Grizzlies Ganador Directo (Moneyline)",
+            "safeOdds": 1.27
+          },
+          {
+            "sourceName": "Next Gen Stats NFL",
+            "sport": "NFL",
+            "badgeClass": "bg-orange-500/15 text-orange-400 border-orange-500/30",
+            "match": "Minnesota Vikings vs. Washington Commanders",
+            "tournament": "NFL 2026 (19:00 CST)",
+            "selection": "Minnesota Vikings Ganador Directo (Moneyline)",
+            "odds": 1.29,
             "confidencePct": 74,
-            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -335 → @ 1.30; prob. de mercado sin margen 74%; forma últimos 5 Boston Celtics — vs Detroit Pistons —; Predictor Oficial ESPN: Boston Celtics 73.3% vs Detroit Pistons 26.7%; Últimos 5: Boston Celtics (606 anotados / 535 recibidos pts) vs Detroit Pistons (550 anotados / 552 recibidos); prob. modelo 74%; EV -3.9%.",
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -343 → @ 1.29; prob. de mercado sin margen 74%; forma últimos 5 Minnesota Vikings — vs Washington Commanders —; Predictor Oficial ESPN: Minnesota Vikings 71.2% vs Washington Commanders 28.6%; Últimos 5: Minnesota Vikings (102 anotados / 102 recibidos pts) vs Washington Commanders (90 anotados / 86 recibidos); prob. modelo 74%; EV -3.8%.",
             "markets": [
               {
                 "type": "ML",
                 "side": "home"
               }
             ],
-            "espnEventId": "401910156",
-            "espnLeague": "basketball/nba",
-            "kickoffLocal": "2026-12-20 19:00",
+            "espnEventId": "401873147",
+            "espnLeague": "football/nfl",
+            "kickoffLocal": "2026-12-26 19:00",
             "oddsEstimated": false,
             "verified": true,
-            "stadium": "TD Garden",
-            "singleReturn": 130.0,
-            "safeSelection": "Boston Celtics Ganador Directo (Moneyline)",
-            "safeOdds": 1.3
-          },
-          {
-            "sourceName": "NBA Second Spectrum",
-            "sport": "Basketball",
-            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
-            "match": "Toronto Raptors vs. Houston Rockets",
-            "tournament": "NBA 2026-27 (14:30 CST)",
-            "selection": "Houston Rockets Ganador Directo (Moneyline)",
-            "odds": 1.33,
-            "confidencePct": 72,
-            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -303 → @ 1.33; prob. de mercado sin margen 72%; forma últimos 5 Toronto Raptors — vs Houston Rockets —; Predictor Oficial ESPN: Toronto Raptors 27.3% vs Houston Rockets 72.7%; Últimos 5: Toronto Raptors (547 anotados / 563 recibidos pts) vs Houston Rockets (594 anotados / 556 recibidos); prob. modelo 72%; EV -3.9%.",
-            "markets": [
-              {
-                "type": "ML",
-                "side": "away"
-              }
-            ],
-            "espnEventId": "401910150",
-            "espnLeague": "basketball/nba",
-            "kickoffLocal": "2026-12-20 14:30",
-            "oddsEstimated": false,
-            "verified": true,
-            "stadium": "Scotiabank Arena",
-            "singleReturn": 133.0,
-            "safeSelection": "Houston Rockets Ganador Directo (Moneyline)",
-            "safeOdds": 1.33
+            "stadium": "U.S. Bank Stadium",
+            "singleReturn": 129.0,
+            "safeSelection": "Minnesota Vikings Ganador Directo (Moneyline)",
+            "safeOdds": 1.29
           }
         ],
         "real_life_example": {
           "bookie_steps": [
             "Abre tu casa de apuestas (Caliente, Bet365, Betano, DraftKings, etc.).",
-            "Coloca 3 apuestas SIMPLES independientes: Deportivo vs. Real Madrid, Boston Celtics vs. Detroit Pistons y Toronto Raptors vs. Houston Rockets.",
+            "Coloca 3 apuestas SIMPLES independientes: Standard Liege vs. Union St.-Gilloise, LA Clippers vs. Memphis Grizzlies y Minnesota Vikings vs. Washington Commanders.",
             "Apuesta el mismo monto en cada una (ej. $100)."
           ],
           "winning_scenario": {
             "title": "¿Cómo se cobra con las Simples Híbridas?",
             "match_examples": [
               {
-                "match": "Deportivo vs. Real Madrid",
-                "min_result": "Real Madrid Ganador Directo (2)",
-                "explanation": "Cobras $120.00."
+                "match": "Standard Liege vs. Union St.-Gilloise",
+                "min_result": "Union St.-Gilloise Ganador Directo (2)",
+                "explanation": "Cobras $144.00."
               },
               {
-                "match": "Boston Celtics vs. Detroit Pistons",
-                "min_result": "Boston Celtics Ganador Directo (Moneyline)",
-                "explanation": "Cobras $130.00."
+                "match": "LA Clippers vs. Memphis Grizzlies",
+                "min_result": "Memphis Grizzlies Ganador Directo (Moneyline)",
+                "explanation": "Cobras $127.00."
               },
               {
-                "match": "Toronto Raptors vs. Houston Rockets",
-                "min_result": "Houston Rockets Ganador Directo (Moneyline)",
-                "explanation": "Cobras $133.00."
+                "match": "Minnesota Vikings vs. Washington Commanders",
+                "min_result": "Minnesota Vikings Ganador Directo (Moneyline)",
+                "explanation": "Cobras $129.00."
               }
             ],
-            "payout_example": "Con 2 aciertos de 3 aseguras ganancia neta. Con pleno cobras $383.00."
+            "payout_example": "Con 2 aciertos de 3 aseguras ganancia neta. Con pleno cobras $400.00."
           },
-          "copy_text": "👑 BLACK ROYAL — SIMPLES HÍBRIDAS (20 DICIEMBRE)\n1. Deportivo vs. Real Madrid: Real Madrid Ganador Directo (2) @ 1.20\n2. Boston Celtics vs. Detroit Pistons: Boston Celtics Ganador Directo (Moneyline) @ 1.30\n3. Toronto Raptors vs. Houston Rockets: Houston Rockets Ganador Directo (Moneyline) @ 1.33"
+          "copy_text": "👑 BLACK ROYAL — SIMPLES HÍBRIDAS (26 DICIEMBRE)\n1. Standard Liege vs. Union St.-Gilloise: Union St.-Gilloise Ganador Directo (2) @ 1.44\n2. LA Clippers vs. Memphis Grizzlies: Memphis Grizzlies Ganador Directo (Moneyline) @ 1.27\n3. Minnesota Vikings vs. Washington Commanders: Minnesota Vikings Ganador Directo (Moneyline) @ 1.29"
         }
       },
       "modo_b_sistema": {
@@ -589,8 +590,8 @@
         "tagColor": "cyan",
         "description": "4 combinadas automáticas (3 Dobles + 1 Triple) combinando Fútbol y deportes americanos. Si 1 falla, ¡cobras la doble correspondiente!",
         "totalCombinations": "4 Apuestas (3 Dobles + 1 Triple)",
-        "expectedWinRate": "85.3%",
-        "combinedEv": "-7.7%",
+        "expectedWinRate": "80.7%",
+        "combinedEv": "-10.3%",
         "recommendedStake": "$25 por combinación ($100 total)",
         "riskLevel": "BAJO",
         "picks": [
@@ -598,21 +599,21 @@
             "sourceName": "ESPN / DraftKings",
             "sport": "Football",
             "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
-            "match": "Deportivo vs. Real Madrid",
-            "tournament": "LaLiga (14:00 CST)",
-            "selection": "Real Madrid Ganador Directo (2)",
-            "odds": 1.2,
-            "confidencePct": 81,
-            "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -500 → @ 1.20; prob. de mercado sin margen 80%; forma últimos 5 Deportivo WDWWL vs Real Madrid WWWDW; goles esperados (Poisson) 3.75; Últimos 5: Deportivo (9 anotados / 10 recibidos goles) vs Real Madrid (17 anotados / 4 recibidos); prob. modelo 81%; EV -2.7%.",
+            "match": "Standard Liege vs. Union St.-Gilloise",
+            "tournament": "Jupiler Pro League (13:45 CST)",
+            "selection": "Union St.-Gilloise Ganador Directo (2)",
+            "odds": 1.44,
+            "confidencePct": 65,
+            "algorithm": "Pick A: Modelo Cuantitativo Multifuente: DraftKings -225 → @ 1.44; prob. de mercado sin margen 65%; forma últimos 5 Standard Liege DLWWW vs Union St.-Gilloise DWDWD; goles esperados (Poisson) 3.04; Últimos 5: Standard Liege (7 anotados / 9 recibidos goles) vs Union St.-Gilloise (13 anotados / 7 recibidos); prob. modelo 65%; EV -6.2%.",
             "markets": [
               {
                 "type": "ML",
                 "side": "away"
               }
             ],
-            "espnEventId": "401882763",
-            "espnLeague": "esp.1",
-            "kickoffLocal": "2026-12-20 14:00",
+            "espnEventId": "401878898",
+            "espnLeague": "bel.1",
+            "kickoffLocal": "2026-12-26 13:45",
             "oddsEstimated": false,
             "verified": true
           },
@@ -620,67 +621,67 @@
             "sourceName": "NBA Second Spectrum",
             "sport": "Basketball",
             "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
-            "match": "Boston Celtics vs. Detroit Pistons",
-            "tournament": "NBA 2026-27 (19:00 CST)",
-            "selection": "Boston Celtics Ganador Directo (Moneyline)",
-            "odds": 1.3,
+            "match": "LA Clippers vs. Memphis Grizzlies",
+            "tournament": "NBA 2026-27 (21:30 CST)",
+            "selection": "Memphis Grizzlies Ganador Directo (Moneyline)",
+            "odds": 1.27,
+            "confidencePct": 76,
+            "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -372 → @ 1.27; prob. de mercado sin margen 76%; forma últimos 5 LA Clippers — vs Memphis Grizzlies —; Predictor Oficial ESPN: LA Clippers 28.4% vs Memphis Grizzlies 71.6%; Últimos 5: LA Clippers (518 anotados / 593 recibidos pts) vs Memphis Grizzlies (556 anotados / 536 recibidos); prob. modelo 76%; EV -4.0%.",
+            "markets": [
+              {
+                "type": "ML",
+                "side": "away"
+              }
+            ],
+            "espnEventId": "401910194",
+            "espnLeague": "basketball/nba",
+            "kickoffLocal": "2026-12-26 21:30",
+            "oddsEstimated": false,
+            "verified": true
+          },
+          {
+            "sourceName": "Next Gen Stats NFL",
+            "sport": "NFL",
+            "badgeClass": "bg-orange-500/15 text-orange-400 border-orange-500/30",
+            "match": "Minnesota Vikings vs. Washington Commanders",
+            "tournament": "NFL 2026 (19:00 CST)",
+            "selection": "Minnesota Vikings Ganador Directo (Moneyline)",
+            "odds": 1.29,
             "confidencePct": 74,
-            "algorithm": "Pick B: Modelo Cuantitativo Multifuente: DraftKings -335 → @ 1.30; prob. de mercado sin margen 74%; forma últimos 5 Boston Celtics — vs Detroit Pistons —; Predictor Oficial ESPN: Boston Celtics 73.3% vs Detroit Pistons 26.7%; Últimos 5: Boston Celtics (606 anotados / 535 recibidos pts) vs Detroit Pistons (550 anotados / 552 recibidos); prob. modelo 74%; EV -3.9%.",
+            "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -343 → @ 1.29; prob. de mercado sin margen 74%; forma últimos 5 Minnesota Vikings — vs Washington Commanders —; Predictor Oficial ESPN: Minnesota Vikings 71.2% vs Washington Commanders 28.6%; Últimos 5: Minnesota Vikings (102 anotados / 102 recibidos pts) vs Washington Commanders (90 anotados / 86 recibidos); prob. modelo 74%; EV -3.8%.",
             "markets": [
               {
                 "type": "ML",
                 "side": "home"
               }
             ],
-            "espnEventId": "401910156",
-            "espnLeague": "basketball/nba",
-            "kickoffLocal": "2026-12-20 19:00",
-            "oddsEstimated": false,
-            "verified": true
-          },
-          {
-            "sourceName": "NBA Second Spectrum",
-            "sport": "Basketball",
-            "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
-            "match": "Toronto Raptors vs. Houston Rockets",
-            "tournament": "NBA 2026-27 (14:30 CST)",
-            "selection": "Houston Rockets Ganador Directo (Moneyline)",
-            "odds": 1.33,
-            "confidencePct": 72,
-            "algorithm": "Pick C: Modelo Cuantitativo Multifuente: DraftKings -303 → @ 1.33; prob. de mercado sin margen 72%; forma últimos 5 Toronto Raptors — vs Houston Rockets —; Predictor Oficial ESPN: Toronto Raptors 27.3% vs Houston Rockets 72.7%; Últimos 5: Toronto Raptors (547 anotados / 563 recibidos pts) vs Houston Rockets (594 anotados / 556 recibidos); prob. modelo 72%; EV -3.9%.",
-            "markets": [
-              {
-                "type": "ML",
-                "side": "away"
-              }
-            ],
-            "espnEventId": "401910150",
-            "espnLeague": "basketball/nba",
-            "kickoffLocal": "2026-12-20 14:30",
+            "espnEventId": "401873147",
+            "espnLeague": "football/nfl",
+            "kickoffLocal": "2026-12-26 19:00",
             "oddsEstimated": false,
             "verified": true
           }
         ],
         "combinations": [
           {
-            "name": "Doble 1 (Deportivo + Boston Celtics)",
-            "odds": 1.56,
-            "formula": "1.2 × 1.3"
+            "name": "Doble 1 (Standard Liege + LA Clippers)",
+            "odds": 1.83,
+            "formula": "1.44 × 1.27"
           },
           {
-            "name": "Doble 2 (Deportivo + Toronto Raptors)",
-            "odds": 1.6,
-            "formula": "1.2 × 1.33"
+            "name": "Doble 2 (Standard Liege + Minnesota Vikings)",
+            "odds": 1.86,
+            "formula": "1.44 × 1.29"
           },
           {
-            "name": "Doble 3 (Boston Celtics + Toronto Raptors)",
-            "odds": 1.73,
-            "formula": "1.3 × 1.33"
+            "name": "Doble 3 (LA Clippers + Minnesota Vikings)",
+            "odds": 1.64,
+            "formula": "1.27 × 1.29"
           },
           {
             "name": "Triple (Pleno Multideporte)",
-            "odds": 2.07,
-            "formula": "1.2 × 1.3 × 1.33"
+            "odds": 2.36,
+            "formula": "1.44 × 1.27 × 1.29"
           }
         ],
         "real_life_example": {
@@ -693,33 +694,33 @@
             "title": "¿Cómo se cobra con el Sistema Híbrido?",
             "match_examples": [
               {
-                "match": "Escenario 2 de 3 (Deportivo + Boston Celtics)",
+                "match": "Escenario 2 de 3 (Standard Liege + LA Clippers)",
                 "min_result": "Ganan los 2 primeros",
-                "explanation": "Cobras Doble 1 (@ 1.56x): $39.00 amortizando."
+                "explanation": "Cobras Doble 1 (@ 1.83x): $45.75 amortizando."
               },
               {
                 "match": "Escenario Pleno 3 de 3",
                 "min_result": "Cumplen los 3",
-                "explanation": "Cobras las 3 Dobles + Triple: $174.00."
+                "explanation": "Cobras las 3 Dobles + Triple: $192.25."
               }
             ],
-            "payout_example": "Con $100 cobras hasta $174.00 si aciertan los 3, o amortizas si 1 falla."
+            "payout_example": "Con $100 cobras hasta $192.25 si aciertan los 3, o amortizas si 1 falla."
           },
-          "copy_text": "👑 BLACK ROYAL — SISTEMA 2/3 HÍBRIDO (20 DICIEMBRE)\n• Pick A: Deportivo vs. Real Madrid (Real Madrid Ganador Directo (2)) @ 1.20\n• Pick B: Boston Celtics vs. Detroit Pistons (Boston Celtics Ganador Directo (Moneyline)) @ 1.30\n• Pick C: Toronto Raptors vs. Houston Rockets (Houston Rockets Ganador Directo (Moneyline)) @ 1.33"
+          "copy_text": "👑 BLACK ROYAL — SISTEMA 2/3 HÍBRIDO (26 DICIEMBRE)\n• Pick A: Standard Liege vs. Union St.-Gilloise (Union St.-Gilloise Ganador Directo (2)) @ 1.44\n• Pick B: LA Clippers vs. Memphis Grizzlies (Memphis Grizzlies Ganador Directo (Moneyline)) @ 1.27\n• Pick C: Minnesota Vikings vs. Washington Commanders (Minnesota Vikings Ganador Directo (Moneyline)) @ 1.29"
         }
       },
       "modo_c_banker": {
         "id": "STRATEGY-HYBRID-C",
-        "modeName": "Modo C: Doble Banker Híbrida (Duplicador @ 1.51x)",
-        "modeShort": "Modo C: Doble Banker Híbrida (@ 1.51x)",
+        "modeName": "Modo C: Doble Banker Híbrida (Duplicador @ 1.40x)",
+        "modeShort": "Modo C: Doble Banker Híbrida (@ 1.40x)",
         "badge": "DUPLICADOR HÍBRIDO",
         "badgeClass": "bg-amber-500/15 text-amber-400 border-amber-500/30",
         "tagColor": "amber",
-        "description": "Combinada estricta de solo 2 eventos de altísima certeza: Deportivo vs. Real Madrid y Boston Celtics vs. Detroit Pistons.",
-        "totalOdds": 1.51,
-        "fairOdds": 1.64,
-        "expectedWinRate": "61.1%",
-        "combinedEv": "-7.7%",
+        "description": "Combinada estricta de solo 2 eventos de altísima certeza: Standard Liege vs. Union St.-Gilloise y LA Clippers vs. Memphis Grizzlies.",
+        "totalOdds": 1.4,
+        "fairOdds": 1.55,
+        "expectedWinRate": "64.4%",
+        "combinedEv": "-9.9%",
         "recommendedStake": "2.5% – 3.0% Bankroll",
         "riskLevel": "BAJO",
         "picks": [
@@ -727,79 +728,74 @@
             "sourceName": "ESPN / DraftKings",
             "sport": "Football",
             "badgeClass": "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
-            "match": "Deportivo vs. Real Madrid",
-            "tournament": "LaLiga (14:00 CST)",
-            "selection": "Real Madrid Doble Oportunidad (X2) + Más 1.5 Goles Totales",
-            "odds": 1.16,
-            "confidencePct": 83,
-            "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.16; prob. de mercado sin margen 83%; forma últimos 5 Deportivo WDWWL vs Real Madrid WWWDW; goles esperados (Poisson) 3.75; Últimos 5: Deportivo (9 anotados / 10 recibidos goles) vs Real Madrid (17 anotados / 4 recibidos); prob. modelo 83%; EV -4.1%.",
+            "match": "Standard Liege vs. Union St.-Gilloise",
+            "tournament": "Jupiler Pro League (13:45 CST)",
+            "selection": "Union St.-Gilloise Doble Oportunidad (X2)",
+            "odds": 1.1,
+            "confidencePct": 85,
+            "algorithm": "Modelo Cuantitativo Multifuente: cuota estimada → @ 1.10; prob. de mercado sin margen 85%; forma últimos 5 Standard Liege DLWWW vs Union St.-Gilloise DWDWD; goles esperados (Poisson) 3.04; Últimos 5: Standard Liege (7 anotados / 9 recibidos goles) vs Union St.-Gilloise (13 anotados / 7 recibidos); prob. modelo 85%; EV -6.0%.",
             "markets": [
               {
                 "type": "DC",
                 "side": "X2"
-              },
-              {
-                "type": "TOTAL",
-                "side": "over",
-                "line": 1.5
               }
             ],
-            "espnEventId": "401882763",
-            "espnLeague": "esp.1",
-            "kickoffLocal": "2026-12-20 14:00",
+            "espnEventId": "401878898",
+            "espnLeague": "bel.1",
+            "kickoffLocal": "2026-12-26 13:45",
             "oddsEstimated": true,
             "verified": true,
-            "stadium": "Riazor",
-            "singleReturn": 116.0
+            "stadium": "Stade Maurice Dufrasne",
+            "singleReturn": 110.0
           },
           {
             "sourceName": "NBA Second Spectrum",
             "sport": "Basketball",
             "badgeClass": "bg-purple-500/15 text-purple-400 border-purple-500/30",
-            "match": "Boston Celtics vs. Detroit Pistons",
-            "tournament": "NBA 2026-27 (19:00 CST)",
-            "selection": "Boston Celtics Ganador Directo (Moneyline)",
-            "odds": 1.3,
-            "confidencePct": 74,
-            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -335 → @ 1.30; prob. de mercado sin margen 74%; forma últimos 5 Boston Celtics — vs Detroit Pistons —; Predictor Oficial ESPN: Boston Celtics 73.3% vs Detroit Pistons 26.7%; Últimos 5: Boston Celtics (606 anotados / 535 recibidos pts) vs Detroit Pistons (550 anotados / 552 recibidos); prob. modelo 74%; EV -3.9%.",
+            "match": "LA Clippers vs. Memphis Grizzlies",
+            "tournament": "NBA 2026-27 (21:30 CST)",
+            "selection": "Memphis Grizzlies Ganador Directo (Moneyline)",
+            "odds": 1.27,
+            "confidencePct": 76,
+            "algorithm": "Modelo Cuantitativo Multifuente: DraftKings -372 → @ 1.27; prob. de mercado sin margen 76%; forma últimos 5 LA Clippers — vs Memphis Grizzlies —; Predictor Oficial ESPN: LA Clippers 28.4% vs Memphis Grizzlies 71.6%; Últimos 5: LA Clippers (518 anotados / 593 recibidos pts) vs Memphis Grizzlies (556 anotados / 536 recibidos); prob. modelo 76%; EV -4.0%.",
             "markets": [
               {
                 "type": "ML",
-                "side": "home"
+                "side": "away"
               }
             ],
-            "espnEventId": "401910156",
+            "espnEventId": "401910194",
             "espnLeague": "basketball/nba",
-            "kickoffLocal": "2026-12-20 19:00",
+            "kickoffLocal": "2026-12-26 21:30",
             "oddsEstimated": false,
             "verified": true,
-            "stadium": "TD Garden",
-            "singleReturn": 130.0
+            "stadium": "Intuit Dome",
+            "singleReturn": 127.0
           }
         ],
         "real_life_example": {
           "bookie_steps": [
             "Abre tu casa de apuestas.",
-            "Selecciona: Deportivo vs. Real Madrid y Boston Celtics vs. Detroit Pistons.",
-            "Coloca Parlay / Combinada @ 1.51x."
+            "Selecciona: Standard Liege vs. Union St.-Gilloise y LA Clippers vs. Memphis Grizzlies.",
+            "Coloca Parlay / Combinada @ 1.40x."
           ],
           "winning_scenario": {
             "title": "¿Cómo se gana con la Doble Banker Híbrida?",
             "match_examples": [
               {
-                "match": "Deportivo vs. Real Madrid",
-                "min_result": "Real Madrid Doble Oportunidad (X2) + Más 1.5 Goles Totales",
-                "explanation": "Probabilidad modelo 83%."
+                "match": "Standard Liege vs. Union St.-Gilloise",
+                "min_result": "Union St.-Gilloise Doble Oportunidad (X2)",
+                "explanation": "Probabilidad modelo 85%."
               },
               {
-                "match": "Boston Celtics vs. Detroit Pistons",
-                "min_result": "Boston Celtics Ganador Directo (Moneyline)",
-                "explanation": "Probabilidad modelo 74%."
+                "match": "LA Clippers vs. Memphis Grizzlies",
+                "min_result": "Memphis Grizzlies Ganador Directo (Moneyline)",
+                "explanation": "Probabilidad modelo 76%."
               }
             ],
-            "payout_example": "Si ambos cumplen, con $100 cobras $151.00."
+            "payout_example": "Si ambos cumplen, con $100 cobras $140.00."
           },
-          "copy_text": "👑 BLACK ROYAL — DOBLE BANKER HÍBRIDA (20 DICIEMBRE)\n1. Deportivo vs. Real Madrid (Real Madrid Doble Oportunidad (X2) + Más 1.5 Goles Totales) @ 1.16\n2. Boston Celtics vs. Detroit Pistons (Boston Celtics Ganador Directo (Moneyline)) @ 1.30"
+          "copy_text": "👑 BLACK ROYAL — DOBLE BANKER HÍBRIDA (26 DICIEMBRE)\n1. Standard Liege vs. Union St.-Gilloise (Union St.-Gilloise Doble Oportunidad (X2)) @ 1.10\n2. LA Clippers vs. Memphis Grizzlies (Memphis Grizzlies Ganador Directo (Moneyline)) @ 1.27"
         }
       }
     }
